@@ -4,48 +4,34 @@ function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-center overflow-hidden pt-16"
+      className="pt-16"
     >
-      {/* Subtle background grid */}
-      <div
-        className="absolute inset-0 opacity-[0.035]"
-        style={{
-          backgroundImage:
-            "linear-gradient(#94a3b8 1px, transparent 1px), linear-gradient(90deg, #94a3b8 1px, transparent 1px)",
-          backgroundSize: "64px 64px",
-        }}
-      />
-
-      {/* Subtle accent glow */}
-      <div className="absolute -top-40 -right-40 w-96 h-96 rounded-full bg-sky-400/10 blur-3xl" />
-
-      <div className="relative max-w-6xl mx-auto w-full px-6 py-24">
+      <div className="page-container section-space">
         <div className="max-w-4xl">
 
           {/* Availability */}
           <div className="flex items-center gap-3 mb-8">
             <span className="relative flex h-2.5 w-2.5">
-              <span className="absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-60 animate-ping" />
-              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-sky-400" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-accent" />
             </span>
 
-            <span className="font-mono text-xs uppercase tracking-[0.18em] text-slate-400">
+            <span className="font-mono text-xs uppercase tracking-[0.18em] text-muted">
               Open to opportunities
             </span>
           </div>
 
           {/* Main heading */}
-          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold tracking-tight leading-[0.95]">
+          <h1 className="heading-display">
             Amine
-            <span className="text-sky-400"> Moussaid</span>
+            <span className="text-accent"> Moussaid</span>
           </h1>
 
-          <h2 className="mt-6 text-2xl sm:text-3xl md:text-4xl font-semibold text-slate-300">
+          <h2 className="mt-6 heading-subtitle">
             Software Engineer & Full-Stack Developer
           </h2>
 
           {/* Description */}
-          <p className="mt-8 max-w-2xl text-base sm:text-lg text-slate-400 leading-relaxed">
+          <p className="mt-8 max-w-intro text-lead text-muted">
             Final-year Software Engineering student at EMSI focused on
             building modern web applications, backend systems, and reliable
             software solutions for real-world problems.
@@ -55,7 +41,7 @@ function Hero() {
           <div className="flex flex-wrap items-center gap-4 mt-10">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-lg bg-sky-400 px-5 py-3 text-sm font-semibold text-[#071018] transition hover:bg-sky-300"
+              className="action-primary"
             >
               View My Work
               <ArrowDown size={16} />
@@ -64,7 +50,7 @@ function Hero() {
             <a
               href="/cv/Amine-Moussaid-CV.pdf"
               download
-              className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-[#111821] px-5 py-3 text-sm font-medium text-slate-200 transition hover:border-slate-600 hover:text-sky-400"
+              className="action-secondary"
             >
               <Download size={16} />
               Resume
@@ -74,7 +60,7 @@ function Hero() {
               href="https://github.com/MsdAmine"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-medium text-slate-400 transition hover:text-sky-400"
+              className="inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors duration-150 hover:text-accent-hover"
             >
               GitHub
               <ArrowUpRight size={15} />
@@ -84,7 +70,7 @@ function Hero() {
               href="https://www.linkedin.com/in/amine-msd/"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 text-sm font-medium text-slate-400 transition hover:text-sky-400"
+              className="inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors duration-150 hover:text-accent-hover"
             >
               LinkedIn
               <ArrowUpRight size={15} />
@@ -92,12 +78,12 @@ function Hero() {
           </div>
 
           {/* Technical stack */}
-          <div className="mt-14 pt-6 border-t border-slate-800 max-w-3xl">
-            <p className="font-mono text-xs uppercase tracking-[0.16em] text-slate-600 mb-4">
+          <div className="mt-14 pt-6 border-t border-border max-w-reading">
+            <p className="font-mono text-xs uppercase tracking-[0.16em] text-muted mb-4">
               Core technologies
             </p>
 
-            <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-slate-500">
+            <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-muted">
               <span>Java</span>
               <span>Spring Boot</span>
               <span>React</span>
