@@ -66,17 +66,17 @@ const experiences = [
 
 function Experience() {
   return (
-    <section id="experience" className="py-24">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="experience" className="section-space">
+      <div className="page-container">
         {/* Section heading */}
-        <div className="max-w-2xl mb-14">
-          <p className="text-sky-400 font-medium mb-3">Experience</p>
+        <div className="section-intro">
+          <p className="text-accent font-medium mb-3">Experience</p>
 
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-5">
+          <h2 className="heading-section mb-6">
             Where I&apos;ve Worked
           </h2>
 
-          <p className="text-slate-400 text-lg leading-relaxed">
+          <p className="text-muted text-lead">
             Practical experience across software development, IT systems, and
             technical infrastructure.
           </p>
@@ -85,7 +85,7 @@ function Experience() {
         {/* Timeline */}
         <div className="relative">
           {/* Timeline line */}
-          <div className="absolute left-[7px] top-2 bottom-2 hidden md:block w-px bg-slate-800" />
+          <div className="absolute left-[7px] top-2 bottom-2 hidden md:block w-px bg-border" />
 
           <div className="space-y-10">
             {experiences.map((experience, index) => (
@@ -94,60 +94,56 @@ function Experience() {
                 className="relative md:pl-12"
               >
                 {/* Timeline marker */}
-                <div className="absolute left-0 top-2 hidden md:flex h-4 w-4 items-center justify-center rounded-full border border-sky-400/40 bg-[#0b0f14]">
+                <div className="absolute left-0 top-2 hidden md:flex h-4 w-4 items-center justify-center rounded-full border border-accent bg-canvas">
                   <span
                     className={`h-1.5 w-1.5 rounded-full ${
-                      experience.featured ? "bg-sky-400" : "bg-slate-600"
+                      experience.featured ? "bg-accent" : "bg-border"
                     }`}
                   />
                 </div>
 
                 <div
-                  className={`rounded-2xl border p-6 md:p-8 transition duration-300 ${
-                    experience.featured
-                      ? "border-slate-700 bg-[#111821]"
-                      : "border-slate-800 bg-[#111821]/60 hover:border-slate-700"
-                  }`}
+                  className="border-t border-border pt-6"
                 >
                   {/* Top information */}
-                  <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5 mb-7">
+                  <div className="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-5 mb-6">
                     <div>
                       <div className="flex flex-wrap items-center gap-3 mb-3">
-                        <span className="text-sm font-medium text-sky-400">
+                        <span className="text-sm font-medium text-accent">
                           {experience.role}
                         </span>
 
                         {experience.featured && (
                           <>
-                            <span className="h-1 w-1 rounded-full bg-slate-700" />
+                            <span className="h-1 w-1 rounded-full bg-border" />
 
-                            <span className="rounded-full border border-sky-400/20 bg-sky-400/5 px-2.5 py-1 text-[11px] font-medium text-sky-300">
+                            <span className="text-xs font-medium text-accent">
                               Latest Experience
                             </span>
                           </>
                         )}
                       </div>
 
-                      <h3 className="text-2xl md:text-3xl font-semibold tracking-tight">
+                      <h3 className="heading-item">
                         {experience.company}
                       </h3>
                     </div>
 
-                    <div className="flex items-center gap-2 text-sm text-slate-500 shrink-0">
+                    <div className="flex items-center gap-2 text-sm text-muted shrink-0">
                       <CalendarDays size={16} />
                       <span>{experience.period}</span>
                     </div>
                   </div>
 
                   {/* Description */}
-                  <p className="max-w-3xl text-slate-400 leading-relaxed mb-7">
+                  <p className="max-w-reading text-muted leading-relaxed mb-6">
                     {experience.description}
                   </p>
 
                   <div className="grid lg:grid-cols-[1fr_1.2fr] gap-8">
                     {/* Technologies */}
                     <div>
-                      <p className="text-xs font-medium uppercase tracking-[0.14em] text-slate-600 mb-4">
+                      <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted mb-4">
                         Technologies
                       </p>
 
@@ -155,7 +151,7 @@ function Experience() {
                         {experience.technologies.map((technology) => (
                           <span
                             key={technology}
-                            className="rounded-md border border-slate-800 bg-[#0b0f14] px-3 py-1.5 text-xs text-slate-300"
+                            className="tech-label"
                           >
                             {technology}
                           </span>
@@ -165,7 +161,7 @@ function Experience() {
 
                     {/* Highlights */}
                     <div>
-                      <p className="text-xs font-medium uppercase tracking-[0.14em] text-slate-600 mb-4">
+                      <p className="text-xs font-medium uppercase tracking-[0.14em] text-muted mb-4">
                         What I Worked On
                       </p>
 
@@ -173,9 +169,9 @@ function Experience() {
                         {experience.highlights.map((highlight) => (
                           <li
                             key={highlight}
-                            className="flex gap-3 text-sm leading-relaxed text-slate-400"
+                            className="flex gap-3 text-sm leading-relaxed text-muted"
                           >
-                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-slate-600" />
+                            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-border" />
                             <span>{highlight}</span>
                           </li>
                         ))}
@@ -185,10 +181,10 @@ function Experience() {
 
                   {/* Featured project connection */}
                   {experience.featured && (
-                    <div className="mt-8 border-t border-slate-800 pt-6">
+                    <div className="mt-8 border-t border-border pt-6">
                       <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-                        <div className="flex items-center gap-3 text-sm text-slate-400">
-                          <BriefcaseBusiness size={17} className="text-sky-400" />
+                        <div className="flex items-center gap-3 text-sm text-muted">
+                          <BriefcaseBusiness size={17} className="text-accent" />
                           <span>
                             Full-stack development & secure software engineering
                           </span>
@@ -198,7 +194,7 @@ function Experience() {
                           href="https://github.com/MsdAmine/cspj-mini-mail"
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition hover:text-sky-400"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-ink transition-colors duration-150 hover:text-accent-hover"
                         >
                           View Project
                           <ArrowUpRight size={15} />
@@ -209,7 +205,7 @@ function Experience() {
                 </div>
 
                 {/* Mobile index */}
-                <span className="md:hidden block mt-3 font-mono text-[11px] text-slate-700">
+                <span className="md:hidden block mt-3 font-mono text-xs text-muted">
                   EXPERIENCE / 0{index + 1}
                 </span>
               </article>
