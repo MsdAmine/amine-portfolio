@@ -9,7 +9,7 @@ function Experience() {
           <p className="mb-3 font-medium text-accent">Experience</p>
           <h2 className="heading-section">Professional experience.</h2>
         </div>
-        <ol>
+        <ol className="experience-timeline">
           {experiences.map((experience) => (
             <li key={experience.id} className="grid gap-4 border-t border-border py-7 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-8">
               <p className="text-sm text-muted md:pt-1">
@@ -17,7 +17,7 @@ function Experience() {
                 <span> – </span>
                 <time dateTime={experience.end}>{experience.endLabel}</time>
               </p>
-              <article className="min-w-0 md:border-l md:border-border md:pl-8">
+              <article className="experience-entry min-w-0">
                 <p className="mb-2 text-sm font-medium text-accent">{experience.role}</p>
                 <h3 className="heading-item">{experience.organization}</h3>
                 <p className="mt-4 max-w-reading text-muted">{experience.description}</p>
