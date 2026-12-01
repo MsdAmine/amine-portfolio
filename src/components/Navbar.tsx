@@ -39,7 +39,7 @@ function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      <nav aria-label="Primary navigation" className="border-b border-border bg-canvas">
+      <nav aria-label="Primary navigation" className="studio-navigation border-b border-border bg-canvas">
         <div className="page-container">
           <div className="h-16 flex items-center justify-between">
             <a
