@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Menu, Moon, Sun, X } from "lucide-react";
+
+import { useTheme } from "../hooks/useTheme";
 
 const navLinks = [
   { label: "Work", href: "#projects" },
@@ -9,6 +11,8 @@ const navLinks = [
 ];
 
 function Navbar() {
+  const { theme, isTransitioning, toggleTheme } = useTheme();
+  const themeLabel = theme === "light" ? "Switch to dark theme" : "Switch to light theme";
   const [isOpen, setIsOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
 
@@ -48,7 +52,7 @@ function Navbar() {
               <span aria-hidden="true" className="h-px w-4 bg-accent" />
             </a>
 
-            <div className="hidden md:flex items-center gap-8">
+            <div className="ml-auto hidden md:flex items-center gap-8">
               {navLinks.map((link) => (
                 <a
                   key={link.href}
@@ -60,17 +64,30 @@ function Navbar() {
               ))}
             </div>
 
-            <button
-              ref={toggleRef}
-              type="button"
-              onClick={() => setIsOpen((open) => !open)}
-              aria-label={isOpen ? "Close menu" : "Open menu"}
-              aria-expanded={isOpen}
-              aria-controls="mobile-navigation"
-              className="md:hidden inline-flex min-h-11 min-w-11 items-center justify-center text-ink hover:text-accent-hover"
-            >
-              {isOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
-            </button>
+            <div className="ml-4 flex items-center gap-1 md:ml-6">
+              <button
+                type="button"
+                aria-label={themeLabel}
+                title={themeLabel}
+                aria-disabled={isTransitioning}
+                onClick={(event) => void toggleTheme(event.currentTarget)}
+                className="theme-toggle relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-control text-muted hover:text-accent-hover"
+              >
+                <Moon size={20} aria-hidden="true" className={`theme-icon ${theme === "light" ? "theme-icon-visible" : ""}`} />
+                <Sun size={20} aria-hidden="true" className={`theme-icon ${theme === "dark" ? "theme-icon-visible" : ""}`} />
+              </button>
+              <button
+                ref={toggleRef}
+                type="button"
+                onClick={() => setIsOpen((open) => !open)}
+                aria-label={isOpen ? "Close menu" : "Open menu"}
+                aria-expanded={isOpen}
+                aria-controls="mobile-navigation"
+                className="md:hidden inline-flex min-h-11 min-w-11 items-center justify-center text-ink hover:text-accent-hover"
+              >
+                {isOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
+              </button>
+            </div>
           </div>
 
           <div
