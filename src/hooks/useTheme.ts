@@ -51,6 +51,7 @@ export function useTheme() {
 
   async function toggleTheme(button: HTMLButtonElement) {
     if (active.current || !mounted.current) return;
+    window.dispatchEvent(new Event("portfolio:motion-settle"));
     const root = document.documentElement;
     const next: Theme = root.dataset.theme === "dark" ? "light" : "dark";
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
