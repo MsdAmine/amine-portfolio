@@ -1,153 +1,47 @@
-import {
-  Database,
-  GitBranch,
-  Layers3,
-  Monitor,
-  Server,
-  Wrench,
-} from "lucide-react";
+import { secondaryExposure, skillCategories } from "../data/profile";
+import type { TechnologySkill } from "../data/profile";
 
-const skillGroups = [
-  {
-    title: "Backend Development",
-    description: "APIs, application logic, and backend architecture.",
-    icon: Server,
-    skills: [
-      "Java",
-      "Spring Boot",
-      "C#",
-      "ASP.NET Core",
-      "Node.js",
-      "Django",
-      "Laravel",
-    ],
-  },
-  {
-    title: "Frontend Development",
-    description: "Modern interfaces and responsive web applications.",
-    icon: Monitor,
-    skills: [
-      "React",
-      "TypeScript",
-      "JavaScript",
-      "HTML",
-      "CSS",
-      "Tailwind CSS",
-      "Bootstrap",
-    ],
-  },
-  {
-    title: "Databases & Data",
-    description: "Relational, document, graph, and caching technologies.",
-    icon: Database,
-    skills: ["PostgreSQL", "MySQL", "MongoDB", "Neo4j", "Redis"],
-  },
-  {
-    title: "Tools & Engineering",
-    description: "Development tools and practices used across projects.",
-    icon: Wrench,
-    skills: [
-      "Git",
-      "GitHub",
-      "Maven",
-      "Postman",
-      "Docker",
-      "REST APIs",
-      "JWT",
-    ],
-  },
-];
+function TechnologyTile({ skill }: { skill: TechnologySkill }) {
+  return (
+    <li className="skill-tile">
+      <span className="skill-logo" aria-hidden="true">
+        <img src={skill.icon} alt="" width={24} height={24} loading="lazy" decoding="async" />
+      </span>
+      <span>{skill.name}</span>
+    </li>
+  );
+}
 
 function Skills() {
   return (
     <section id="skills" className="section-space">
       <div className="page-container">
-        {/* Section heading */}
         <div className="section-intro">
-          <p className="text-accent font-medium mb-3">Technical Stack</p>
-
-          <h2 className="heading-section mb-6">
-            Skills & Technologies
-          </h2>
-
-          <p className="text-muted text-lead">
-            A practical overview of the technologies I use to design, build,
-            and maintain modern software applications.
-          </p>
+          <p className="mb-3 font-medium text-accent">Skills &amp; Technologies</p>
+          <h2 className="heading-section mb-5">Development, architecture &amp; software quality.</h2>
+          <p className="text-muted">A practical toolkit across internships and projects, centered on Java/backend development and software quality.</p>
         </div>
-
-        {/* Skill groups */}
-        <div className="grid md:grid-cols-2 gap-5">
-          {skillGroups.map((group, index) => {
-            const Icon = group.icon;
-
-            return (
-              <article
-                key={group.title}
-                className="border-t border-border py-6"
-              >
-                {/* Header */}
-                <div className="flex items-start justify-between gap-4 mb-6">
-                  <div className="flex items-center gap-4">
-                    <div className="flex h-11 w-11 items-center justify-center text-accent">
-                      <Icon size={20} strokeWidth={1.8} />
-                    </div>
-
-                    <div>
-                      <h3 className="heading-item">
-                        {group.title}
-                      </h3>
-
-                      <p className="text-sm text-muted mt-1">
-                        {group.description}
-                      </p>
-                    </div>
+        <div>
+          {skillCategories.map((category, index) => (
+            <article key={category.id} aria-labelledby={`skills-${category.id}`} className="skill-category">
+              <h3 id={`skills-${category.id}`} className={`text-lg font-semibold leading-snug ${index < 2 ? "text-accent" : "text-ink"}`}>{category.title}</h3>
+              <div className={category.id === "quality" ? "skill-testing-groups" : "min-w-0"}>
+                {category.groups.map((group) => (
+                  <div key={group.label ?? category.id} className="min-w-0">
+                    {group.label && <h4 className="mb-2 text-sm font-medium text-ink">{group.label}</h4>}
+                    <ul aria-label={group.label ?? category.title} className="skill-tiles">
+                      {group.skills.map((skill) => <TechnologyTile key={skill.id} skill={skill} />)}
+                    </ul>
                   </div>
-
-                  <span className="font-mono text-xs text-muted">
-                    0{index + 1}
-                  </span>
-                </div>
-
-                {/* Technologies */}
-                <div className="flex flex-wrap gap-2">
-                  {group.skills.map((skill) => (
-                    <span
-                      key={skill}
-                      className="tech-label"
-                    >
-                      {skill}
-                    </span>
-                  ))}
-                </div>
-              </article>
-            );
-          })}
-        </div>
-
-        {/* Engineering focus */}
-        <div className="mt-8 border-t border-border pt-6">
-          <div className="flex flex-col md:flex-row md:items-center gap-6">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center text-accent">
-              <Layers3 size={20} strokeWidth={1.8} />
-            </div>
-
-            <div className="flex-1">
-              <h3 className="heading-item mb-2">
-                Engineering Focus
-              </h3>
-
-              <p className="text-sm md:text-base leading-relaxed text-muted">
-                I&apos;m particularly interested in backend development,
-                software architecture, REST APIs, authentication, databases,
-                and building reliable full-stack applications.
-              </p>
-            </div>
-
-            <div className="flex items-center gap-2 text-sm text-muted">
-              <GitBranch size={16} />
-              <span>Continuous learning</span>
-            </div>
+                ))}
+              </div>
+            </article>
+          ))}
+          <div className="skill-category">
+            <h3 className="text-sm font-medium text-muted">Additional exposure</h3>
+            <ul aria-label="Additional exposure" className="skill-tiles">
+              {secondaryExposure.map((skill) => <TechnologyTile key={skill.id} skill={skill} />)}
+            </ul>
           </div>
         </div>
       </div>
