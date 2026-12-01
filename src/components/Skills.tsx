@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { TechnologyConstellation } from "./TechnologyVisuals";
 import { secondaryExposure, skillCategories } from "../data/profile";
 import type { TechnologySkill } from "../data/profile";
 
@@ -13,6 +15,7 @@ function TechnologyTile({ skill }: { skill: TechnologySkill }) {
 }
 
 function Skills() {
+  const [selectedCategory, setSelectedCategory] = useState("backend");
   return (
     <section id="skills" className="section-space">
       <div className="page-container">
@@ -21,9 +24,10 @@ function Skills() {
           <h2 className="heading-section mb-5">Development, architecture &amp; software quality.</h2>
           <p className="text-muted">A practical toolkit across internships and projects, centered on Java/backend development and software quality.</p>
         </div>
+        <TechnologyConstellation selected={selectedCategory} onSelect={setSelectedCategory} />
         <div>
           {skillCategories.map((category, index) => (
-            <article key={category.id} aria-labelledby={`skills-${category.id}`} className="skill-category">
+            <article key={category.id} aria-labelledby={`skills-${category.id}`} data-highlighted={selectedCategory === category.id} className="skill-category">
               <h3 id={`skills-${category.id}`} className={`text-lg font-semibold leading-snug ${index < 2 ? "text-accent" : "text-ink"}`}>{category.title}</h3>
               <div className={category.id === "quality" ? "skill-testing-groups" : "min-w-0"}>
                 {category.groups.map((group) => (
