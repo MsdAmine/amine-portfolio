@@ -202,6 +202,79 @@
     color: var(--color-accent-hover);
   }
 
+  .hero-composition {
+    display: grid;
+    gap: var(--intro-gap);
+  }
+
+  .hero-architecture {
+    width: 100%;
+    max-width: 28rem;
+    min-width: 0;
+    margin-inline: auto;
+  }
+
+  .hero-diagram {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .hero-diagram path,
+  .hero-diagram rect,
+  .hero-diagram circle {
+    vector-effect: non-scaling-stroke;
+  }
+
+  .hero-diagram-guides {
+    fill: none;
+    stroke: var(--color-border);
+    stroke-width: 1;
+    stroke-dasharray: 3 5;
+  }
+
+  .hero-diagram-connectors {
+    fill: none;
+    stroke: var(--color-border-strong);
+    stroke-width: 1;
+  }
+
+  .hero-diagram-node rect {
+    fill: var(--color-surface);
+    stroke: var(--color-border-strong);
+    stroke-width: 1;
+  }
+
+  .hero-diagram-node text {
+    fill: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    text-anchor: middle;
+  }
+
+  .hero-diagram-api rect {
+    fill: var(--color-accent);
+    stroke: var(--color-accent);
+  }
+
+  .hero-diagram-api text {
+    fill: var(--color-on-accent);
+    font-weight: 500;
+  }
+
+  @media (min-width: 64rem) {
+    .hero-composition {
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .hero-headline {
+      font-size: 4rem;
+    }
+  }
+
   .mobile-menu {
     max-height: calc(100dvh - var(--header-height));
     overflow-y: auto;
