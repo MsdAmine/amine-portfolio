@@ -4,17 +4,17 @@ import { featuredProjects, otherProjects } from "../data/projects";
 
 function Projects() {
   return (
-    <section id="projects" className="py-24">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="projects" className="section-space">
+      <div className="page-container">
         {/* Section heading */}
-        <div className="max-w-2xl mb-14">
-          <p className="text-sky-400 font-medium mb-3">Selected Work</p>
+        <div className="section-intro">
+          <p className="text-accent font-medium mb-3">Selected Work</p>
 
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-5">
+          <h2 className="heading-section mb-6">
             Projects I&apos;ve Built
           </h2>
 
-          <p className="text-slate-400 text-lg leading-relaxed">
+          <p className="text-muted text-lead">
             A selection of projects where I&apos;ve worked across backend
             development, full-stack applications, system design, and real-world
             problem solving.
@@ -26,27 +26,26 @@ function Projects() {
           {featuredProjects.map((project, index) => (
             <article
               key={project.title}
-              className="group overflow-hidden rounded-2xl border border-slate-800 bg-[#111821] transition duration-300 hover:border-slate-700"
+              className="border-t border-border pt-8"
             >
               <div className="grid lg:grid-cols-[0.95fr_1.05fr]">
                 {/* Project screenshot */}
-                <div className="relative min-h-[280px] lg:min-h-full overflow-hidden border-b lg:border-b-0 lg:border-r border-slate-800 bg-[#0b0f14]">
-                  <div className="absolute inset-0 bg-sky-400/[0.02]" />
+                <div className="relative min-w-0">
 
-                  <div className="relative flex h-full flex-col justify-between p-4 md:p-6">
+                  <div className="relative flex h-full flex-col justify-between">
                     {/* Project number */}
                     <div className="flex items-center justify-between mb-4">
-                      <span className="font-mono text-xs tracking-[0.2em] text-slate-600">
+                      <span className="font-mono text-xs tracking-[0.2em] text-muted">
                         PROJECT / 0{index + 1}
                       </span>
 
-                      <span className="h-2 w-2 rounded-full bg-sky-400 shadow-[0_0_12px_rgba(56,189,248,0.45)]" />
+                      <span className="h-2 w-2 rounded-full bg-accent" />
                     </div>
 
                     {/* Image */}
                     <div className="relative flex flex-1 items-center justify-center">
                       <div
-                        className={`w-full overflow-hidden rounded-xl border border-slate-800 bg-[#0b0f14] shadow-2xl ${project.title === "NutriSafe"
+                        className={`w-full overflow-hidden rounded-panel border border-border bg-canvas ${project.title === "NutriSafe"
                             ? "flex justify-center"
                             : ""
                           }`}
@@ -58,7 +57,7 @@ function Projects() {
                                 key={image}
                                 src={image}
                                 alt={`${project.title} project screenshot ${imageIndex + 1}`}
-                                className="block w-full max-h-[360px] rounded-lg object-contain transition duration-500 group-hover:scale-[1.02]"
+                                className="block w-full max-h-[360px] rounded-control object-contain"
                               />
                             ))}
                           </div>
@@ -66,38 +65,38 @@ function Projects() {
                           <img
                             src={project.image}
                             alt={`${project.title} project screenshot`}
-                            className="block w-full object-cover transition duration-500 group-hover:scale-[1.02]"
+                            className="block w-full object-cover"
                           />
                         )}
                       </div>
                     </div>
 
                     {/* Project type */}
-                    <p className="font-mono text-xs text-slate-600 mt-4">
+                    <p className="font-mono text-xs text-muted mt-4">
                       Full-stack / Software Engineering
                     </p>
                   </div>
                 </div>
 
                 {/* Project information */}
-                <div className="p-6 md:p-8 lg:p-10">
-                  <div className="flex flex-wrap items-center gap-3 mb-5">
-                    <span className="text-sm font-medium text-sky-400">
+                <div className="pt-6 lg:pt-0 lg:pl-8">
+                  <div className="flex flex-wrap items-center gap-3 mb-6">
+                    <span className="text-sm font-medium text-accent">
                       {project.category}
                     </span>
 
-                    <span className="h-1 w-1 rounded-full bg-slate-700" />
+                    <span className="h-1 w-1 rounded-full bg-border" />
 
-                    <span className="font-mono text-xs text-slate-600">
+                    <span className="font-mono text-xs text-muted">
                       0{index + 1}
                     </span>
                   </div>
 
-                  <h3 className="text-3xl md:text-4xl font-bold tracking-tight mb-5">
+                  <h3 className="heading-item mb-6">
                     {project.title}
                   </h3>
 
-                  <p className="text-slate-400 leading-relaxed mb-7 max-w-xl">
+                  <p className="text-muted leading-relaxed mb-6 max-w-xl">
                     {project.description}
                   </p>
 
@@ -106,7 +105,7 @@ function Projects() {
                     {project.technologies.map((technology) => (
                       <span
                         key={technology}
-                        className="rounded-md border border-slate-800 bg-[#0b0f14] px-3 py-1.5 text-xs text-slate-300"
+                        className="tech-label"
                       >
                         {technology}
                       </span>
@@ -114,8 +113,8 @@ function Projects() {
                   </div>
 
                   {/* Features */}
-                  <div className="border-t border-slate-800 pt-7">
-                    <p className="text-sm font-medium text-slate-300 mb-4">
+                  <div className="border-t border-border pt-7">
+                    <p className="text-sm font-medium text-ink mb-4">
                       Key Features
                     </p>
 
@@ -123,9 +122,9 @@ function Projects() {
                       {project.highlights.map((highlight) => (
                         <li
                           key={highlight}
-                          className="flex gap-3 text-sm leading-relaxed text-slate-400"
+                          className="flex gap-3 text-sm leading-relaxed text-muted"
                         >
-                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400" />
+                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
                           <span>{highlight}</span>
                         </li>
                       ))}
@@ -138,7 +137,7 @@ function Projects() {
                       href={project.github}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-2 text-sm font-medium text-slate-200 transition hover:text-sky-400"
+                      className="inline-flex items-center gap-2 text-sm font-medium text-ink transition-colors duration-150 hover:text-accent-hover"
                     >
                       <FaGithub size={17} />
                       View Code
@@ -150,7 +149,7 @@ function Projects() {
                         href={project.live}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center gap-2 text-sm font-medium text-slate-200 transition hover:text-sky-400"
+                        className="inline-flex items-center gap-2 text-sm font-medium text-ink transition-colors duration-150 hover:text-accent-hover"
                       >
                         <ExternalLink size={16} />
                         Live Project
@@ -165,12 +164,12 @@ function Projects() {
         </div>
 
         {/* Other projects */}
-        <div className="mt-24">
+        <div className="mt-12 md:mt-16">
           <div className="flex items-end justify-between gap-4 mb-8">
             <div>
-              <p className="text-sky-400 font-medium mb-2">More Work</p>
+              <p className="text-accent font-medium mb-2">More Work</p>
 
-              <h3 className="text-2xl md:text-3xl font-semibold tracking-tight">
+              <h3 className="heading-item">
                 Other Projects
               </h3>
             </div>
@@ -179,7 +178,7 @@ function Projects() {
               href="https://github.com/MsdAmine"
               target="_blank"
               rel="noreferrer"
-              className="hidden sm:inline-flex items-center gap-2 text-sm text-slate-400 transition hover:text-sky-400"
+              className="hidden sm:inline-flex items-center gap-2 text-sm text-muted transition-colors duration-150 hover:text-accent-hover"
             >
               View GitHub
               <ArrowUpRight size={16} />
@@ -190,15 +189,15 @@ function Projects() {
             {otherProjects.map((project) => (
               <article
                 key={project.title}
-                className="group rounded-2xl border border-slate-800 bg-[#111821]/70 p-6 transition duration-300 hover:border-slate-700 hover:bg-[#111821]"
+                className="border-t border-border py-6"
               >
-                <div className="flex items-start justify-between gap-4 mb-5">
+                <div className="flex items-start justify-between gap-4 mb-6">
                   <div>
-                    <p className="text-xs font-medium text-sky-400 mb-2">
+                    <p className="text-xs font-medium text-accent mb-2">
                       {project.category}
                     </p>
 
-                    <h4 className="text-xl font-semibold tracking-tight">
+                    <h4 className="heading-item">
                       {project.title}
                     </h4>
                   </div>
@@ -208,13 +207,13 @@ function Projects() {
                     target="_blank"
                     rel="noreferrer"
                     aria-label={`View ${project.title} on GitHub`}
-                    className="text-slate-500 transition hover:text-sky-400"
+                    className="text-muted transition-colors duration-150 hover:text-accent-hover"
                   >
                     <FaGithub size={19} />
                   </a>
                 </div>
 
-                <p className="text-sm leading-relaxed text-slate-400 mb-6">
+                <p className="text-sm leading-relaxed text-muted mb-6">
                   {project.description}
                 </p>
 
@@ -222,7 +221,7 @@ function Projects() {
                   {project.technologies.map((technology) => (
                     <span
                       key={technology}
-                      className="rounded-md border border-slate-800 bg-[#0b0f14] px-2.5 py-1 text-xs text-slate-400"
+                      className="tech-label"
                     >
                       {technology}
                     </span>
@@ -236,7 +235,7 @@ function Projects() {
             href="https://github.com/MsdAmine"
             target="_blank"
             rel="noreferrer"
-            className="sm:hidden inline-flex items-center gap-2 mt-6 text-sm text-slate-400 transition hover:text-sky-400"
+            className="sm:hidden inline-flex items-center gap-2 mt-6 text-sm text-muted transition-colors duration-150 hover:text-accent-hover"
           >
             View all projects on GitHub
             <ArrowUpRight size={16} />
