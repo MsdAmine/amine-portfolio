@@ -2,10 +2,10 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 function Footer() {
   return (
-    <footer className="border-t border-slate-800">
-      <div className="max-w-6xl mx-auto px-6 py-8">
+    <footer className="border-t border-border">
+      <div className="page-container py-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-sm text-slate-500">
+          <p className="text-sm text-muted">
             © {new Date().getFullYear()} Amine Moussaid. Built with React &
             TypeScript.
           </p>
@@ -16,7 +16,7 @@ function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="GitHub"
-              className="text-slate-500 hover:text-sky-400 transition"
+              className="text-muted hover:text-accent-hover transition-colors duration-150"
             >
               <FaGithub size={19} />
             </a>
@@ -26,7 +26,7 @@ function Footer() {
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
-              className="text-slate-500 hover:text-sky-400 transition"
+              className="text-muted hover:text-accent-hover transition-colors duration-150"
             >
               <FaLinkedin size={19} />
             </a>

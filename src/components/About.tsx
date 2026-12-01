@@ -1,12 +1,12 @@
 function About() {
   return (
-    <section id="about" className="py-24">
-      <div className="max-w-6xl mx-auto px-6">
-        <h2 className="text-4xl font-bold mb-8">
+    <section id="about" className="section-space">
+      <div className="page-container">
+        <h2 className="heading-section mb-8">
           About Me
         </h2>
 
-        <div className="max-w-3xl space-y-6 text-lg leading-relaxed text-slate-300">
+        <div className="reading-copy space-y-6 text-lead text-muted">
           <p>
             I am a final-year Software Engineering student at EMSI with a strong
             interest in backend development, software architecture, and full-stack
