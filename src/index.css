@@ -628,3 +628,9 @@
     .skill-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr)); }
   }
 }
+
+/* Lenis owns smooth wheel/anchor movement only while initialized. */
+html.lenis { scroll-behavior: auto; }
+@media (prefers-reduced-motion: reduce) {
+  #portfolio-boot { display: none !important; }
+}
