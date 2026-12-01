@@ -60,17 +60,17 @@ const skillGroups = [
 
 function Skills() {
   return (
-    <section id="skills" className="py-24">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="skills" className="section-space">
+      <div className="page-container">
         {/* Section heading */}
-        <div className="max-w-2xl mb-14">
-          <p className="text-sky-400 font-medium mb-3">Technical Stack</p>
+        <div className="section-intro">
+          <p className="text-accent font-medium mb-3">Technical Stack</p>
 
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight mb-5">
+          <h2 className="heading-section mb-6">
             Skills & Technologies
           </h2>
 
-          <p className="text-slate-400 text-lg leading-relaxed">
+          <p className="text-muted text-lead">
             A practical overview of the technologies I use to design, build,
             and maintain modern software applications.
           </p>
@@ -84,27 +84,27 @@ function Skills() {
             return (
               <article
                 key={group.title}
-                className="group rounded-2xl border border-slate-800 bg-[#111821] p-6 md:p-7 transition duration-300 hover:border-slate-700"
+                className="border-t border-border py-6"
               >
                 {/* Header */}
                 <div className="flex items-start justify-between gap-4 mb-6">
                   <div className="flex items-center gap-4">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-slate-800 bg-[#0b0f14] text-sky-400">
+                    <div className="flex h-11 w-11 items-center justify-center text-accent">
                       <Icon size={20} strokeWidth={1.8} />
                     </div>
 
                     <div>
-                      <h3 className="text-lg font-semibold">
+                      <h3 className="heading-item">
                         {group.title}
                       </h3>
 
-                      <p className="text-sm text-slate-500 mt-1">
+                      <p className="text-sm text-muted mt-1">
                         {group.description}
                       </p>
                     </div>
                   </div>
 
-                  <span className="font-mono text-xs text-slate-700">
+                  <span className="font-mono text-xs text-muted">
                     0{index + 1}
                   </span>
                 </div>
@@ -114,7 +114,7 @@ function Skills() {
                   {group.skills.map((skill) => (
                     <span
                       key={skill}
-                      className="rounded-md border border-slate-800 bg-[#0b0f14] px-3 py-2 text-sm text-slate-300 transition group-hover:border-slate-700"
+                      className="tech-label"
                     >
                       {skill}
                     </span>
@@ -126,25 +126,25 @@ function Skills() {
         </div>
 
         {/* Engineering focus */}
-        <div className="mt-8 rounded-2xl border border-slate-800 bg-[#0b0f14] p-6 md:p-7">
+        <div className="mt-8 border-t border-border pt-6">
           <div className="flex flex-col md:flex-row md:items-center gap-6">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-slate-800 bg-[#111821] text-sky-400">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center text-accent">
               <Layers3 size={20} strokeWidth={1.8} />
             </div>
 
             <div className="flex-1">
-              <h3 className="text-lg font-semibold mb-2">
+              <h3 className="heading-item mb-2">
                 Engineering Focus
               </h3>
 
-              <p className="text-sm md:text-base leading-relaxed text-slate-400">
+              <p className="text-sm md:text-base leading-relaxed text-muted">
                 I&apos;m particularly interested in backend development,
                 software architecture, REST APIs, authentication, databases,
                 and building reliable full-stack applications.
               </p>
             </div>
 
-            <div className="flex items-center gap-2 text-sm text-slate-500">
+            <div className="flex items-center gap-2 text-sm text-muted">
               <GitBranch size={16} />
               <span>Continuous learning</span>
             </div>
