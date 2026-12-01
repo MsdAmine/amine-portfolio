@@ -28,7 +28,7 @@ function Contact() {
   return (
     <section id="contact" className="section-space">
       <div className="page-container">
-        <div className="grid gap-8 border-t border-border pt-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-12 lg:pt-10">
+        <div className="contact-composition grid gap-8 border-t border-border pt-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-12 lg:pt-10">
           <div className="min-w-0">
             <p className="mb-3 font-medium text-accent">Contact</p>
             <h2 className="heading-section max-w-[14ch]">Let’s build reliable software.</h2>

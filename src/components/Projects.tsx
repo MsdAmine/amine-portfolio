@@ -44,10 +44,10 @@ function Projects() {
           <p className="text-lead text-muted">Selected projects exploring backend systems, secure applications, and full-stack development.</p>
         </div>
 
-        <div className="space-y-12 lg:space-y-16">
+        <div className="featured-projects">
           {featuredProjects.map((project, index) => (
-            <article key={project.id} aria-labelledby={`${project.id}-title`} className="border-t border-border pt-8">
-              <div className={project.media.kind === "architecture" ? "project-feature-layout" : ""}>
+            <article key={project.id} aria-labelledby={`${project.id}-title`} className={`featured-project featured-project-${index + 1}`}>
+              <div className="project-feature-layout">
                 <div className="min-w-0">
                   <p className="mb-4 text-xs font-mono text-muted">0{index + 1} / {project.category}</p>
                   <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
@@ -75,7 +75,7 @@ function Projects() {
           </div>
           <div className="project-secondary-grid">
             {otherProjects.map((project) => (
-              <article key={project.id} aria-labelledby={`${project.id}-title`} className="min-w-0 border-t border-border pt-6">
+              <article key={project.id} aria-labelledby={`${project.id}-title`} className="secondary-project min-w-0">
                 <p className="mb-3 text-xs text-muted">{project.category}</p>
                 <div className="flex flex-wrap items-center gap-3">
                   <h4 id={`${project.id}-title`} className="heading-item">{project.title}</h4>
