@@ -21,6 +21,26 @@
     <meta name="author" content="Amine Moussaid" />
 
     <meta name="theme-color" content="#F7F6F2" />
+    <script>
+      (() => {
+        let preference = "system";
+        try {
+          const saved = localStorage.getItem("portfolio-theme");
+          if (saved === "light" || saved === "dark") preference = saved;
+        } catch { /* Storage restrictions must not prevent rendering. */ }
+        const theme = preference === "system"
+          ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+          : preference;
+        const root = document.documentElement;
+        root.dataset.theme = theme;
+        root.dataset.themePreference = preference;
+        root.style.colorScheme = theme;
+        // Paint the correct canvas even before the stylesheet arrives.
+        root.style.backgroundColor = theme === "dark" ? "#111315" : "#F7F6F2";
+        document.querySelector('meta[name="theme-color"]').content =
+          theme === "dark" ? "#111315" : "#F7F6F2";
+      })();
+    </script>
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />

@@ -2,16 +2,6 @@
 @import "tailwindcss";
 
 @theme {
-  --color-canvas: #f7f6f2;
-  --color-surface: #ffffff;
-  --color-ink: #181818;
-  --color-muted: #666666;
-  --color-accent: #3459d1;
-  --color-accent-hover: #2947a8;
-  --color-on-accent: #ffffff;
-  --color-border: #dedcd5;
-  --color-border-strong: #767676;
-
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
@@ -31,6 +21,60 @@
   --container-intro: 42rem;
   --radius-control: 0.25rem;
   --radius-panel: 0.5rem;
+}
+
+
+@theme inline {
+  --color-canvas: var(--theme-canvas);
+  --color-surface: var(--theme-surface);
+  --color-ink: var(--theme-ink);
+  --color-muted: var(--theme-muted);
+  --color-accent: var(--theme-accent);
+  --color-accent-hover: var(--theme-accent-hover);
+  --color-on-accent: var(--theme-on-accent);
+  --color-border: var(--theme-border);
+  --color-border-strong: var(--theme-border-strong);
+}
+
+:root {
+  color-scheme: light;
+  --theme-canvas: #f7f6f2;
+  --theme-surface: #ffffff;
+  --theme-ink: #181818;
+  --theme-muted: #666666;
+  --theme-accent: #3459d1;
+  --theme-accent-hover: #2947a8;
+  --theme-on-accent: #ffffff;
+  --theme-border: #dedcd5;
+  --theme-border-strong: #767676;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --theme-canvas: #111315;
+  --theme-surface: #1b1e23;
+  --theme-ink: #f2f2f0;
+  --theme-muted: #a4a8af;
+  --theme-accent: #819bff;
+  --theme-accent-hover: #a6b8ff;
+  --theme-on-accent: #111315;
+  --theme-border: #30343a;
+  --theme-border-strong: #737b88;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --theme-canvas: #111315;
+    --theme-surface: #1b1e23;
+    --theme-ink: #f2f2f0;
+    --theme-muted: #a4a8af;
+    --theme-accent: #819bff;
+    --theme-accent-hover: #a6b8ff;
+    --theme-on-accent: #111315;
+    --theme-border: #30343a;
+    --theme-border-strong: #737b88;
+  }
 }
 
 @layer base {
@@ -66,13 +110,13 @@
 
   html {
     scroll-behavior: smooth;
-    background: var(--color-canvas);
+    background: var(--theme-canvas);
   }
 
   body {
     margin: 0;
-    background: var(--color-canvas);
-    color: var(--color-ink);
+    background: var(--theme-canvas);
+    color: var(--theme-ink);
     font-family: var(--font-sans);
     font-size: 1rem;
     line-height: 1.65;
@@ -85,8 +129,8 @@
   }
 
   ::selection {
-    background: var(--color-accent);
-    color: var(--color-on-accent);
+    background: var(--theme-accent);
+    color: var(--theme-on-accent);
   }
 
   a, button {
@@ -100,7 +144,7 @@
   }
 
   *:focus-visible {
-    outline: 2px solid var(--color-accent);
+    outline: 2px solid var(--theme-accent);
     outline-offset: 3px;
   }
 }
@@ -155,13 +199,13 @@
 
   .panel {
     padding: var(--panel-padding);
-    border: 1px solid var(--color-border);
+    border: 1px solid var(--theme-border);
     border-radius: var(--radius-panel);
-    background: var(--color-surface);
+    background: var(--theme-surface);
   }
 
   .tech-label {
-    color: var(--color-muted);
+    color: var(--theme-muted);
     font-size: 0.75rem;
     line-height: 1.5;
     padding-block: 0.25rem;
@@ -183,23 +227,23 @@
   }
 
   .action-primary {
-    background: var(--color-accent);
-    color: var(--color-on-accent);
+    background: var(--theme-accent);
+    color: var(--theme-on-accent);
   }
 
   .action-primary:hover {
-    background: var(--color-accent-hover);
+    background: var(--theme-accent-hover);
   }
 
   .action-secondary {
-    border-color: var(--color-border-strong);
-    background: var(--color-surface);
-    color: var(--color-ink);
+    border-color: var(--theme-border-strong);
+    background: var(--theme-surface);
+    color: var(--theme-ink);
   }
 
   .action-secondary:hover {
-    border-color: var(--color-accent);
-    color: var(--color-accent-hover);
+    border-color: var(--theme-accent);
+    color: var(--theme-accent-hover);
   }
 
   .hero-composition {
@@ -229,37 +273,37 @@
 
   .hero-diagram-guides {
     fill: none;
-    stroke: var(--color-border);
+    stroke: var(--theme-border);
     stroke-width: 1;
     stroke-dasharray: 3 5;
   }
 
   .hero-diagram-connectors {
     fill: none;
-    stroke: var(--color-border-strong);
+    stroke: var(--theme-border-strong);
     stroke-width: 1;
   }
 
   .hero-diagram-node rect {
-    fill: var(--color-surface);
-    stroke: var(--color-border-strong);
+    fill: var(--theme-surface);
+    stroke: var(--theme-border-strong);
     stroke-width: 1;
   }
 
   .hero-diagram-node text {
-    fill: var(--color-ink);
+    fill: var(--theme-ink);
     font-family: var(--font-sans);
     font-size: 17px;
     text-anchor: middle;
   }
 
   .hero-diagram-api rect {
-    fill: var(--color-accent);
-    stroke: var(--color-accent);
+    fill: var(--theme-accent);
+    stroke: var(--theme-accent);
   }
 
   .hero-diagram-api text {
-    fill: var(--color-on-accent);
+    fill: var(--theme-on-accent);
     font-weight: 500;
   }
 
@@ -287,8 +331,43 @@
   }
 
   *, *::before, *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
     animation-iteration-count: 1 !important;
   }
+}
+
+/* Only theme changes own these attributes; unrelated future animations stay independent. */
+.theme-icon {
+  position: absolute;
+  opacity: 0;
+  transform: rotate(-35deg) scale(0.8);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+.theme-icon-visible {
+  opacity: 1;
+  transform: rotate(0) scale(1);
+}
+:root[data-theme-transition="native"]::view-transition-old(root),
+:root[data-theme-transition="native"]::view-transition-new(root),
+:root[data-theme-transition="native"]::view-transition-group(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+:root[data-theme-transition="native"]::view-transition-old(root) { z-index: 1; }
+:root[data-theme-transition="native"]::view-transition-new(root) { z-index: 2; }
+:root[data-theme-transition="native"]::view-transition { pointer-events: none; }
+:root[data-theme-transition="native"] :where(a, button) { transition: none; }
+:root[data-theme-transition="fallback"],
+:root[data-theme-transition="fallback"] :where(body, nav, a, button, .text-ink, .text-muted, .text-accent, .bg-canvas, .bg-surface, .bg-accent, .bg-border, .border-border, .border-accent, .panel, .tech-label, .hero-diagram rect, .hero-diagram text, .hero-diagram path, .hero-diagram circle) {
+  transition-property: color, background-color, border-color, fill, stroke;
+  transition-duration: 550ms;
+  transition-timing-function: ease;
+}
+:root[data-theme-transition="instant"],
+:root[data-theme-transition="instant"] :where(body, nav, a, button, .text-ink, .text-muted, .text-accent, .bg-canvas, .bg-surface, .bg-accent, .bg-border, .border-border, .border-accent, .panel, .tech-label, .hero-diagram rect, .hero-diagram text, .hero-diagram path, .hero-diagram circle, .theme-icon) {
+  transition: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .theme-icon { transition: none; }
 }
