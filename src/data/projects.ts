@@ -27,7 +27,7 @@ export interface Project {
   id: string;
   title: string;
   category: string;
-  status: "in-progress" | "unspecified";
+  status: "in-progress" | "completed" | "unspecified";
   description: string;
   technologies: string[];
   highlights: string[];
@@ -341,7 +341,7 @@ export const otherProjects: Project[] = [
     "id": "recruitment",
     "title": "E-Recruitment System",
     "category": "Recruitment platform",
-    "status": "in-progress",
+    "status": "completed",
     "description": "A recruitment platform supporting candidate applications, recruiter job management, application status tracking, and notifications.",
     "technologies": [
       "Java 17",
@@ -355,6 +355,17 @@ export const otherProjects: Project[] = [
       "Candidate applications and recruiter ownership checks"
     ],
     "github": "https://github.com/MsdAmine/e-recrutement-system",
+    "media": {
+      "kind": "screenshots",
+      "images": [
+        {
+          "src": "/projects/e-recruitment-preview.webp",
+          "alt": "E-Recruitment recruiter dashboard with job offer and application statistics using fictional demonstration data",
+          "width": 1440,
+          "height": 900
+        }
+      ]
+    },
     "evidence": [
       {
         "url": "https://github.com/MsdAmine/e-recrutement-system/blob/2e42021d01c1042eabcdf16c6a0e9e207011f82f/backend/src/main/java/com/erecruitment/backend/application/service/JobApplicationService.java",
