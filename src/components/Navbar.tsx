@@ -16,14 +16,14 @@ function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      <nav className="border-b border-slate-800/80 bg-[#0b0f14]/85 backdrop-blur-md">
-        <div className="max-w-6xl mx-auto px-6">
+      <nav className="border-b border-border bg-canvas">
+        <div className="page-container">
           <div className="h-16 flex items-center justify-between">
 
             {/* Logo */}
             <a
               href="#home"
-              className="font-semibold tracking-tight text-slate-100 hover:text-sky-400 transition"
+              className="font-semibold tracking-tight text-ink hover:text-accent-hover transition-colors duration-150"
             >
               AM
             </a>
@@ -34,7 +34,7 @@ function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="text-sm text-slate-400 hover:text-slate-100 transition"
+                  className="text-sm text-muted hover:text-ink transition-colors duration-150"
                 >
                   {link.label}
                 </a>
@@ -48,7 +48,7 @@ function Navbar() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
-                className="text-slate-500 hover:text-sky-400 transition"
+                className="text-muted hover:text-accent-hover transition-colors duration-150"
               >
                 <FaGithub size={18} />
               </a>
@@ -58,14 +58,14 @@ function Navbar() {
                 target="_blank"
                 rel="noreferrer"
                 aria-label="LinkedIn"
-                className="text-slate-500 hover:text-sky-400 transition"
+                className="text-muted hover:text-accent-hover transition-colors duration-150"
               >
                 <FaLinkedin size={18} />
               </a>
 
               <a
                 href="#contact"
-                className="ml-2 rounded-md border border-slate-700 px-4 py-2 text-xs font-medium text-slate-300 hover:border-sky-400 hover:text-sky-400 transition"
+                className="action-secondary ml-2"
               >
                 Contact
               </a>
@@ -77,7 +77,7 @@ function Navbar() {
               onClick={() => setIsOpen(!isOpen)}
               aria-label={isOpen ? "Close menu" : "Open menu"}
               aria-expanded={isOpen}
-              className="lg:hidden text-slate-300 hover:text-sky-400 transition"
+              className="lg:hidden inline-flex min-h-11 min-w-11 items-center justify-center text-ink hover:text-accent-hover transition-colors duration-150"
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -85,27 +85,27 @@ function Navbar() {
 
           {/* Mobile navigation */}
           {isOpen && (
-            <div className="lg:hidden border-t border-slate-800 py-5">
+            <div className="mobile-menu lg:hidden border-t border-border py-5">
               <div className="flex flex-col gap-1">
                 {navLinks.map((link) => (
                   <a
                     key={link.href}
                     href={link.href}
                     onClick={() => setIsOpen(false)}
-                    className="rounded-md px-3 py-3 text-sm text-slate-400 hover:bg-slate-800/60 hover:text-slate-100 transition"
+                    className="rounded-control px-3 py-3 text-sm text-muted hover:bg-surface hover:text-ink transition-colors duration-150"
                   >
                     {link.label}
                   </a>
                 ))}
               </div>
 
-              <div className="flex items-center gap-5 mt-5 pt-5 border-t border-slate-800">
+              <div className="flex items-center gap-5 mt-5 pt-5 border-t border-border">
                 <a
                   href="https://github.com/MsdAmine"
                   target="_blank"
                   rel="noreferrer"
                   aria-label="GitHub"
-                  className="text-slate-500 hover:text-sky-400 transition"
+                  className="text-muted hover:text-accent-hover transition-colors duration-150"
                 >
                   <FaGithub size={19} />
                 </a>
@@ -115,7 +115,7 @@ function Navbar() {
                   target="_blank"
                   rel="noreferrer"
                   aria-label="LinkedIn"
-                  className="text-slate-500 hover:text-sky-400 transition"
+                  className="text-muted hover:text-accent-hover transition-colors duration-150"
                 >
                   <FaLinkedin size={19} />
                 </a>
@@ -123,7 +123,7 @@ function Navbar() {
                 <a
                   href="#contact"
                   onClick={() => setIsOpen(false)}
-                  className="ml-auto text-sm font-medium text-sky-400"
+                  className="ml-auto text-sm font-medium text-accent"
                 >
                   Contact →
                 </a>
