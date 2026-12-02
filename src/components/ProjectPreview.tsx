@@ -14,14 +14,11 @@ export default function ProjectPreview({ projects }: { projects: Project[] }) {
     let request = 0;
     let hovered: HTMLElement | null = null;
     let dismissed: HTMLElement | null = null;
-    let owner: HTMLElement | null = null;
     let point = { x: 0, y: 0 };
     let disposed = false;
     const hide = () => {
       request++;
       hovered = null;
-      owner?.removeAttribute("data-preview-active");
-      owner = null;
       node.dataset.visible = "false";
       cancelAnimationFrame(frame);
       frame = 0;
@@ -63,9 +60,6 @@ export default function ProjectPreview({ projects }: { projects: Project[] }) {
         });
         position();
         if (hovered) {
-          owner?.removeAttribute("data-preview-active");
-          owner = hovered;
-          owner.setAttribute("data-preview-active", "");
           node.dataset.visible = "true";
         }
       } catch {
@@ -76,7 +70,7 @@ export default function ProjectPreview({ projects }: { projects: Project[] }) {
       if (!enabled.matches || event.pointerType !== "mouse") { hide(); return; }
       const target = event.target instanceof Element ? event.target : null;
       const row = target?.closest<HTMLElement>("[data-project-preview]") ?? null;
-      if (!row || row === dismissed || target?.closest("a, button, summary") || document.documentElement.dataset.themeTransition) {
+      if (!row || row === dismissed || target?.closest("a, button, summary, .project-row-media") || document.documentElement.dataset.themeTransition) {
         if (!row) dismissed = null;
         hide(); return;
       }
