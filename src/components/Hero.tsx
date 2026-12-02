@@ -1,3 +1,4 @@
+import { ActionLink } from "./Action";
 import { TechnologyOrbit } from "./TechnologyVisuals";
 import { ArrowDown, ArrowUpRight, Download } from "lucide-react";
 
@@ -33,21 +34,21 @@ function Hero() {
             </p>
 
             <div className="mt-8 flex flex-col sm:flex-row gap-3" data-hero-reveal="actions">
-              <a href="#projects" className="action-primary">
+              <ActionLink href="#projects" variant="primary" magnetic>
                 Explore My Work
-                <ArrowDown size={16} aria-hidden="true" />
-              </a>
-              <a href="/cv/Amine-Moussaid-CV.pdf" download className="action-secondary">
-                <Download size={16} aria-hidden="true" />
+                <ArrowDown className="micro-icon micro-icon-down" size={16} aria-hidden="true" />
+              </ActionLink>
+              <ActionLink href="/cv/Amine-Moussaid-CV.pdf" download>
+                <Download className="micro-icon micro-icon-down" size={16} aria-hidden="true" />
                 Download CV
-              </a>
+              </ActionLink>
             </div>
             <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-muted" data-hero-reveal="links">
               <a href="https://github.com/MsdAmine" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 hover:text-accent-hover">
-                GitHub <ArrowUpRight size={15} aria-hidden="true" />
+                GitHub <ArrowUpRight className="micro-icon micro-icon-diagonal" size={15} aria-hidden="true" />
               </a>
               <a href="https://www.linkedin.com/in/amine-msd/" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 hover:text-accent-hover">
-                LinkedIn <ArrowUpRight size={15} aria-hidden="true" />
+                LinkedIn <ArrowUpRight className="micro-icon micro-icon-diagonal" size={15} aria-hidden="true" />
               </a>
             </div>
           </div>
