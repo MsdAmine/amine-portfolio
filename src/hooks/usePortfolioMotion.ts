@@ -1,17 +1,19 @@
 import { useEffect } from "react";
 import type Lenis from "lenis";
+import { useSectionMotion } from "./useSectionMotion";
 
 export function usePortfolioMotion() {
+  const updateParallax = useSectionMotion();
   useEffect(() => {
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
     const active = new Map<Element, Animation>();
-    const seen = new WeakSet<Element>();
     const temporaryFocus = new Set<HTMLElement>();
     let lenis: Lenis | undefined;
-    let observer: IntersectionObserver | undefined;
     let disposed = false;
     let generation = 0;
     let started = false;
+    let anchorGeneration = 0;
+    let anchorActive = false;
     let entranceFinished = false;
     let entranceFrame = 0;
     let removalFrame = 0;
@@ -23,6 +25,8 @@ export function usePortfolioMotion() {
 
     const settle = () => {
       entranceFinished = true;
+      anchorGeneration++;
+      anchorActive = false;
       cancelAnimationFrame(removalFrame);
       for (const timer of timers) clearTimeout(timer);
       timers.clear();
@@ -116,11 +120,21 @@ export function usePortfolioMotion() {
         const { default: SmoothScroll } = await import("lenis");
         if (disposed || current !== generation) return;
         lenis = new SmoothScroll({
-          autoRaf: true, lerp: 0.12, smoothWheel: true, syncTouch: false,
+          autoRaf: true, lerp: 0.1, smoothWheel: true, syncTouch: false,
           wheelMultiplier: 1, anchors: false, respectReducedMotion: true,
           prevent: (node) => node.id === "mobile-navigation",
         });
+        lenis.on("scroll", () => updateParallax.current());
+        updateParallax.current();
       } catch { /* Native scrolling remains available if initialization fails. */ }
+    };
+    const interruptScroll = () => {
+      if (anchorActive) {
+        anchorActive = false;
+        anchorGeneration++;
+        lenis?.reset();
+      }
+      interruptEntrance();
     };
     const preferenceChanged = () => { settle(); void configureScroll(); };
     const keyboard = (event: KeyboardEvent) => {
@@ -140,8 +154,11 @@ export function usePortfolioMotion() {
       event.preventDefault();
       settle();
       if (location.hash !== url.hash) history.pushState(null, "", url.hash);
-      lenis.scrollTo(target, { onComplete: () => {
-        if (disposed) return;
+      const request = ++anchorGeneration;
+      anchorActive = true;
+      lenis.scrollTo(target, { duration: 0.9, lerp: 0, easing: (t) => 1 - Math.pow(1 - t, 3), onComplete: () => {
+        if (disposed || request !== anchorGeneration) return;
+        anchorActive = false;
         if (!target.hasAttribute("tabindex")) {
           target.setAttribute("tabindex", "-1");
           temporaryFocus.add(target);
@@ -150,36 +167,14 @@ export function usePortfolioMotion() {
       } });
     };
 
-    try {
-      if (typeof IntersectionObserver === "function" && typeof Element.prototype.animate === "function") {
-        observer = new IntersectionObserver((entries) => {
-          let stagger = 0;
-          for (const entry of entries) {
-            if (!entry.isIntersecting || seen.has(entry.target)) continue;
-            seen.add(entry.target);
-            observer?.unobserve(entry.target);
-            if (reduced.matches || document.documentElement.dataset.themeTransition) continue;
-            try {
-              const animation = entry.target.animate([
-                { opacity: 0, transform: "translateY(12px)" },
-                { opacity: 1, transform: "translateY(0)" },
-              ], { duration: 420, delay: Math.min(stagger++ * 55, 165), easing: "cubic-bezier(0.22,1,0.36,1)", fill: "none" });
-              active.set(entry.target, animation);
-              void animation.finished.then(() => active.delete(entry.target), () => active.delete(entry.target));
-            } catch { /* Base styles always show the text. */ }
-          }
-        }, { threshold: 0.15, rootMargin: "0px 0px -5% 0px" });
-        document.querySelectorAll("main h2, .section-intro > p, .experience-entry > p, .education-record > p, .credential-card h4, #about .reading-copy > p").forEach((element) => observer?.observe(element));
-      }
-    } catch { observer?.disconnect(); }
     queueMicrotask(() => {
       if (!disposed) entranceFrame = requestAnimationFrame(startEntrance);
     });
     void configureScroll();
-    window.addEventListener("wheel", interruptEntrance, { passive: true });
-    window.addEventListener("touchstart", interruptEntrance, { passive: true });
+    window.addEventListener("wheel", interruptScroll, { passive: true, capture: true });
+    window.addEventListener("touchstart", interruptScroll, { passive: true, capture: true });
     window.addEventListener("scroll", interruptEntrance, { passive: true });
-    window.addEventListener("pointerdown", interruptEntrance, { passive: true });
+    window.addEventListener("pointerdown", interruptScroll, { passive: true, capture: true });
     reduced.addEventListener("change", preferenceChanged);
     window.addEventListener("portfolio:motion-settle", settle);
     window.addEventListener("keydown", keyboard, true);
@@ -192,13 +187,12 @@ export function usePortfolioMotion() {
       disposed = true;
       cancelAnimationFrame(entranceFrame);
       generation++;
-      observer?.disconnect();
       if (started) settle();
       lenis?.destroy();
-      window.removeEventListener("wheel", interruptEntrance);
-      window.removeEventListener("touchstart", interruptEntrance);
+      window.removeEventListener("wheel", interruptScroll, true);
+      window.removeEventListener("touchstart", interruptScroll, true);
       window.removeEventListener("scroll", interruptEntrance);
-      window.removeEventListener("pointerdown", interruptEntrance);
+      window.removeEventListener("pointerdown", interruptScroll, true);
       for (const element of temporaryFocus) element.removeAttribute("tabindex");
       reduced.removeEventListener("change", preferenceChanged);
       window.removeEventListener("portfolio:motion-settle", settle);
@@ -209,5 +203,5 @@ export function usePortfolioMotion() {
       window.removeEventListener("hashchange", navigation);
       window.removeEventListener("pagehide", settle);
     };
-  }, []);
+  }, [updateParallax]);
 }
