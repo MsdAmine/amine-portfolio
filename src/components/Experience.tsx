@@ -1,17 +1,18 @@
+import MotionHeading from "./MotionHeading";
 import { ArrowUpRight } from "lucide-react";
 import { experiences } from "../data/profile";
 
 function Experience() {
   return (
-    <section id="experience" className="section-space">
+    <section data-motion-group id="experience" className="section-space">
       <div className="page-container">
         <div className="section-intro">
-          <p className="mb-3 font-medium text-accent">Experience</p>
-          <h2 className="heading-section">Professional experience.</h2>
+          <p data-motion-reveal className="mb-3 font-medium text-accent">Experience</p>
+          <MotionHeading className="heading-section">{"Professional experience."}</MotionHeading>
         </div>
         <ol className="experience-timeline">
           {experiences.map((experience) => (
-            <li key={experience.id} className="grid gap-4 border-t border-border py-7 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-8">
+            <li data-motion-reveal key={experience.id} className="grid gap-4 border-t border-border py-7 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-8">
               <p className="text-sm text-muted md:pt-1">
                 <time dateTime={experience.start}>{experience.startLabel}</time>
                 <span> – </span>

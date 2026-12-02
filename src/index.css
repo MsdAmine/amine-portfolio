@@ -642,3 +642,13 @@ html.lenis { scroll-behavior: auto; }
   #home > .page-container { padding-bottom: clamp(3rem, 7vw, 6rem); }
   #about { padding-top: clamp(2.5rem, 6vw, 5rem); }
 }
+
+/* Section motion is opt-in and leaves base content readable if enhancement fails. */
+@layer components {
+  .section-heading-mask { display: inline-block; overflow: clip; vertical-align: bottom; padding-block: 0.12em; margin-block: -0.12em; }
+  .section-heading-word { display: inline-block; }
+  @media (prefers-reduced-motion: no-preference) {
+    [data-motion-heading][data-motion-pending] .section-heading-word { transform: translateY(115%); }
+    [data-motion-reveal][data-motion-pending] { opacity: 0; transform: translateY(12px); }
+  }
+}

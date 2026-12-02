@@ -1,3 +1,4 @@
+import MotionHeading from "./MotionHeading";
 import { useState } from "react";
 import { TechnologyConstellation } from "./TechnologyVisuals";
 import { secondaryExposure, skillCategories } from "../data/profile";
@@ -17,17 +18,17 @@ function TechnologyTile({ skill }: { skill: TechnologySkill }) {
 function Skills() {
   const [selectedCategory, setSelectedCategory] = useState("backend");
   return (
-    <section id="skills" className="section-space">
+    <section data-motion-group id="skills" className="section-space">
       <div className="page-container">
         <div className="section-intro">
-          <p className="mb-3 font-medium text-accent">Skills &amp; Technologies</p>
-          <h2 className="heading-section mb-5">Development, architecture &amp; software quality.</h2>
-          <p className="text-muted">A practical toolkit across internships and projects, centered on Java/backend development and software quality.</p>
+          <p data-motion-reveal className="mb-3 font-medium text-accent">Skills &amp; Technologies</p>
+          <MotionHeading className="heading-section mb-5">{"Development, architecture & software quality."}</MotionHeading>
+          <p data-motion-reveal className="text-muted">A practical toolkit across internships and projects, centered on Java/backend development and software quality.</p>
         </div>
         <TechnologyConstellation selected={selectedCategory} onSelect={setSelectedCategory} />
         <div>
           {skillCategories.map((category, index) => (
-            <article key={category.id} aria-labelledby={`skills-${category.id}`} data-highlighted={selectedCategory === category.id} className="skill-category">
+            <article data-motion-reveal key={category.id} aria-labelledby={`skills-${category.id}`} data-highlighted={selectedCategory === category.id} className="skill-category">
               <h3 id={`skills-${category.id}`} className={`text-lg font-semibold leading-snug ${index < 2 ? "text-accent" : "text-ink"}`}>{category.title}</h3>
               <div className={category.id === "quality" ? "skill-testing-groups" : "min-w-0"}>
                 {category.groups.map((group) => (
