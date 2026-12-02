@@ -28,7 +28,7 @@ function Hero() {
                 Final-year software engineering student at EMSI.
               </p>
             </div>
-            <p className="mt-4 max-w-intro text-lead text-muted" data-hero-reveal="copy">
+            <p className="mt-6 max-w-[42ch] text-lead text-muted" data-hero-reveal="copy">
               Focused on backend development with Java and Spring Boot, with a
               particular interest in distributed systems and secure applications.
             </p>
