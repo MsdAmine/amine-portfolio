@@ -1,3 +1,4 @@
+import { ActionLink, ActionButton } from "./Action";
 import MotionHeading from "./MotionHeading";
 import { useState } from "react";
 import { ArrowUpRight, Copy, Download, Mail } from "lucide-react";
@@ -51,25 +52,25 @@ function Contact() {
               {email}
             </a>
             <div className="mt-5 flex flex-wrap gap-3">
-              <a href={emailHref} className="action-primary">
-                <Mail size={17} aria-hidden="true" />Email me
-              </a>
-              <button type="button" onClick={() => void copyEmail()} disabled={copying} className="action-secondary disabled:cursor-wait">
-                <Copy size={16} aria-hidden="true" />{copying ? "Copying…" : "Copy email"}
-              </button>
+              <ActionLink href={emailHref} variant="primary" magnetic>
+                <Mail className="micro-icon micro-icon-diagonal" size={17} aria-hidden="true" />Email me
+              </ActionLink>
+              <ActionButton type="button" onClick={() => void copyEmail()} disabled={copying} className="disabled:cursor-wait">
+                <Copy className="micro-icon micro-icon-diagonal" size={16} aria-hidden="true" />{copying ? "Copying…" : "Copy email"}
+              </ActionButton>
             </div>
             <p role="status" aria-live="polite" aria-atomic="true" className="mt-3 min-h-12 text-sm text-muted">{copyStatus}</p>
 
             <div className="flex flex-wrap gap-x-6 gap-y-1 border-t border-border pt-3">
               <a href="https://www.linkedin.com/in/amine-msd/" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-ink hover:text-accent-hover">
-                <FaLinkedin size={17} aria-hidden="true" />LinkedIn<ArrowUpRight size={14} aria-hidden="true" />
+                <FaLinkedin size={17} aria-hidden="true" />LinkedIn<ArrowUpRight className="micro-icon micro-icon-diagonal" size={14} aria-hidden="true" />
               </a>
               <a href="https://github.com/MsdAmine" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-ink hover:text-accent-hover">
-                <FaGithub size={17} aria-hidden="true" />GitHub<ArrowUpRight size={14} aria-hidden="true" />
+                <FaGithub size={17} aria-hidden="true" />GitHub<ArrowUpRight className="micro-icon micro-icon-diagonal" size={14} aria-hidden="true" />
               </a>
             </div>
             <a href="/cv/Amine-Moussaid-CV.pdf" download className="mt-2 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-muted hover:text-accent-hover">
-              <Download size={16} aria-hidden="true" />Download CV
+              <Download className="micro-icon micro-icon-down" size={16} aria-hidden="true" />Download CV
             </a>
           </div>
         </div>
