@@ -57,7 +57,7 @@ function Navbar() {
                 <a
                   key={link.href}
                   href={link.href}
-                  className="inline-flex min-h-11 items-center text-sm text-muted hover:text-ink"
+                  className="nav-micro-link inline-flex min-h-11 items-center text-sm text-muted hover:text-ink"
                 >
                   {link.label}
                 </a>

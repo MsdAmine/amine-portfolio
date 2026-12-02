@@ -24,7 +24,7 @@ function Experience() {
                 <p className="mt-4 max-w-reading text-muted">{experience.description}</p>
                 {experience.projectLink && (
                   <a href={experience.projectLink.href} className="mt-3 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-ink underline underline-offset-4 hover:text-accent-hover">
-                    {experience.projectLink.label}<ArrowUpRight size={16} aria-hidden="true" />
+                    {experience.projectLink.label}<ArrowUpRight className="micro-icon micro-icon-diagonal" size={16} aria-hidden="true" />
                   </a>
                 )}
               </article>
