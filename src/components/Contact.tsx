@@ -1,3 +1,4 @@
+import MotionHeading from "./MotionHeading";
 import { useState } from "react";
 import { ArrowUpRight, Copy, Download, Mail } from "lucide-react";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
@@ -26,25 +27,25 @@ function Contact() {
   }
 
   return (
-    <section id="contact" className="section-space">
+    <section data-motion-group id="contact" className="section-space">
       <div className="page-container">
         <div className="contact-composition grid gap-8 border-t border-border pt-8 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] lg:gap-12 lg:pt-10">
           <div className="min-w-0">
-            <p className="mb-3 font-medium text-accent">Contact</p>
-            <h2 className="heading-section max-w-[14ch]">Let’s build reliable software.</h2>
-            <p className="mt-6 max-w-intro text-lead text-muted">
+            <p data-motion-reveal className="mb-3 font-medium text-accent">Contact</p>
+            <MotionHeading className="heading-section max-w-[14ch]">{"Let’s build reliable software."}</MotionHeading>
+            <p data-motion-reveal className="mt-6 max-w-intro text-lead text-muted">
               Looking for a software engineering intern? I’m interested in
               Java/Spring Boot development, secure full-stack applications, and
               software quality.
             </p>
-            <p className="mt-6 max-w-intro text-base font-medium text-ink">
+            <p data-motion-reveal className="mt-6 max-w-intro text-base font-medium text-ink">
               {profile.availability.split(/(February 2027)/).map((part, index) =>
                 part === "February 2027" ? <strong key={index} className="font-semibold text-accent">{part}</strong> : part,
               )}
             </p>
           </div>
 
-          <div className="min-w-0 border-t border-border pt-6 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
+          <div data-motion-reveal className="min-w-0 border-t border-border pt-6 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
             <h3 className="text-sm font-medium text-muted">Start a conversation</h3>
             <a href={emailHref} className="mt-3 inline-flex min-h-11 items-center break-all text-lg font-semibold text-ink underline decoration-border-strong underline-offset-4 hover:text-accent-hover">
               {email}
