@@ -1,3 +1,4 @@
+import { ActionLink } from "./Action";
 import { useState } from "react";
 import { skillCategories } from "../data/profile";
 
@@ -48,7 +49,7 @@ export function TechnologyConstellation({ selected, onSelect }: { selected: stri
       </div>
       <div className="constellation-detail" aria-live="polite">
         <div><p className="studio-eyebrow">Connected by discipline</p><h3>{category.title}</h3><p>Connections represent skill categories, not project integrations.</p></div>
-        <a href={`#skills-${category.id}`} className="action-secondary">Explore category <span aria-hidden="true">↗</span></a>
+        <ActionLink href={`#skills-${category.id}`}>Explore category <span aria-hidden="true">↗</span></ActionLink>
       </div>
     </div>
   );
