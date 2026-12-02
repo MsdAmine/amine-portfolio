@@ -1,3 +1,4 @@
+import MotionHeading from "./MotionHeading";
 import { ArrowUpRight, ExternalLink } from "lucide-react";
 import { featuredProjects, otherProjects } from "../data/projects";
 import type { Project } from "../data/projects";
@@ -36,17 +37,17 @@ function ProjectScreenshots({ project }: { project: Project }) {
 
 function Projects() {
   return (
-    <section id="projects" className="section-space">
+    <section data-motion-group id="projects" className="section-space">
       <div className="page-container">
         <div className="section-intro">
-          <p className="mb-3 font-medium text-accent">Selected work</p>
-          <h2 className="heading-section mb-6">Engineering in practice.</h2>
-          <p className="text-lead text-muted">Selected projects exploring backend systems, secure applications, and full-stack development.</p>
+          <p data-motion-reveal className="mb-3 font-medium text-accent">Selected work</p>
+          <MotionHeading className="heading-section mb-6">{"Engineering in practice."}</MotionHeading>
+          <p data-motion-reveal className="text-lead text-muted">Selected projects exploring backend systems, secure applications, and full-stack development.</p>
         </div>
 
         <div className="featured-projects">
           {featuredProjects.map((project, index) => (
-            <article key={project.id} aria-labelledby={`${project.id}-title`} className={`featured-project featured-project-${index + 1}`}>
+            <article data-motion-reveal key={project.id} aria-labelledby={`${project.id}-title`} className={`featured-project featured-project-${index + 1}`}>
               <div className="project-feature-layout">
                 <div className="min-w-0">
                   <p className="mb-4 text-xs font-mono text-muted">0{index + 1} / {project.category}</p>
@@ -75,7 +76,7 @@ function Projects() {
           </div>
           <div className="project-secondary-grid">
             {otherProjects.map((project) => (
-              <article key={project.id} aria-labelledby={`${project.id}-title`} className="secondary-project min-w-0">
+              <article data-motion-reveal key={project.id} aria-labelledby={`${project.id}-title`} className="secondary-project min-w-0">
                 <p className="mb-3 text-xs text-muted">{project.category}</p>
                 <div className="flex flex-wrap items-center gap-3">
                   <h4 id={`${project.id}-title`} className="heading-item">{project.title}</h4>
