@@ -10,16 +10,38 @@ export function useSectionMotion() {
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
     const desktop = matchMedia("(min-width: 1024px) and (pointer: fine)");
     const active = new Map<Element, Animation[]>();
+    const pending = new Set<Element>();
+    const visibleSince = new Map<Element, number>();
+    const animationTimeouts = new Map<Element, ReturnType<typeof setTimeout>>();
     const seen = new WeakSet<Element>();
     const targets = Array.from(document.querySelectorAll<HTMLElement>(targetSelector));
     const decoration = document.querySelector<HTMLElement>(".constellation-map");
     let decorationVisible = false;
     let observer: IntersectionObserver | undefined;
+    let watchdog: ReturnType<typeof setInterval> | undefined;
 
     const finish = (target: Element) => {
+      seen.add(target);
       target.removeAttribute("data-motion-pending");
+      pending.delete(target);
+      visibleSince.delete(target);
+      clearTimeout(animationTimeouts.get(target));
+      animationTimeouts.delete(target);
       active.get(target)?.forEach((animation) => animation.cancel());
       active.delete(target);
+    };
+    const checkPending = () => {
+      const now = performance.now();
+      for (const target of pending) {
+        const rect = target.getBoundingClientRect();
+        if (rect.top < innerHeight && rect.bottom > 0) {
+          const since = visibleSince.get(target) ?? now;
+          visibleSince.set(target, since);
+          // Independent of observer delivery; delayed callbacks cannot hide it again.
+          if (now - since >= 1000) finish(target);
+        } else visibleSince.delete(target);
+      }
+      if (!pending.size && !active.size) clearInterval(watchdog);
     };
     const settleVisible = () => {
       for (const target of targets) {
@@ -72,28 +94,43 @@ export function useSectionMotion() {
             groups.set(group, order + 1);
             try {
               const words = entry.target.querySelectorAll(".section-heading-word");
-              const animations = words.length
-                ? Array.from(words, (word, index) => word.animate([
-                  { transform: "translateY(115%)" }, { transform: "translateY(0)" },
-                ], { duration: 650, delay: Math.min(index * 35, 140), easing, fill: "backwards" }))
-                : [entry.target.animate([
-                  { opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "translateY(0)" },
-                ], { duration: 450, delay: Math.min(order * 60, 180), easing, fill: "backwards" })];
+              // Register first so a partial word reveal is also canceled if setup throws.
+              const animations: Animation[] = [];
               active.set(entry.target, animations);
+              if (words.length) words.forEach((word, index) => animations.push(word.animate([
+                  { transform: "translateY(115%)" }, { transform: "translateY(0)" },
+                ], { duration: 650, delay: Math.min(index * 35, 140), easing, fill: "backwards" })));
+              else animations.push(entry.target.animate([
+                  { opacity: 0, transform: "translateY(12px)" }, { opacity: 1, transform: "translateY(0)" },
+                ], { duration: 450, delay: Math.min(order * 60, 180), easing, fill: "backwards" }));
               entry.target.removeAttribute("data-motion-pending");
+              pending.delete(entry.target);
+              visibleSince.delete(entry.target);
+              // Normal reveals finish within 790ms; paused/stalled animations must release too.
+              animationTimeouts.set(entry.target, setTimeout(() => finish(entry.target), 1200));
               void Promise.all(animations.map((animation) => animation.finished)).then(() => {
-                if (active.get(entry.target) === animations) active.delete(entry.target);
-              }, () => {});
+                if (active.get(entry.target) === animations) {
+                  active.delete(entry.target);
+                  clearTimeout(animationTimeouts.get(entry.target));
+                  animationTimeouts.delete(entry.target);
+                }
+              }, () => {
+                if (active.get(entry.target) === animations) finish(entry.target);
+              });
             } catch { finish(entry.target); }
           }
         }, { threshold: 0, rootMargin: "0px 0px -6% 0px" });
         targets.forEach((target) => {
-          if (!reduced.matches) target.setAttribute("data-motion-pending", "");
+          if (!reduced.matches) {
+            target.setAttribute("data-motion-pending", "");
+            pending.add(target);
+          }
           observer?.observe(target);
         });
         if (decoration) observer.observe(decoration);
       }
     } catch { targets.forEach(finish); observer?.disconnect(); }
+    if (pending.size) watchdog = setInterval(checkPending, 250);
 
     reduced.addEventListener("change", preferenceChanged);
     desktop.addEventListener("change", update);
@@ -104,6 +141,7 @@ export function useSectionMotion() {
     window.addEventListener("pagehide", settleVisible);
     return () => {
       observer?.disconnect();
+      clearInterval(watchdog);
       targets.forEach(finish);
       decoration?.style.removeProperty("background-position");
       updateParallax.current = () => {};
