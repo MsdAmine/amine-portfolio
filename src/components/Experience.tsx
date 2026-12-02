@@ -12,7 +12,7 @@ function Experience() {
         </div>
         <ol className="experience-timeline">
           {experiences.map((experience) => (
-            <li data-motion-reveal key={experience.id} className="grid gap-4 border-t border-border py-7 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-8">
+            <li data-motion-reveal key={experience.id} className="grid gap-4 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-8">
               <p className="text-sm text-muted md:pt-1">
                 <time dateTime={experience.start}>{experience.startLabel}</time>
                 <span> – </span>
