@@ -16,9 +16,9 @@ function ProjectLinks({ project }: { project: Project }) {
   return (
     <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
       <a href={project.github} target="_blank" rel="noreferrer" aria-label={`View ${project.title} on GitHub`} className="inline-flex min-h-11 items-center gap-2 hover:text-accent-hover">
-        GitHub <ArrowUpRight size={15} aria-hidden="true" />
+        GitHub <ArrowUpRight className="micro-icon micro-icon-diagonal" size={15} aria-hidden="true" />
       </a>
-      {project.live && <a href={project.live} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 hover:text-accent-hover">Live project <ExternalLink size={15} aria-hidden="true" /></a>}
+      {project.live && <a href={project.live} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 hover:text-accent-hover">Live project <ExternalLink className="micro-icon micro-icon-diagonal" size={15} aria-hidden="true" /></a>}
     </div>
   );
 }
@@ -72,7 +72,7 @@ function Projects() {
         <div className="mt-16 lg:mt-24">
           <div className="mb-8 flex flex-wrap items-center justify-between gap-4">
             <h3 className="heading-item">More work</h3>
-            <a href="https://github.com/MsdAmine" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-accent-hover">View GitHub <ArrowUpRight size={15} aria-hidden="true" /></a>
+            <a href="https://github.com/MsdAmine" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm text-muted hover:text-accent-hover">View GitHub <ArrowUpRight className="micro-icon micro-icon-diagonal" size={15} aria-hidden="true" /></a>
           </div>
           <div className="project-editorial-list">
             {otherProjects.map((project, index) => <ProjectRow key={project.id} project={project} index={index + featuredProjects.length} />)}
