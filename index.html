@@ -21,6 +21,12 @@
     <meta name="author" content="Amine Moussaid" />
 
     <meta name="theme-color" content="#F7F6F2" />
+    <style>
+      /* Reserve native scrollbar space before React or the main stylesheet loads. */
+      html { overflow-y: scroll; scrollbar-gutter: stable; background: #f7f6f2; }
+      html[data-theme="dark"] { background: #111315; }
+      body { margin: 0; background: inherit; }
+    </style>
     <script>
       (() => {
         let preference = "system";
@@ -90,22 +96,36 @@
 
   <body>
     <style>
-      #portfolio-boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #f7f6f2; color: #181818; pointer-events: none; animation: boot-expire 1ms 1800ms forwards; }
+      /* Independent expiry remains available even if the app fails to initialize. */
+      #portfolio-boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--theme-canvas, #f7f6f2); color: var(--theme-ink, #181818); pointer-events: none; animation: boot-expire 1ms 6000ms forwards; }
+      #portfolio-boot[data-motion-owned] { animation-name: boot-owned-expire; }
       #portfolio-boot[hidden] { display: none; }
-      [data-theme="dark"] #portfolio-boot { background: #111315; color: #f2f2f0; }
-      .boot-wordmark { font: 600 3rem/1 system-ui, sans-serif; letter-spacing: -0.08em; }
-      .boot-wordmark::after { content: ''; display: block; margin-top: 1rem; height: 2px; background: #3459d1; transform-origin: left; animation: boot-line 700ms ease-in-out alternate 3; }
-      [data-theme="dark"] .boot-wordmark::after { background: #819bff; }
-      @keyframes boot-line { from { transform: scaleX(0.15); } to { transform: scaleX(1); } }
+      [data-theme="dark"] #portfolio-boot { background: var(--theme-canvas, #111315); color: var(--theme-ink, #f2f2f0); }
+      .boot-greeting { box-sizing: border-box; width: 100%; font: 500 clamp(2rem, 6vw, 5rem)/1.4 system-ui, sans-serif; letter-spacing: -0.045em; text-align: center; padding: 1rem; }
+      .boot-greeting[lang="ar"] { letter-spacing: normal; }
       @keyframes boot-expire { to { opacity: 0; visibility: hidden; } }
+      @keyframes boot-owned-expire { to { opacity: 0; visibility: hidden; } }
       @media (prefers-reduced-motion: reduce) { #portfolio-boot { display: none; } }
     </style>
-    <div id="portfolio-boot" hidden aria-hidden="true"><span class="boot-wordmark">AM</span></div>
+    <div id="portfolio-boot" hidden aria-hidden="true"><span class="boot-greeting" lang="en">Hello</span></div>
     <script>
       (() => {
         const navigation = performance.getEntriesByType("navigation")[0];
-        if (!location.hash && navigation?.type !== "back_forward" && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-          document.getElementById("portfolio-boot").hidden = false;
+        let visited = false;
+        try { visited = sessionStorage.getItem("portfolio-intro-seen") === "true"; } catch { /* Intro still works without storage. */ }
+        if (!visited && !location.hash && navigation?.type !== "back_forward" && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          const loader = document.getElementById("portfolio-boot");
+          loader.dataset.started = String(performance.now());
+          loader.hidden = false;
+          // Input can arrive before React loads; never cover a user's first interaction.
+          const controller = new AbortController();
+          const cancel = () => { loader.hidden = true; controller.abort(); };
+          const timeout = setTimeout(cancel, 6000);
+          controller.signal.addEventListener("abort", () => clearTimeout(timeout));
+          for (const event of ["keydown", "focusin", "wheel", "touchstart", "pointerdown", "scroll", "pagehide", "hashchange", "popstate"]) {
+            window.addEventListener(event, cancel, { passive: true, signal: controller.signal });
+          }
+          window.addEventListener("portfolio:intro-ready", () => controller.abort(), { once: true, signal: controller.signal });
         }
       })();
     </script>
