@@ -668,10 +668,6 @@ html.lenis { scroll-behavior: auto; }
   .project-row-images { display: flex; align-items: center; justify-content: center; gap: 1rem; aspect-ratio: 8 / 5; width: 100%; }
   .project-row-images img { display: block; width: 100%; height: 100%; min-width: 0; object-fit: contain; }
   .project-row-images-portrait img { width: calc(50% - 0.5rem); }
-  .project-row-media .project-row-images, .project-row-media .project-architecture-svg { transition: opacity 180ms ease; }
-  @media (min-width: 64rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-    [data-preview-active] .project-row-media .project-row-images, [data-preview-active] .project-row-media .project-architecture-svg { opacity: 0; }
-  }
   .project-floating-preview { position: fixed; top: 0; left: 0; width: 340px; height: 238px; z-index: 45; pointer-events: none; opacity: 0; visibility: hidden; background: var(--theme-surface); border: 1px solid var(--theme-border); box-shadow: var(--studio-shadow); transition: opacity 180ms ease, visibility 180ms; }
   .project-floating-preview[data-visible='true'] { opacity: 1; visibility: visible; }
   .project-preview-layer { position: absolute; inset: 0; padding: 0.75rem; opacity: 0; transition: opacity 200ms ease; }
