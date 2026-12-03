@@ -1,26 +1,26 @@
 # V3 visual approval prototype
 
-The selected typography is now Playfair Display Italic 500, with Semibold Italic 600 for AM and Inter Medium 500 for controls. Current desktop/mobile captures are in `artifacts/v3/font-selection/review.html`; see [selected-typography.md](selected-typography.md). The earlier reviews remain archived. Phase 4 has not started.
+The selected typography remains Playfair Display Italic 500, with Semibold Italic 600 for AM and Inter Medium 500 for controls. Phase 4.1 routing is implemented in the current checkout from checkpoint `39e8dda`; see [phase-4-1-routing.md](phase-4-1-routing.md). The earlier visual and typography reviews remain archived.
 
-Scope: phases 1–3 only. No production routing, horizontal-scroll implementation, commits, pushes, or deployments.
+Scope: through Phase 4.1 only. Stop before Phase 4.2 project inventory and screenshot preparation. No horizontal-scroll implementation, commits, pushes, or deployments.
 
 The concept board supplied by Amine is the primary visual acceptance reference. Static compositions and the detailed artwork prototype require Amine's explicit visual approval before phase 4.
 
 V3 has one cream/orange/black light theme. Private repositories are excluded from public-facing content. Forks must carry upstream attribution and may not imply original authorship.
 
-This worktree is isolated from the existing functional V2 portfolio.
+V3 and V2 retain independent entry points, commands and build outputs. No additional worktree was created for Phase 4.1.
 
 ## Open the visual review
 
 The browser evidence and recording are in `artifacts/v3/review.html`. Open that local file after generating the review; it works without a running Vite server. `artifacts/` is ignored and is not production content.
 
-For the live prototype, run `npm run dev:v3 -- --port 5193 --strictPort` from this worktree and open `http://127.0.0.1:5193/exhibition.html?view=review`.
+For V3, run `npm run dev:v3 -- --port 5193 --strictPort` from the current checkout and open `http://127.0.0.1:5193/` or `/review`. Existing preview links still redirect to their canonical routes.
 
 The existing V2 retains `index.html`, `src/main.tsx`, `src/App.tsx`, its stylesheet, content modules and assets. V3 uses `exhibition.html` and `src/v3/main.tsx`; `npm run build:v3` writes only `dist-v3/`. Normal V2 development/build commands remain available.
 
 ## Approved dependency strategy
 
-Installed for the artwork prototype: GSAP, its React integration, Three.js, and Three.js types. ScrollTrigger is included with GSAP but the horizontal-scroll journey has not been implemented. React Router is intentionally deferred until approved phase 4. Lenis remains unchanged for V2 and is not instantiated by V3.
+Installed for the artwork prototype: GSAP, its React integration, Three.js, and Three.js types. React Router is now installed for Phase 4.1. ScrollTrigger is included with GSAP but the horizontal-scroll journey has not been implemented. Lenis remains unchanged for V2 and is not instantiated by V3.
 
 ## Reproduce the evidence
 
@@ -35,6 +35,6 @@ Installed for the artwork prototype: GSAP, its React integration, Three.js, and 
 
 Capture and encoding scripts document host-specific Chrome/FFmpeg paths. They are review utilities, not production dependencies. The reference image remains the unmodified user-supplied board, copied only into the ignored local evidence folder.
 
-## Mandatory gate
+## Current boundary
 
-Present the static compositions and detailed engineering artwork prototype together. Wait for Amine's explicit visual approval before any phase-4 work. The completed review package is not approval. Do not implement production routes, the horizontal journey, typed loading or circular transitions until the gate is passed. Commits, pushes and deployments remain prohibited.
+Amine authorized Phase 4.1 only. Routing, independent pages and error handling are complete; stop before Phase 4.2 project inventory and screenshot preparation. The horizontal journey, typed loading and circular transitions remain for later approved work. Commits, pushes and deployments remain prohibited.

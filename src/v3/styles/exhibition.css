@@ -345,3 +345,6 @@ svg { display: block; }
   font-kerning: normal;
   font-feature-settings: "kern" 1, "liga" 1;
 }
+
+.route-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.route-feedback .page-footer { margin-top: 80px; }
