@@ -44,7 +44,7 @@ function Navbar() {
           <div className="h-16 flex items-center justify-between">
             <a
               href="#home"
-              aria-label="Amine Moussaid — home"
+              aria-label="AM — Amine Moussaid — home"
               onClick={() => setIsOpen(false)}
               className="inline-flex min-h-11 items-center gap-2 text-xl font-semibold tracking-tight text-ink hover:text-accent-hover"
             >
