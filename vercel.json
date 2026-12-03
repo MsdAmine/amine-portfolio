@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), clipboard-write=(self)"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'none'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; form-action 'none'; script-src 'self' 'sha256-SRl9JC1yyCCWOQvJT77kr1xS1VvS11ejeYqDg7bwzTM=' 'sha256-b2t7RgiFJCYqnJ2hGK42U/c0oC0pIkHs3dt67tyCn1k='; script-src-attr 'none'; style-src 'self' https://fonts.googleapis.com 'sha256-Ml/Eznmo/xkLh8Ivi6x1TyHXCqQaCrj4BRMynbJ7hZI=' 'sha256-SHC0oHow1g4NIRmf09P4kuD6ByACejF9jswR9BFl4Ig='; style-src-attr 'none'; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com"
+        }
+      ]
+    }
+  ]
+}
