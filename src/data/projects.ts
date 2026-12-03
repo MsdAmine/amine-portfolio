@@ -210,7 +210,7 @@ export const featuredProjects: FeaturedProject[] = [
       "kind": "screenshots",
       "images": [
         {
-          "src": "/projects/cspj-mail.png",
+          "src": "/projects/cspj-mail.webp",
           "alt": "CSPJ Mini-Mail administration dashboard preview",
           "width": 1917,
           "height": 927
