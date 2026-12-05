@@ -1,0 +1,32 @@
+[
+  {
+    "selection": "desktop-01-empty-1440.png",
+    "url": "/exhibition/projects/ckd/desktop-01-empty-1440.webp",
+    "width": 1440,
+    "height": 900,
+    "approval": "User visual review approved; retained 2026-12-05",
+    "sourceSha256": "790d0552f1a40487409f096bb8c2d1adb3e06fbd4910abce2cace506338b994c",
+    "preparedSha256": "617956ab479a4056f946777cde5012d24ac97ad13df0a960c40908143cfc40cc",
+    "caption": "Actual educational CKD Streamlit interface with synthetic inputs. Not a diagnosis or performance claim."
+  },
+  {
+    "selection": "desktop-04-result-1440.png",
+    "url": "/exhibition/projects/ckd/desktop-04-result-1440.webp",
+    "width": 1440,
+    "height": 900,
+    "approval": "User visual review approved; retained 2026-12-05",
+    "sourceSha256": "896af6e9aac509488218e2307992aceef355735ed34259639557431d14f826d0",
+    "preparedSha256": "d0b5f2a8a166e9a38c094642f422e5a267ae9d7c97b630edff6b504ec61bfb4b",
+    "caption": "Actual educational CKD Streamlit interface with synthetic inputs. Not a diagnosis or performance claim."
+  },
+  {
+    "selection": "mobile-02-result-390.png",
+    "url": "/exhibition/projects/ckd/mobile-02-result-390.webp",
+    "width": 390,
+    "height": 844,
+    "approval": "User visual review approved; retained 2026-12-05",
+    "sourceSha256": "22999a80867c80ab3e291af358bf1490d8d41f1c1586e37379fd226b5f73dd04",
+    "preparedSha256": "0b3c8d3b3014a68149bfb17653ee1caddb1ec3145ed5b6e60ccbd9ef9a7e25a8",
+    "caption": "Actual educational CKD Streamlit interface with synthetic inputs. Not a diagnosis or performance claim."
+  }
+]
