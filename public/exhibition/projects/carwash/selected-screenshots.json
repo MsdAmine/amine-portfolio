@@ -1,0 +1,77 @@
+[
+  {
+    "project": "carwash",
+    "selection": "desktop-03-administration@2x.png",
+    "role": "primary",
+    "url": "/exhibition/projects/carwash/desktop-03-administration@2x.webp",
+    "width": 2880,
+    "height": 2000,
+    "caption": "Administration dashboard with fictional demo data and original programmatic illustrations substituted only in the isolated capture copy. Images depict no real customer, vehicle or business; dashboard ledger amounts are synthetic.",
+    "alt": "Administration dashboard showing fictional demo records and substituted original illustrations.",
+    "approval": "User approved the illustrated recaptures: administration primary, booking service selection and staff started-job workflow supporting.",
+    "capturedAt": "2026-12-06T01:02:49.822Z",
+    "sourceRepository": "https://github.com/MsdAmine/Car-Wash-Management-System",
+    "sourceRevision": "f1c2921f5516b9423a01cdbaeaff04494d306286",
+    "sourceAssetSha256": "873f96234a27405f58731241887ae69103914aa0033a4fca42d67d40c74459f7",
+    "preparedSha256": "f514990bf4b6a70cabb7cb264202faadc71acfbf44e5ef8838ac76b3110aa19c",
+    "provenance": {
+      "method": "Actual browser capture of an isolated application with fresh PostgreSQL and fictional data; real role logins, booking submission and staff Start wash action.",
+      "captureModification": "Only 12 bundled image files replaced with original programmatic demo illustrations. Backend, components, styles, image dimensions and filenames preserved.",
+      "fixture": "Six fictional carwash-demo.test accounts, four services, three demo vehicles, two staff records, ten final demo bookings and five synthetic ledger entries. No real payment or customer records.",
+      "imagery": "Twelve original deterministic Python/Pillow geometric illustrations replaced bundled photos/avatars only in the isolated capture copy. No third-party raster photos, external fonts, logos or real-person likeness used. Not a claim about original production imagery.",
+      "imageProvenance": "/exhibition/projects/carwash/demo-illustrations.json",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "originalRepositoryPreserved": true
+    }
+  },
+  {
+    "project": "carwash",
+    "selection": "desktop-01-booking-services@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/carwash/desktop-01-booking-services@2x.webp",
+    "width": 2880,
+    "height": 2000,
+    "caption": "Booking service selection with fictional demo data and original programmatic illustrations substituted only in the isolated capture copy. Images depict no real customer, vehicle or business; dashboard ledger amounts are synthetic.",
+    "alt": "Booking service selection showing fictional demo records and substituted original illustrations.",
+    "approval": "User approved the illustrated recaptures: administration primary, booking service selection and staff started-job workflow supporting.",
+    "capturedAt": "2026-12-06T01:02:49.822Z",
+    "sourceRepository": "https://github.com/MsdAmine/Car-Wash-Management-System",
+    "sourceRevision": "f1c2921f5516b9423a01cdbaeaff04494d306286",
+    "sourceAssetSha256": "ac12ba2f2713f7b32591796713fcac67cea3b606ad6cbafcafdca706d7594f1a",
+    "preparedSha256": "047282b4bc79682a1c574727049a07aee10595d1e2d178309e5cf4155bb40bf0",
+    "provenance": {
+      "method": "Actual browser capture of an isolated application with fresh PostgreSQL and fictional data; real role logins, booking submission and staff Start wash action.",
+      "captureModification": "Only 12 bundled image files replaced with original programmatic demo illustrations. Backend, components, styles, image dimensions and filenames preserved.",
+      "fixture": "Six fictional carwash-demo.test accounts, four services, three demo vehicles, two staff records, ten final demo bookings and five synthetic ledger entries. No real payment or customer records.",
+      "imagery": "Twelve original deterministic Python/Pillow geometric illustrations replaced bundled photos/avatars only in the isolated capture copy. No third-party raster photos, external fonts, logos or real-person likeness used. Not a claim about original production imagery.",
+      "imageProvenance": "/exhibition/projects/carwash/demo-illustrations.json",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "originalRepositoryPreserved": true
+    }
+  },
+  {
+    "project": "carwash",
+    "selection": "desktop-05-staff-workflow@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/carwash/desktop-05-staff-workflow@2x.webp",
+    "width": 2880,
+    "height": 2200,
+    "caption": "Staff started-job workflow with fictional demo data and original programmatic illustrations substituted only in the isolated capture copy. Images depict no real customer, vehicle or business; dashboard ledger amounts are synthetic.",
+    "alt": "Staff started-job workflow showing fictional demo records and substituted original illustrations.",
+    "approval": "User approved the illustrated recaptures: administration primary, booking service selection and staff started-job workflow supporting.",
+    "capturedAt": "2026-12-06T01:02:49.822Z",
+    "sourceRepository": "https://github.com/MsdAmine/Car-Wash-Management-System",
+    "sourceRevision": "f1c2921f5516b9423a01cdbaeaff04494d306286",
+    "sourceAssetSha256": "944996ebccf3f8127d20d01f39f4987287d9bdfc558a9514f6b46a9e24aecb0d",
+    "preparedSha256": "9ee062e1e01f0ff4ba8bd99f23f335fd220f1cee36217aa2166dd42dc5e9e664",
+    "provenance": {
+      "method": "Actual browser capture of an isolated application with fresh PostgreSQL and fictional data; real role logins, booking submission and staff Start wash action.",
+      "captureModification": "Only 12 bundled image files replaced with original programmatic demo illustrations. Backend, components, styles, image dimensions and filenames preserved.",
+      "fixture": "Six fictional carwash-demo.test accounts, four services, three demo vehicles, two staff records, ten final demo bookings and five synthetic ledger entries. No real payment or customer records.",
+      "imagery": "Twelve original deterministic Python/Pillow geometric illustrations replaced bundled photos/avatars only in the isolated capture copy. No third-party raster photos, external fonts, logos or real-person likeness used. Not a claim about original production imagery.",
+      "imageProvenance": "/exhibition/projects/carwash/demo-illustrations.json",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "originalRepositoryPreserved": true
+    }
+  }
+]

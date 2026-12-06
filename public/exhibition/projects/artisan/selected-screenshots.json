@@ -1,0 +1,71 @@
+[
+  {
+    "project": "artisan",
+    "selection": "desktop-01-catalog@2x.png",
+    "role": "primary",
+    "url": "/exhibition/projects/artisan/desktop-01-catalog@2x.webp",
+    "width": 2850,
+    "height": 3148,
+    "caption": "Product catalog: four fictional listings, real API data, CC0 illustrations, no fake reviews. Photographs are The Met CC0 illustrations of museum objects, not products offered for sale or made by the fictional artisans.",
+    "alt": "Product catalog: four fictional listings, real API data, CC0 illustrations, no fake reviews",
+    "approval": "User approved all three captures: catalog primary, product-details modal and cart supporting.",
+    "capturedAt": "2026-12-06T00:35:38.975Z",
+    "sourceRepository": "https://github.com/MsdAmine/artisan-marketplace",
+    "sourceRevision": "635ccc2656639db117badfd76aa1d8ac4512bfe0",
+    "sourceAssetSha256": "1f4f5a9a78701aac23fa740a0e118953dc18778179edadac38de494deb710adb",
+    "preparedSha256": "8f8507bc522f9686642b497f50881700893dc4cf999e831fc9f781cb703656c9",
+    "provenance": {
+      "method": "Actual browser screenshot of unchanged source using isolated MongoDB, Redis and Neo4j; real password login and persisted cart actions. No fabricated UI or API response.",
+      "fixture": "Three fictional accounts with artisan-demo.test addresses; four fictional listings. Cart total is synthetic; no order/payment submitted.",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "imageCredits": "/exhibition/projects/artisan/image-credits.json",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "artisan",
+    "selection": "desktop-02-product-details@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/artisan/desktop-02-product-details@2x.webp",
+    "width": 2880,
+    "height": 2200,
+    "caption": "Actual product-details modal with fictional listing description and CC0 provenance disclaimer. Photographs are The Met CC0 illustrations of museum objects, not products offered for sale or made by the fictional artisans.",
+    "alt": "Actual product-details modal with fictional listing description and CC0 provenance disclaimer",
+    "approval": "User approved all three captures: catalog primary, product-details modal and cart supporting.",
+    "capturedAt": "2026-12-06T00:35:38.975Z",
+    "sourceRepository": "https://github.com/MsdAmine/artisan-marketplace",
+    "sourceRevision": "635ccc2656639db117badfd76aa1d8ac4512bfe0",
+    "sourceAssetSha256": "61f732f2a152d7634db52b08aad8a4b143b9e0e7af246de89c1cb91fc8372cf6",
+    "preparedSha256": "8172b4dcb9371f84e37506759eea511dbe68754b9f1f666733e488b3a4d9e0dd",
+    "provenance": {
+      "method": "Actual browser screenshot of unchanged source using isolated MongoDB, Redis and Neo4j; real password login and persisted cart actions. No fabricated UI or API response.",
+      "fixture": "Three fictional accounts with artisan-demo.test addresses; four fictional listings. Cart total is synthetic; no order/payment submitted.",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "imageCredits": "/exhibition/projects/artisan/image-credits.json",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "artisan",
+    "selection": "desktop-03-cart@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/artisan/desktop-03-cart@2x.webp",
+    "width": 2850,
+    "height": 2226,
+    "caption": "Actual cart after two UI add-to-cart actions and a quantity update; synthetic totals, no order/payment submitted. Photographs are The Met CC0 illustrations of museum objects, not products offered for sale or made by the fictional artisans.",
+    "alt": "Actual cart after two UI add-to-cart actions and a quantity update; synthetic totals, no order/payment submitted",
+    "approval": "User approved all three captures: catalog primary, product-details modal and cart supporting.",
+    "capturedAt": "2026-12-06T00:35:38.975Z",
+    "sourceRepository": "https://github.com/MsdAmine/artisan-marketplace",
+    "sourceRevision": "635ccc2656639db117badfd76aa1d8ac4512bfe0",
+    "sourceAssetSha256": "ced1d98142b98e177acab6d8778eebc6e15ec0478212be99b636c53f47633c6d",
+    "preparedSha256": "6447e1ed17820afb11080360140ae65f1f366a1ef3db4a233ef4fe211349b30e",
+    "provenance": {
+      "method": "Actual browser screenshot of unchanged source using isolated MongoDB, Redis and Neo4j; real password login and persisted cart actions. No fabricated UI or API response.",
+      "fixture": "Three fictional accounts with artisan-demo.test addresses; four fictional listings. Cart total is synthetic; no order/payment submitted.",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "imageCredits": "/exhibition/projects/artisan/image-credits.json",
+      "sourcePreserved": true
+    }
+  }
+]

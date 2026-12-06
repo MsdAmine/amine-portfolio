@@ -1,0 +1,126 @@
+{
+  "description": "Original demo-imagery substitution in isolated capture copy only; no change to original source repository or production imagery.",
+  "method": "Authored Python/Pillow geometric drawings; no external raster, icon, font, logo or human likeness ingredients.",
+  "images": [
+    {
+      "path": "frontend/car-wash-web/public/images/avatar-admin.png",
+      "appURL": "/images/avatar-admin.png",
+      "width": 1024,
+      "height": 1024,
+      "generatedSha256": "91be98bbd62d156798c14fd2b7fe45817588b48fc8b2cf1bbc54f917e4299825",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/avatar-customer.png",
+      "appURL": "/images/avatar-customer.png",
+      "width": 1024,
+      "height": 1024,
+      "generatedSha256": "021e8a06dc8f9a622dd16d9d49d2b057f130ed1adc63fad8d9a66ff8817e5f30",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/avatar-staff.png",
+      "appURL": "/images/avatar-staff.png",
+      "width": 1024,
+      "height": 1024,
+      "generatedSha256": "3b443431557eb0abf79c362315d9b65f45c6f651765005cfe8fc536a524c3d50",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/avatar-washer.png",
+      "appURL": "/images/avatar-washer.png",
+      "width": 1024,
+      "height": 1024,
+      "generatedSha256": "3c6169d46d26733683768dcc0c0ed80a99197869ca4ba431ec283456e84dc1f6",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/service-basic-wash.png",
+      "appURL": "/images/service-basic-wash.png",
+      "width": 1456,
+      "height": 816,
+      "generatedSha256": "3014a9cf03677891e7bd76d6fc32b9a47f409bc0268cf9f2e67b82584018279f",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/service-express-wash.png",
+      "appURL": "/images/service-express-wash.png",
+      "width": 1456,
+      "height": 816,
+      "generatedSha256": "bf5649693dbf8b7dd763c3f9620eb1e45f19f8e2064d6c6207603ed6806b9823",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/service-full-detail.png",
+      "appURL": "/images/service-full-detail.png",
+      "width": 1456,
+      "height": 816,
+      "generatedSha256": "7a7b996a6e4b09191c547b3f2b12370e8f83ea8fa5f9223e112248dd4c993e90",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/service-premium-detail.png",
+      "appURL": "/images/service-premium-detail.png",
+      "width": 1456,
+      "height": 816,
+      "generatedSha256": "ff39e1615b4d226291612d90b9f52a87c2a62165793720f006a7e17cdd80514b",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/vehicle-side.png",
+      "appURL": "/images/vehicle-side.png",
+      "width": 1456,
+      "height": 816,
+      "generatedSha256": "3014a9cf03677891e7bd76d6fc32b9a47f409bc0268cf9f2e67b82584018279f",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/vehicle-overhead.png",
+      "appURL": "/images/vehicle-overhead.png",
+      "width": 1024,
+      "height": 1024,
+      "generatedSha256": "81c6436919ccfabe97489df9bcc5596830bdc3dc8827bc5b20bb36beb5e70c99",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/hero-login.png",
+      "appURL": "/images/hero-login.png",
+      "width": 816,
+      "height": 1456,
+      "generatedSha256": "9097eefcf3f3c97ff48422715927ea61ddb5b6632b381aab2c9e80fb7e93ab13",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    },
+    {
+      "path": "frontend/car-wash-web/public/images/hero-wide.png",
+      "appURL": "/images/hero-wide.png",
+      "width": 1456,
+      "height": 816,
+      "generatedSha256": "ff39e1615b4d226291612d90b9f52a87c2a62165793720f006a7e17cdd80514b",
+      "method": "Original deterministic Python/Pillow geometric drawing, supersampled at 2x then downsampled. No existing raster artwork, external fonts, logos or real-person likeness used.",
+      "purpose": "Substituted demo illustration in isolated capture copy only; not a photo of a user, vehicle or business.",
+      "creator": "Programmatic drawing prepared for the portfolio owner in this capture session."
+    }
+  ]
+}
