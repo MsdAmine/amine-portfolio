@@ -1,0 +1,54 @@
+{
+  "project": "NutriSafe Website",
+  "showcase_permission": {
+    "status": "confirmed",
+    "scope": "NutriSafe Website portfolio showcase",
+    "source": "Owner instruction: NutriSafe Website showcase permission is confirmed.",
+    "limit": "Permission does not change the source repository license or validate Android, AI or medical functionality."
+  },
+  "collaborative_attribution": {
+    "repository": "https://github.com/MsdAmine/nutrisafe_website",
+    "local_origin": "https://github.com/MohamedMBG/nutrisafe_website",
+    "fork_parent": "MsdAmine/nutrisafe_website",
+    "contributors_verified_in_history": [
+      "MsdAmine",
+      "MohamedMBG"
+    ],
+    "roles": "Individual contributor roles and sole authorship are not inferred."
+  },
+  "visual_ingredients": [
+    {
+      "item": "Existing CSS artwork and web-rendered phone concepts",
+      "credit": "NutriSafe Website collaborative source; capture-only copy/layout modifications disclosed separately",
+      "rights": "Owner-confirmed showcase permission; no stock photography or third-party raster image in selected views"
+    },
+    {
+      "item": "Lucide React 0.542.0 icons, including replacement neutral interface glyphs",
+      "credit": "Lucide Contributors; Feather-derived portions by Cole Bemis",
+      "license": "ISC and included Feather MIT notices",
+      "notice": "licenses/lucide-LICENSE.txt"
+    },
+    {
+      "item": "Inter",
+      "credit": "The Inter Project Authors",
+      "license": "SIL OFL 1.1",
+      "notice": "licenses/inter-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt"
+    },
+    {
+      "item": "Outfit",
+      "credit": "The Outfit Project Authors",
+      "license": "SIL OFL 1.1",
+      "notice": "licenses/outfit-OFL.txt",
+      "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/OFL.txt"
+    }
+  ],
+  "unverified_placeholder_assets": "README-listed logo/social/app icon files are not separately cleared, repackaged or included in selected screenshots. Headless captures exclude browser chrome.",
+  "visual_approval": "Owner-approved revision 02 desktop landing and features. Mobile excluded.",
+  "capture_only_changes": {
+    "disclosure": "Capture-only headline/artwork separation, neutral website copy, illustrative phone content/labels and neutral Lucide glyphs; related metadata/descriptions aligned. Original source repository and V3 design unchanged.",
+    "baseSourceRevision": "2a84befd11aedc2a73b9a4e6a595bb4d7d331d74",
+    "patchSha256": "86a618237497153d0c67b8a8fe2dd3e6f0a636efc0cdd777134264be2bdd6158",
+    "sourcePolicy": "Original repository preserved; raw patch and review evidence remain private."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "project": "SafeBite / NutriSafe Android",
+  "sourceRepository": "https://github.com/MsdAmine/SafeBite",
+  "sourceRevision": "138c6aea25cb4eccfd1221e23a32b4513b4c4c2c",
+  "upstream": "https://github.com/MohamedMBG/SafeBite",
+  "ownedRepositoryIsFork": true,
+  "team": {
+    "event": "EMSI Tech Hackathon",
+    "members": [
+      "MOUSSAID Amine",
+      "BAGHDAD Mohamed",
+      "EL MOKHTARI Mouna"
+    ],
+    "evidence": "Source readme.md names these three team members.",
+    "achievement": "Team achievement \u2014 third place; preserved from the owner-approved portfolio and explicit instruction.",
+    "policy": "Do not imply sole authorship, invent contributor roles or attribute medical/AI validation to the award."
+  },
+  "visibleIngredients": {
+    "projectVectorGlyphs": {
+      "ic_person.xml": "7b5c7ad0cb230b786c0e2ac14cc11b89493b3528b9e4228f77c301bdaaed069c",
+      "ic_scan.xml": "8a6ce5c7750b7b54a2599dc2e843c979a8a09a6e0c4e76a0948a7930ada77d36",
+      "ic_upload.xml": "1bd2d61f143a33a2ce04a583e7b317422666414e141264b0972fd5e993ee3625",
+      "ic_plus.xml": "b7b6daf20b6b7281f4e71c0a395c9cb27537e0168247cc7233ae9c66da7da433",
+      "ic_menu.xml": "0ec466448cb490c319cbb219c7b7df6abedc17b69d7c5926da87f60591d1977f",
+      "ic_close.xml": "d34b92daeb373db6653d8dced3bd2d5f4413a00d707d29191705f9c8a4bbac27"
+    },
+    "nativeUI": "Android/AndroidX/Material components and the existing chip navigation implementation. No library binaries redistributed.",
+    "avatar": "Existing ic_person vector loaded through the synthetic profile; no generated-avatar service request required.",
+    "photos": "No stock, product, person or onboarding photograph in selected captures. Raster project logo and old screenshots excluded.",
+    "font": "Native Android offline fallback; no downloaded Nunito font is included."
+  },
+  "rightsReview": {
+    "sourceLicense": "No repository-wide LICENSE found; GitHub metadata reports no detected license.",
+    "vectorAuthorship": "App-source vectors are credited to the collaborative project; original individual glyph authorship/licensing is not independently established.",
+    "publication": "Owner-approved reuse of these two screenshots. Existing rights and attribution are retained. Individual project-glyph licenses remain unverified; no standalone icon license, license grant or independent rights clearance is asserted. No raw icons, fonts or other app assets are redistributed."
+  },
+  "visualApproval": "Owner approved Android home and profile screenshot integration. Removal-confirmation and scanner screenshots excluded.",
+  "captureOnlyChanges": {
+    "copy": "Neutral fictional-demo home summaries/banner and Demo Preferences heading only in capture copy; original layouts and feature handlers preserved.",
+    "firebase": "Demo-only Firebase configuration with local Auth/Firestore and dedicated loopback ADB forwarding; original repositories unchanged.",
+    "imagery": "Existing application vector avatar selected through synthetic profile data; no remote portrait, generated avatar or onboarding photograph shown.",
+    "font": "Native offline Android fallback; no Nunito or other font binary redistributed.",
+    "validation": "Native local-emulator sign-in and profile persistence were exercised. Barcode, OCR, product results, AI and medical effectiveness were not validated."
+  }
+}
