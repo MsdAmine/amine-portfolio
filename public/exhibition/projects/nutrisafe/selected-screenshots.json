@@ -7,16 +7,16 @@
     "url": "/exhibition/projects/nutrisafe/android-01-home.webp",
     "width": 1080,
     "height": 2400,
-    "caption": "Home screen from the collaborative EMSI Tech Hackathon Android project (team third place), captured on an isolated emulator after local Firebase sign-in. The account and three preferences are fictional, and scan history is genuinely empty. Capture-only neutral wording is disclosed. Barcode/OCR functionality was not validated.",
-    "alt": "Native Android home screen with fictional demo preferences, product-category navigation and empty scan history.",
-    "approval": "Owner approved Android home and profile screenshots for integration; removal-confirmation and scanner captures excluded.",
-    "capturedAt": "2026-12-06T14:49:13.517690+00:00",
+    "caption": "Home from the collaborative EMSI Tech Hackathon Android project (team third place), recaptured natively with original capture-only vector glyphs after isolated Firebase sign-in. Three preferences are fictional and scan history is empty. Neutral wording and vector substitutions are disclosed. Barcode/OCR functionality was not validated.",
+    "alt": "Native Android home with original vector glyphs, three fictional demo preferences and empty scan history.",
+    "approval": "Owner approved the original-vector home/profile recaptures for replacement integration. Superseded glyph captures, scanner and removal-confirmation remain excluded.",
+    "capturedAt": "2026-12-06T22:13:53.689269+00:00",
     "sourceRepository": "https://github.com/MsdAmine/SafeBite",
     "upstreamRepository": "https://github.com/MohamedMBG/SafeBite",
     "sourceRevision": "138c6aea25cb4eccfd1221e23a32b4513b4c4c2c",
-    "sourceAssetSha256": "c856b5ec9a8c6398f9b35db28ce33975f79b4fafac2d4063e85d10724ce05152",
-    "preparedSha256": "b31226a088a9b75f23f59775500521ba028b7ac9f539d357578bdf14cf269dc4",
-    "installedApkSha256": "74199228cbe1cccb993b76aa689eb2081f14b7e814a9a5b5e133d2050cd604f2",
+    "sourceAssetSha256": "3ce4e62c28d840473e3dd11ab727df8fed89e3f5e3d89b8cb7210eab9554e7b6",
+    "preparedSha256": "deded03bb05c7ba5c345c3f2623143553ede178f18f3460928aeb03f751f5d0b",
+    "installedApkSha256": "4281bf6213553c6482aa4a30f72e9c4e74d5256aa8b40914231b4c422787c317",
     "attribution": {
       "event": "EMSI Tech Hackathon",
       "members": [
@@ -25,25 +25,36 @@
         "EL MOKHTARI Mouna"
       ],
       "evidence": "Source readme.md names these three team members.",
-      "achievement": "Team achievement \u2014 third place; preserved from the owner-approved portfolio and explicit instruction.",
+      "achievement": "Team achievement — third place; preserved from the owner-approved portfolio and explicit instruction.",
       "policy": "Do not imply sole authorship, invent contributor roles or attribute medical/AI validation to the award."
     },
-    "assetRights": "Existing app glyph authorship/licensing is not independently established. Owner-approved screenshot reuse does not assert a standalone icon license or broader rights grant.",
+    "assetRights": "Visible project glyphs were replaced in the isolated capture copy by seven original coordinate-authored vectors, without copied third-party icon paths. Native/system components retain their own attribution. No license is asserted for the superseded glyphs or the collaborative repository; original sources are unchanged.",
     "provenance": {
       "method": "Native Android emulator framebuffer via adb exec-out screencap -p; no compositing, crop, retouching or generated interface.",
       "environment": "Dedicated AOSP Android 15/API 35 emulator; isolated local Firebase Auth/Firestore demo project, dedicated loopback ADB tunnels and outbound deny policies.",
       "fixture": "One fictional .test account, synthetic Milk/Peanuts preferences with Soy added natively before capture; no seeded scan history, real profiles or production records.",
       "substitutions": {
-        "copy": "Neutral fictional-demo home summaries/banner and Demo Preferences heading only in capture copy; original layouts and feature handlers preserved.",
+        "copy": "Neutral fictional-demo home wording and Demo Preferences heading retained from the previous capture copy. Original native layouts, colors, navigation and feature handlers preserved.",
         "firebase": "Demo-only Firebase configuration with local Auth/Firestore and dedicated loopback ADB forwarding; original repositories unchanged.",
-        "imagery": "Existing application vector avatar selected through synthetic profile data; no remote portrait, generated avatar or onboarding photograph shown.",
+        "imagery": "Seven original capture-only vectors replace avatar, navigation and action glyphs: ic_person, ic_scan, ic_upload, ic_plus, ic_add, ic_menu and ic_close. Intrinsic dimensions/resource names preserved; no remote portrait or third-party photo.",
         "font": "Native offline Android fallback; no Nunito or other font binary redistributed.",
-        "validation": "Native local-emulator sign-in and profile persistence were exercised. Barcode, OCR, product results, AI and medical effectiveness were not validated."
+        "validation": "Native local-emulator sign-in, profile add persistence and home/profile navigation were exercised. Barcode, OCR, product results, AI and medical effectiveness were not validated."
       },
-      "limitations": "Scanner preview was black in the capture emulator. Barcode decoding, OCR, product-result functionality, AI and medical effectiveness were not validated.",
+      "limitations": "The corrective run validated local sign-in/profile persistence/navigation only. Scanner preview/results, barcode decoding, OCR, AI and medical effectiveness were not validated; an earlier isolated scanner check had a black preview.",
       "transform": "Lossless WebP at native dimensions; decoded pixels identical to original PNG.",
       "credits": "/exhibition/projects/nutrisafe/credits.json",
-      "sourcePreserved": true
+      "sourcePreserved": true,
+      "originalVectors": {
+        "ic_person.xml": "452d0d6499438a196e4f2f1b9ac569049b7729916d5f1c84077a81c5a3e09033",
+        "ic_scan.xml": "7a9f512a1c20265f6c85f5b38bd3e90b2fab6432bb08b6dcac6afbc18bb7c2eb",
+        "ic_upload.xml": "712c2e186eb696ce7c9b177e6f5c315520b878e4d3637a63a0e51ed6c2a578fb",
+        "ic_plus.xml": "d134e6c49935ac3a353c7a4495878d5babdbc1ed176d0f823f2a76fa281295d1",
+        "ic_add.xml": "137df893be3c76666d03d61e41907ee118407f43048cf5db13b1d94900db45a2",
+        "ic_menu.xml": "6627095f41d0b61d56e4f8f52603c43cda54eaf919552522d54b9c6a630b9cd8",
+        "ic_close.xml": "dd75c26c661b3c548ce1e8b936f068ea8a277fa7309ddbaafd2cbb45c3221431"
+      },
+      "vectorOrigin": "Programmatically authored from basic coordinate primitives for the corrective capture; no external path data, library glyph, font, tracing or downloaded imagery used. Raw vectors remain private review evidence.",
+      "approvedReviewArchiveSha256": "bb162946544ac12c13f04318ebcea27d6e7e6fa27f5ff5265b2c1f7aad5e0930"
     }
   },
   {
@@ -54,16 +65,16 @@
     "url": "/exhibition/projects/nutrisafe/android-02-profile.webp",
     "width": 1080,
     "height": 2400,
-    "caption": "Profile from the collaborative EMSI Tech Hackathon Android project (team third place), using fictional Nora Demo records in local Firebase emulators. Soy was added through the native interface and verified in isolated Firestore. Existing vector avatar and capture-only Demo Preferences wording are disclosed. Barcode/OCR functionality was not validated.",
-    "alt": "Native Android profile for fictional Nora Demo with three synthetic preferences and an existing vector avatar.",
-    "approval": "Owner approved Android home and profile screenshots for integration; removal-confirmation and scanner captures excluded.",
-    "capturedAt": "2026-12-06T14:49:16.708820+00:00",
+    "caption": "Profile from the collaborative EMSI Tech Hackathon Android project (team third place), recaptured with original capture-only avatar, navigation and action vectors. Fictional demo records and three synthetic preferences use local Firebase emulators; Soy was added through the native UI and independently verified. Barcode/OCR functionality was not validated.",
+    "alt": "Native Android profile for fictional Nora Demo with an original vector avatar and three synthetic preferences.",
+    "approval": "Owner approved the original-vector home/profile recaptures for replacement integration. Superseded glyph captures, scanner and removal-confirmation remain excluded.",
+    "capturedAt": "2026-12-06T22:14:32.192405+00:00",
     "sourceRepository": "https://github.com/MsdAmine/SafeBite",
     "upstreamRepository": "https://github.com/MohamedMBG/SafeBite",
     "sourceRevision": "138c6aea25cb4eccfd1221e23a32b4513b4c4c2c",
-    "sourceAssetSha256": "0ea562793174508d57ec48b5f1c05f5bbb3570c40376c0f4afe9d354cfd5e099",
-    "preparedSha256": "ebb7a5b005dc59ebb1323a475a3624919068201e1ed936e0193a30857e5ac557",
-    "installedApkSha256": "74199228cbe1cccb993b76aa689eb2081f14b7e814a9a5b5e133d2050cd604f2",
+    "sourceAssetSha256": "9cb00227c5b14130a7634184c7bc25229330b30441a623d570218eb4ed6229bc",
+    "preparedSha256": "2121c75d659ebed5622817fadbf481248f8b424dc46b1d925e544385e735c969",
+    "installedApkSha256": "4281bf6213553c6482aa4a30f72e9c4e74d5256aa8b40914231b4c422787c317",
     "attribution": {
       "event": "EMSI Tech Hackathon",
       "members": [
@@ -72,25 +83,36 @@
         "EL MOKHTARI Mouna"
       ],
       "evidence": "Source readme.md names these three team members.",
-      "achievement": "Team achievement \u2014 third place; preserved from the owner-approved portfolio and explicit instruction.",
+      "achievement": "Team achievement — third place; preserved from the owner-approved portfolio and explicit instruction.",
       "policy": "Do not imply sole authorship, invent contributor roles or attribute medical/AI validation to the award."
     },
-    "assetRights": "Existing app glyph authorship/licensing is not independently established. Owner-approved screenshot reuse does not assert a standalone icon license or broader rights grant.",
+    "assetRights": "Visible project glyphs were replaced in the isolated capture copy by seven original coordinate-authored vectors, without copied third-party icon paths. Native/system components retain their own attribution. No license is asserted for the superseded glyphs or the collaborative repository; original sources are unchanged.",
     "provenance": {
       "method": "Native Android emulator framebuffer via adb exec-out screencap -p; no compositing, crop, retouching or generated interface.",
       "environment": "Dedicated AOSP Android 15/API 35 emulator; isolated local Firebase Auth/Firestore demo project, dedicated loopback ADB tunnels and outbound deny policies.",
       "fixture": "One fictional .test account, synthetic Milk/Peanuts preferences with Soy added natively before capture; no seeded scan history, real profiles or production records.",
       "substitutions": {
-        "copy": "Neutral fictional-demo home summaries/banner and Demo Preferences heading only in capture copy; original layouts and feature handlers preserved.",
+        "copy": "Neutral fictional-demo home wording and Demo Preferences heading retained from the previous capture copy. Original native layouts, colors, navigation and feature handlers preserved.",
         "firebase": "Demo-only Firebase configuration with local Auth/Firestore and dedicated loopback ADB forwarding; original repositories unchanged.",
-        "imagery": "Existing application vector avatar selected through synthetic profile data; no remote portrait, generated avatar or onboarding photograph shown.",
+        "imagery": "Seven original capture-only vectors replace avatar, navigation and action glyphs: ic_person, ic_scan, ic_upload, ic_plus, ic_add, ic_menu and ic_close. Intrinsic dimensions/resource names preserved; no remote portrait or third-party photo.",
         "font": "Native offline Android fallback; no Nunito or other font binary redistributed.",
-        "validation": "Native local-emulator sign-in and profile persistence were exercised. Barcode, OCR, product results, AI and medical effectiveness were not validated."
+        "validation": "Native local-emulator sign-in, profile add persistence and home/profile navigation were exercised. Barcode, OCR, product results, AI and medical effectiveness were not validated."
       },
-      "limitations": "Scanner preview was black in the capture emulator. Barcode decoding, OCR, product-result functionality, AI and medical effectiveness were not validated.",
+      "limitations": "The corrective run validated local sign-in/profile persistence/navigation only. Scanner preview/results, barcode decoding, OCR, AI and medical effectiveness were not validated; an earlier isolated scanner check had a black preview.",
       "transform": "Lossless WebP at native dimensions; decoded pixels identical to original PNG.",
       "credits": "/exhibition/projects/nutrisafe/credits.json",
-      "sourcePreserved": true
+      "sourcePreserved": true,
+      "originalVectors": {
+        "ic_person.xml": "452d0d6499438a196e4f2f1b9ac569049b7729916d5f1c84077a81c5a3e09033",
+        "ic_scan.xml": "7a9f512a1c20265f6c85f5b38bd3e90b2fab6432bb08b6dcac6afbc18bb7c2eb",
+        "ic_upload.xml": "712c2e186eb696ce7c9b177e6f5c315520b878e4d3637a63a0e51ed6c2a578fb",
+        "ic_plus.xml": "d134e6c49935ac3a353c7a4495878d5babdbc1ed176d0f823f2a76fa281295d1",
+        "ic_add.xml": "137df893be3c76666d03d61e41907ee118407f43048cf5db13b1d94900db45a2",
+        "ic_menu.xml": "6627095f41d0b61d56e4f8f52603c43cda54eaf919552522d54b9c6a630b9cd8",
+        "ic_close.xml": "dd75c26c661b3c548ce1e8b936f068ea8a277fa7309ddbaafd2cbb45c3221431"
+      },
+      "vectorOrigin": "Programmatically authored from basic coordinate primitives for the corrective capture; no external path data, library glyph, font, tracing or downloaded imagery used. Raw vectors remain private review evidence.",
+      "approvedReviewArchiveSha256": "bb162946544ac12c13f04318ebcea27d6e7e6fa27f5ff5265b2c1f7aad5e0930"
     }
   }
 ]

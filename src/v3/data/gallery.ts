@@ -30,7 +30,6 @@ export const gallery: GalleryProject[] = [
 ];
 
 export const supportingWork = [
-  { repository: "mcommerce-config-repo", label: "Microservice configuration", kind: "Configuration" },
   { repository: "coursera", label: "Shell guessing game", kind: "Coursework" },
   { repository: "MsdAmine", label: "GitHub profile", kind: "Profile" },
   { repository: "github-readme-stats", label: "GitHub Readme Stats", kind: "Fork of anuraghazra/github-readme-stats" },
