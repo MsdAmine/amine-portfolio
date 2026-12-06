@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-06",
+  "photographsInSelectedViews": 0,
+  "rasterImagesInSelectedViews": 0,
+  "likenessesOrPatientImages": 0,
+  "sourceLicense": "MIT license text in source LICENSE.txt has unresolved year/fullname placeholders; do not invent a copyright owner. Source repository belongs to MsdAmine.",
+  "sourceLicenseURL": "https://github.com/MsdAmine/Medical-Office-Management/blob/5b3a02410a53764d0d0860cf7ca65989ea6445a4/LICENSE.txt",
+  "ingredients": [
+    {
+      "name": "Font Awesome Free 6.4.0",
+      "use": "Unmodified native webfont icons, including stethoscope branding icon",
+      "license": "Font files: SIL OFL 1.1; CSS/code: MIT; SVG/JS icons: CC BY 4.0",
+      "source": "https://fontawesome.com/license/free"
+    },
+    {
+      "name": "Inter",
+      "use": "Native Google Fonts webfont",
+      "license": "SIL Open Font License 1.1",
+      "source": "https://github.com/rsms/inter/blob/master/LICENSE.txt"
+    },
+    {
+      "name": "FullCalendar Standard 6.1.11",
+      "use": "Native non-premium appointment calendar",
+      "license": "MIT",
+      "source": "https://fullcalendar.io/license"
+    },
+    {
+      "name": "Tailwind CSS",
+      "use": "Native app styling through existing CDN",
+      "license": "MIT",
+      "source": "https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE"
+    }
+  ],
+  "excluded": "The login page contains an external Unsplash background; login is not captured/exported. No photos or background-image URLs occur in the three selected views. Do not infer rights for other repository images."
+}

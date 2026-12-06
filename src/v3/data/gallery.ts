@@ -25,7 +25,7 @@ export const gallery: GalleryProject[] = [
   { id: "events", title: "Event Delivery Platform", category: "Distributed", art: "data", repository: "event-delivery-platform", status: "In progress", description: "An in-progress event-delivery project with an architecture and roadmap scaffold. The API and worker are not yet implemented." },
   { id: "recyclable-waste", title: "Recyclable Waste Classification", category: "Data & AI", art: "leaf", repository: "recyclable-waste-classification", status: "In progress", description: "An in-progress academic image-classification project using TrashNet, a custom CNN and MobileNetV2 transfer learning." },
   { id: "grand-taxi", title: "Grand Taxi", category: "Web", art: "volumes", status: "In progress", description: "Grand Taxi is in progress. Screenshots and the detailed project study are deferred until completion." },
-  { id: "javascript", title: "JavaScript / Firebase", category: "Web", art: "volumes", repository: "Javascript_website" },
+  { id: "javascript", title: "Inventory & Sales Management System", category: "Web", art: "volumes", repository: "Javascript_website" },
   { id: "nutrisafe-web", title: "NutriSafe Website", category: "Web", art: "leaf", repository: "nutrisafe_website" },
 ];
 

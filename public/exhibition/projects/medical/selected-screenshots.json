@@ -1,0 +1,74 @@
+[
+  {
+    "project": "medical",
+    "selection": "desktop-01-administration@2x.png",
+    "role": "primary",
+    "url": "/exhibition/projects/medical/desktop-01-administration@2x.webp",
+    "width": 3200,
+    "height": 2200,
+    "caption": "Administration dashboard with entirely fictional demo accounts, patients, appointments and inventory in a disposable database. No patient records or real transactions are represented.",
+    "alt": "Administration dashboard showing fictional medical-demo.test accounts and synthetic demonstration records.",
+    "approval": "User approved all three Medical Office captures; administration listed first as primary, calendar and inventory supporting.",
+    "capturedAt": "2026-12-06T02:48:36.574Z",
+    "sourceRepository": "https://github.com/MsdAmine/Medical-Office-Management",
+    "sourceRevision": "5b3a02410a53764d0d0860cf7ca65989ea6445a4",
+    "sourceAssetSha256": "0bd02ad17b9d7a8676f1dcb4e6bb0e4ebe5df7a50a9fdfdc7a8e4b8a6bfc054f",
+    "preparedSha256": "cc15ee1d69cef34dcb1cc1eb763fb28bce021ac2d49b5bfd3ba74856ede1e4c7",
+    "provenance": {
+      "method": "Actual native MVC/Razor interface and EF SQL Server queries; real Identity password login. External WebApplicationFactory/Kestrel capture launcher disables SMTP/reminder service registrations without changing application source. No UI/API mocks, styling edits, crops or retouching.",
+      "fixture": "Three fictional accounts, eight demo patients, two demo doctors, eighteen appointments, six inventory items and four synthetic invoice entries. Reserved .test emails and example telephone numbers; no real patient records or payments.",
+      "notifications": "SMTP sender replaced with blocking guard and reminder worker removed through external capture launcher; zero send attempts.",
+      "credits": "/exhibition/projects/medical/interface-credits.json",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "medical",
+    "selection": "desktop-02-appointment-calendar@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/medical/desktop-02-appointment-calendar@2x.webp",
+    "width": 3200,
+    "height": 2200,
+    "caption": "Appointment calendar with entirely fictional demo accounts, patients, appointments and inventory in a disposable database. No patient records or real transactions are represented.",
+    "alt": "Appointment calendar showing fictional medical-demo.test accounts and synthetic demonstration records.",
+    "approval": "User approved all three Medical Office captures; administration listed first as primary, calendar and inventory supporting.",
+    "capturedAt": "2026-12-06T02:48:36.574Z",
+    "sourceRepository": "https://github.com/MsdAmine/Medical-Office-Management",
+    "sourceRevision": "5b3a02410a53764d0d0860cf7ca65989ea6445a4",
+    "sourceAssetSha256": "b86f2cad7b6d4b445be44738a9b6abb1826868a4bbd08eedb16fd6e1e89d8a72",
+    "preparedSha256": "037fd9e222404d4cb0165002937f3f8c8d9dc1a9c142a5ca76b897542ba6e34e",
+    "provenance": {
+      "method": "Actual native MVC/Razor interface and EF SQL Server queries; real Identity password login. External WebApplicationFactory/Kestrel capture launcher disables SMTP/reminder service registrations without changing application source. No UI/API mocks, styling edits, crops or retouching.",
+      "fixture": "Three fictional accounts, eight demo patients, two demo doctors, eighteen appointments, six inventory items and four synthetic invoice entries. Reserved .test emails and example telephone numbers; no real patient records or payments.",
+      "notifications": "SMTP sender replaced with blocking guard and reminder worker removed through external capture launcher; zero send attempts.",
+      "credits": "/exhibition/projects/medical/interface-credits.json",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "medical",
+    "selection": "desktop-03-inventory@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/medical/desktop-03-inventory@2x.webp",
+    "width": 3200,
+    "height": 2200,
+    "caption": "Inventory management with entirely fictional demo accounts, patients, appointments and inventory in a disposable database. No patient records or real transactions are represented.",
+    "alt": "Inventory management showing fictional medical-demo.test accounts and synthetic demonstration records.",
+    "approval": "User approved all three Medical Office captures; administration listed first as primary, calendar and inventory supporting.",
+    "capturedAt": "2026-12-06T02:48:36.574Z",
+    "sourceRepository": "https://github.com/MsdAmine/Medical-Office-Management",
+    "sourceRevision": "5b3a02410a53764d0d0860cf7ca65989ea6445a4",
+    "sourceAssetSha256": "79d71a3f774414c39b00767e8161aa02b5f466e58a45d1f6c5015bec9beeec27",
+    "preparedSha256": "90430f33011e21419bfad5164b185f45b8ebe927cc6a07f3b36e68844167be50",
+    "provenance": {
+      "method": "Actual native MVC/Razor interface and EF SQL Server queries; real Identity password login. External WebApplicationFactory/Kestrel capture launcher disables SMTP/reminder service registrations without changing application source. No UI/API mocks, styling edits, crops or retouching.",
+      "fixture": "Three fictional accounts, eight demo patients, two demo doctors, eighteen appointments, six inventory items and four synthetic invoice entries. Reserved .test emails and example telephone numbers; no real patient records or payments.",
+      "notifications": "SMTP sender replaced with blocking guard and reminder worker removed through external capture launcher; zero send attempts.",
+      "credits": "/exhibition/projects/medical/interface-credits.json",
+      "transform": "Lossless WebP at original dimensions; identical decoded pixels.",
+      "sourcePreserved": true
+    }
+  }
+]
