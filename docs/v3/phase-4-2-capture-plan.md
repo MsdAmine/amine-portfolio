@@ -15,7 +15,7 @@ Finalized 2026-12-06 for the approved visual batch. **26 unique reusable WebPs a
 | Medical Office Management | 3 | Administration primary; calendar and inventory supporting | Fictional records, disposable database and disabled SMTP/reminders; native script limitation retained |
 | Inventory & Sales Management System | 3 | Welcome Amine! dashboard primary; inventory and sales history supporting | Confirmed team attribution; capture-only original demo icons and greeting; no real transactions |
 | NutriSafe Website | 2 | Revision 02 desktop landing primary; website features supporting | Confirmed showcase permission, collaborative attribution, neutral copy and illustrative-phone/capture-only disclosures; mobile excluded |
-| SafeBite / NutriSafe Android | 2 | Home primary; profile supporting | Native emulator capture with fictional local Firebase data, team attribution and third place. Existing glyph rights retained without unverified license claims; barcode/OCR not validated |
+| SafeBite / NutriSafe Android | 2 | Approved original-vector home primary; profile supporting | Corrective native recaptures with seven original capture-only vectors, fictional local Firebase data, team attribution and third place. Layouts/handlers retained; barcode/OCR not validated |
 
 Prepared assets remain under `public/exhibition/projects/`. The main approved-assets manifest and project selection manifests retain captions, credits, roles, source/prepared hashes and dimensions. This retention does not redesign gallery cards, replace approved artistic covers or begin Phase 4.3 page integration.
 
@@ -26,7 +26,7 @@ Prepared assets remain under `public/exhibition/projects/`. The main approved-as
 - Grand Taxi's name/status/cover do not authorize private source links or implementation details. Library screenshots remain private.
 - Former unverified imagery and all unselected captures remain excluded from V3. The historical V2 CSPJ image remains excluded from V3; approved replacements are retained.
 - NutriSafe Website mobile and SafeBite removal-confirmation/scanner screenshots are not selected or publicly exported. The Android home/profile approval does not establish a standalone glyph license or verified barcode, OCR, AI, medicine compatibility or medical effectiveness.
-- Supporting configuration, coursework, profile and fork records retain verified links/attribution; no extra application capture is scheduled.
+- Four public supporting coursework, profile and fork records retain verified links/attribution. The private supporting-work entry is removed; no extra application capture is scheduled.
 
 ## Verification and preservation
 
