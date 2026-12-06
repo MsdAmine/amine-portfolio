@@ -1,0 +1,50 @@
+[
+  {
+    "project": "cspj",
+    "selection": "desktop-03-administration-1440.png",
+    "role": "primary",
+    "url": "/exhibition/projects/cspj/desktop-03-administration-1440.webp",
+    "width": 1440,
+    "height": 900,
+    "caption": "Administration dashboard with four fictional demo accounts and six seeded conversations. Counts describe the demo dataset, not real institutional usage.",
+    "alt": "CSPJ Mini-Mail administration dashboard showing fictional demo users and conversations.",
+    "approval": "User visual review approved; only administration primary and inbox supporting retained.",
+    "capturedAt": "2026-12-05T19:12:17.201Z",
+    "sourceRepository": "https://github.com/MsdAmine/cspj-mini-mail",
+    "sourceRevision": "d2736ac63bc1723a8d81ac341ab8fdae26514397",
+    "sourceAssetSha256": "7401553649a73fcb9514a37224257d998d1c70d7ae811129aa8cd2a14b3cba79",
+    "preparedSha256": "6dceae5fc0c0725c8e655b3854e932b32cda8db17c7f056652b00444636fc724",
+    "provenance": {
+      "method": "Actual browser screenshot of unchanged application, served locally over temporary HTTPS; no fabricated interface or API response.",
+      "fixture": "Four fictional accounts, two fictional structures and six conversations/messages seeded directly through the existing EF model into a fresh isolated local SQL Server database; cspj-demo.test addresses only.",
+      "authentication": "Actual password and generated TOTP workflow; no development bypass or authentication-state injection.",
+      "notifications": "Rejecting loopback SMTP endpoint; zero connection/send attempts during capture. Optional EmailJS integration remained a no-op.",
+      "sourcePreserved": true,
+      "transform": "Lossless WebP encoding at original dimensions; unchanged decoded RGB pixels; no crop, redaction, style changes or DOM manipulation."
+    }
+  },
+  {
+    "project": "cspj",
+    "selection": "desktop-01-inbox-1440.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/cspj/desktop-01-inbox-1440.webp",
+    "width": 1440,
+    "height": 900,
+    "caption": "Fictional staff inbox containing six seeded conversations, shown before selecting a message.",
+    "alt": "CSPJ Mini-Mail inbox for a fictional staff account, with six demo conversations and no thread selected.",
+    "approval": "User visual review approved; only administration primary and inbox supporting retained.",
+    "capturedAt": "2026-12-05T19:12:17.201Z",
+    "sourceRepository": "https://github.com/MsdAmine/cspj-mini-mail",
+    "sourceRevision": "d2736ac63bc1723a8d81ac341ab8fdae26514397",
+    "sourceAssetSha256": "130297e27933a80ed1034eaff8aa98a257106c7836421d4af67524d4c48b1101",
+    "preparedSha256": "72f7ad81f7803be28638b1496a656fc65984faaa34328d1dfe8657089764dc31",
+    "provenance": {
+      "method": "Actual browser screenshot of unchanged application, served locally over temporary HTTPS; no fabricated interface or API response.",
+      "fixture": "Four fictional accounts, two fictional structures and six conversations/messages seeded directly through the existing EF model into a fresh isolated local SQL Server database; cspj-demo.test addresses only.",
+      "authentication": "Actual password and generated TOTP workflow; no development bypass or authentication-state injection.",
+      "notifications": "Rejecting loopback SMTP endpoint; zero connection/send attempts during capture. Optional EmailJS integration remained a no-op.",
+      "sourcePreserved": true,
+      "transform": "Lossless WebP encoding at original dimensions; unchanged decoded RGB pixels; no crop, redaction, style changes or DOM manipulation."
+    }
+  }
+]
