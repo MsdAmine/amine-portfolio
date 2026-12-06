@@ -1,0 +1,96 @@
+[
+  {
+    "project": "nutrisafe",
+    "projectTitle": "NutriSafe / SafeBite",
+    "selection": "android-01-home",
+    "role": "primary",
+    "url": "/exhibition/projects/nutrisafe/android-01-home.webp",
+    "width": 1080,
+    "height": 2400,
+    "caption": "Home screen from the collaborative EMSI Tech Hackathon Android project (team third place), captured on an isolated emulator after local Firebase sign-in. The account and three preferences are fictional, and scan history is genuinely empty. Capture-only neutral wording is disclosed. Barcode/OCR functionality was not validated.",
+    "alt": "Native Android home screen with fictional demo preferences, product-category navigation and empty scan history.",
+    "approval": "Owner approved Android home and profile screenshots for integration; removal-confirmation and scanner captures excluded.",
+    "capturedAt": "2026-12-06T14:49:13.517690+00:00",
+    "sourceRepository": "https://github.com/MsdAmine/SafeBite",
+    "upstreamRepository": "https://github.com/MohamedMBG/SafeBite",
+    "sourceRevision": "138c6aea25cb4eccfd1221e23a32b4513b4c4c2c",
+    "sourceAssetSha256": "c856b5ec9a8c6398f9b35db28ce33975f79b4fafac2d4063e85d10724ce05152",
+    "preparedSha256": "b31226a088a9b75f23f59775500521ba028b7ac9f539d357578bdf14cf269dc4",
+    "installedApkSha256": "74199228cbe1cccb993b76aa689eb2081f14b7e814a9a5b5e133d2050cd604f2",
+    "attribution": {
+      "event": "EMSI Tech Hackathon",
+      "members": [
+        "MOUSSAID Amine",
+        "BAGHDAD Mohamed",
+        "EL MOKHTARI Mouna"
+      ],
+      "evidence": "Source readme.md names these three team members.",
+      "achievement": "Team achievement \u2014 third place; preserved from the owner-approved portfolio and explicit instruction.",
+      "policy": "Do not imply sole authorship, invent contributor roles or attribute medical/AI validation to the award."
+    },
+    "assetRights": "Existing app glyph authorship/licensing is not independently established. Owner-approved screenshot reuse does not assert a standalone icon license or broader rights grant.",
+    "provenance": {
+      "method": "Native Android emulator framebuffer via adb exec-out screencap -p; no compositing, crop, retouching or generated interface.",
+      "environment": "Dedicated AOSP Android 15/API 35 emulator; isolated local Firebase Auth/Firestore demo project, dedicated loopback ADB tunnels and outbound deny policies.",
+      "fixture": "One fictional .test account, synthetic Milk/Peanuts preferences with Soy added natively before capture; no seeded scan history, real profiles or production records.",
+      "substitutions": {
+        "copy": "Neutral fictional-demo home summaries/banner and Demo Preferences heading only in capture copy; original layouts and feature handlers preserved.",
+        "firebase": "Demo-only Firebase configuration with local Auth/Firestore and dedicated loopback ADB forwarding; original repositories unchanged.",
+        "imagery": "Existing application vector avatar selected through synthetic profile data; no remote portrait, generated avatar or onboarding photograph shown.",
+        "font": "Native offline Android fallback; no Nunito or other font binary redistributed.",
+        "validation": "Native local-emulator sign-in and profile persistence were exercised. Barcode, OCR, product results, AI and medical effectiveness were not validated."
+      },
+      "limitations": "Scanner preview was black in the capture emulator. Barcode decoding, OCR, product-result functionality, AI and medical effectiveness were not validated.",
+      "transform": "Lossless WebP at native dimensions; decoded pixels identical to original PNG.",
+      "credits": "/exhibition/projects/nutrisafe/credits.json",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "nutrisafe",
+    "projectTitle": "NutriSafe / SafeBite",
+    "selection": "android-02-profile",
+    "role": "supporting",
+    "url": "/exhibition/projects/nutrisafe/android-02-profile.webp",
+    "width": 1080,
+    "height": 2400,
+    "caption": "Profile from the collaborative EMSI Tech Hackathon Android project (team third place), using fictional Nora Demo records in local Firebase emulators. Soy was added through the native interface and verified in isolated Firestore. Existing vector avatar and capture-only Demo Preferences wording are disclosed. Barcode/OCR functionality was not validated.",
+    "alt": "Native Android profile for fictional Nora Demo with three synthetic preferences and an existing vector avatar.",
+    "approval": "Owner approved Android home and profile screenshots for integration; removal-confirmation and scanner captures excluded.",
+    "capturedAt": "2026-12-06T14:49:16.708820+00:00",
+    "sourceRepository": "https://github.com/MsdAmine/SafeBite",
+    "upstreamRepository": "https://github.com/MohamedMBG/SafeBite",
+    "sourceRevision": "138c6aea25cb4eccfd1221e23a32b4513b4c4c2c",
+    "sourceAssetSha256": "0ea562793174508d57ec48b5f1c05f5bbb3570c40376c0f4afe9d354cfd5e099",
+    "preparedSha256": "ebb7a5b005dc59ebb1323a475a3624919068201e1ed936e0193a30857e5ac557",
+    "installedApkSha256": "74199228cbe1cccb993b76aa689eb2081f14b7e814a9a5b5e133d2050cd604f2",
+    "attribution": {
+      "event": "EMSI Tech Hackathon",
+      "members": [
+        "MOUSSAID Amine",
+        "BAGHDAD Mohamed",
+        "EL MOKHTARI Mouna"
+      ],
+      "evidence": "Source readme.md names these three team members.",
+      "achievement": "Team achievement \u2014 third place; preserved from the owner-approved portfolio and explicit instruction.",
+      "policy": "Do not imply sole authorship, invent contributor roles or attribute medical/AI validation to the award."
+    },
+    "assetRights": "Existing app glyph authorship/licensing is not independently established. Owner-approved screenshot reuse does not assert a standalone icon license or broader rights grant.",
+    "provenance": {
+      "method": "Native Android emulator framebuffer via adb exec-out screencap -p; no compositing, crop, retouching or generated interface.",
+      "environment": "Dedicated AOSP Android 15/API 35 emulator; isolated local Firebase Auth/Firestore demo project, dedicated loopback ADB tunnels and outbound deny policies.",
+      "fixture": "One fictional .test account, synthetic Milk/Peanuts preferences with Soy added natively before capture; no seeded scan history, real profiles or production records.",
+      "substitutions": {
+        "copy": "Neutral fictional-demo home summaries/banner and Demo Preferences heading only in capture copy; original layouts and feature handlers preserved.",
+        "firebase": "Demo-only Firebase configuration with local Auth/Firestore and dedicated loopback ADB forwarding; original repositories unchanged.",
+        "imagery": "Existing application vector avatar selected through synthetic profile data; no remote portrait, generated avatar or onboarding photograph shown.",
+        "font": "Native offline Android fallback; no Nunito or other font binary redistributed.",
+        "validation": "Native local-emulator sign-in and profile persistence were exercised. Barcode, OCR, product results, AI and medical effectiveness were not validated."
+      },
+      "limitations": "Scanner preview was black in the capture emulator. Barcode decoding, OCR, product-result functionality, AI and medical effectiveness were not validated.",
+      "transform": "Lossless WebP at native dimensions; decoded pixels identical to original PNG.",
+      "credits": "/exhibition/projects/nutrisafe/credits.json",
+      "sourcePreserved": true
+    }
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "project": "nutrisafe-web",
+    "projectTitle": "NutriSafe Website",
+    "selection": "desktop-01-landing",
+    "role": "primary",
+    "url": "/exhibition/projects/nutrisafe-web/desktop-01-landing.webp",
+    "width": 3200,
+    "height": 2200,
+    "caption": "Actual local rendering of the NutriSafe Website with owner-authorized capture-only copy and layout changes. The phone artwork is explicitly illustrative, with example content; it is not an Android screenshot or a live product assessment.",
+    "alt": "NutriSafe collaborative project website landing with explicitly illustrative phone concepts.",
+    "approval": "Revision 02 desktop visuals and showcase permission confirmed by the portfolio owner. Mobile excluded.",
+    "capturedAt": "2026-12-06T14:27:03.994Z",
+    "sourceRepository": "https://github.com/MsdAmine/nutrisafe_website",
+    "sourceRevision": "2a84befd11aedc2a73b9a4e6a595bb4d7d331d74",
+    "sourceAssetSha256": "f2a933e31e7d8cd7a075120c4ceb9228ed10786b43e6172851aa6f9dfb9e24cb",
+    "preparedSha256": "73d108d27e6ddd740d62b77c1b5b41075d53cc1af15db8786f846c090bea93e2",
+    "capturePatchSha256": "86a618237497153d0c67b8a8fe2dd3e6f0a636efc0cdd777134264be2bdd6158",
+    "attribution": {
+      "type": "Collaborative project",
+      "contributors": [
+        "MsdAmine",
+        "MohamedMBG"
+      ],
+      "creditPolicy": "Preserve both source-history contributors; no sole-author or invented role claim."
+    },
+    "provenance": {
+      "method": "Actual Chrome browser capture of the real local Next.js application after owner-authorized changes only in an isolated capture clone.",
+      "substitutions": "Capture-only headline/artwork separation, neutral website copy, illustrative phone content/labels and neutral Lucide glyphs; related metadata/descriptions aligned. Original source repository and V3 design unchanged.",
+      "limitations": "Phone concepts are illustrations, not Android screenshots. No live scanning, AI inference, allergy matching or medical safety functionality is demonstrated.",
+      "transform": "Lossless WebP at native dimensions; decoded pixels identical to original PNG.",
+      "credits": "/exhibition/projects/nutrisafe-web/credits.json",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "nutrisafe-web",
+    "projectTitle": "NutriSafe Website",
+    "selection": "desktop-02-features",
+    "role": "supporting",
+    "url": "/exhibition/projects/nutrisafe-web/desktop-02-features.webp",
+    "width": 3200,
+    "height": 1600,
+    "caption": "Actual website feature cards reached through the native Features navigation link. The revised copy describes website categories, illustrative concepts and presentation behavior, without claiming verified Android, AI or medical capabilities.",
+    "alt": "NutriSafe website feature cards with neutral project descriptions and illustrative-interface disclosure.",
+    "approval": "Revision 02 desktop visuals and showcase permission confirmed by the portfolio owner. Mobile excluded.",
+    "capturedAt": "2026-12-06T14:27:07.327Z",
+    "sourceRepository": "https://github.com/MsdAmine/nutrisafe_website",
+    "sourceRevision": "2a84befd11aedc2a73b9a4e6a595bb4d7d331d74",
+    "sourceAssetSha256": "f77e1c1c9ff51ca5b7d09a5727a31b3da8f9e0d8551f98fb7688e4a09d8545f0",
+    "preparedSha256": "13ad6b6c070fc37aa44ad4b02c76de87c2fc7dd7a1a663ee7c5a0d4171b798ac",
+    "capturePatchSha256": "86a618237497153d0c67b8a8fe2dd3e6f0a636efc0cdd777134264be2bdd6158",
+    "attribution": {
+      "type": "Collaborative project",
+      "contributors": [
+        "MsdAmine",
+        "MohamedMBG"
+      ],
+      "creditPolicy": "Preserve both source-history contributors; no sole-author or invented role claim."
+    },
+    "provenance": {
+      "method": "Actual Chrome browser capture of the real local Next.js application after owner-authorized changes only in an isolated capture clone.",
+      "substitutions": "Capture-only headline/artwork separation, neutral website copy, illustrative phone content/labels and neutral Lucide glyphs; related metadata/descriptions aligned. Original source repository and V3 design unchanged.",
+      "limitations": "Phone concepts are illustrations, not Android screenshots. No live scanning, AI inference, allergy matching or medical safety functionality is demonstrated.",
+      "transform": "Lossless WebP at native dimensions; decoded pixels identical to original PNG.",
+      "credits": "/exhibition/projects/nutrisafe-web/credits.json",
+      "sourcePreserved": true
+    }
+  }
+]

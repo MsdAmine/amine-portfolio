@@ -1,41 +1,37 @@
-# Phase 4.2 — Current capture and asset status
+# Phase 4.2 — Final approved capture and asset status
 
-Updated 2026-12-06 after the Inventory & Sales visual approval. This is the current status; superseded capture chronology and detailed runtime/security evidence remain in ignored private artifacts.
-
-## Publication rules
-
-- Amine Portfolio is excluded from the public project gallery; V2 remains functional.
-- E-commerce Microservices, Event Delivery Platform, Library Management System, Recyclable Waste Classification and Grand Taxi remain **In progress**. Publish artistic covers and verified summaries only; defer screenshots, diagrams, evaluation figures and detailed case studies until completion.
-- Grand Taxi's requested name/status/cover do not authorize a private source URL or private implementation details. Library screenshots remain private.
-- Approved captures retain fictional-data captions, credits, source revisions, hashes and relevant demo-substitution disclosures. Gallery cards keep the approved artistic covers; this batch retains reusable assets without redesigning or automatically embedding screenshots in project pages.
-- Former unverified imagery and unselected captures remain private. The historical V2 CSPJ image remains excluded from V3; its approved replacement assets are available.
-- NutriSafe / SafeBite and NutriSafe Website have **not been started** and remain deferred under the current instruction.
+Finalized 2026-12-06 for the approved visual batch. **26 unique reusable WebPs across 10 projects** are retained. The main `approved-assets.json` has 23 entries; the existing CKD selection manifest retains three separately. Phase 4.3 has not started. Superseded review chronology, raw captures and detailed runtime/security evidence remain ignored/private.
 
 ## Approved reusable assets
 
-| Project | Retained selection | Current provenance / limits |
-| --- | --- | --- |
-| E-Recruitment | V082 recruiter dashboard | Prepared and retained; fictional-data caption and historical capture-provenance limitation preserved |
-| Learnova | V016 learner dashboard, V005 content builder, V018 lesson player, V048 mobile learner dashboard | Prepared and retained at native dimensions; original capture provenance retained |
-| CKD Prediction | desktop-01, desktop-04, mobile-02 | Approved synthetic-input educational UI captures; no diagnosis, clinical validation or performance claim |
-| CSPJ Mini-Mail | Administration primary, inbox supporting | Approved fictional-data replacements; other captures private; no source defect fixes |
-| Artisan Marketplace | Catalog primary; details modal and cart supporting | Approved captures with Met CC0 illustration credits and fictional-listing captions |
-| Car Wash Management | Administration primary; booking services and staff started-job supporting | Approved original demo-illustration substitutions in isolated copy only; original repository/pom.xml preserved |
-| Medical Office Management | Administration primary; calendar and inventory supporting | Approved fictional-record captures; disposable database and disabled SMTP/reminders documented; native script limitation retained |
-| Inventory & Sales Management System | Welcome Amine! dashboard primary; product inventory and sales history supporting | Approved; owner-confirmed team project, unchanged ID/repository; original demo icons and greeting substituted only in capture environment |
+| Project | Count | Retained selection | Provenance and limits |
+| --- | --- | --- | --- |
+| E-Recruitment | 1 | V082 recruiter dashboard | Fictional-data caption and historical capture-provenance limitation retained |
+| Learnova | 4 | V016 dashboard, V005 builder, V018 player, V048 mobile dashboard | Original capture provenance and native dimensions retained |
+| CKD Prediction | 3 | desktop-01, desktop-04, mobile-02 | Synthetic educational UI inputs; no diagnosis or performance claim; models/results preserved |
+| CSPJ Mini-Mail | 2 | Administration primary; inbox supporting | Fictional-data replacement captures; other captures private; no source fixes |
+| Artisan Marketplace | 3 | Catalog primary; details modal and cart supporting | Fictional listings and verified Met CC0 imagery credits retained |
+| Car Wash Management | 3 | Administration primary; booking services and started-job workflow supporting | Original demo illustrations substituted in capture copy only; original repository/pom.xml preserved |
+| Medical Office Management | 3 | Administration primary; calendar and inventory supporting | Fictional records, disposable database and disabled SMTP/reminders; native script limitation retained |
+| Inventory & Sales Management System | 3 | Welcome Amine! dashboard primary; inventory and sales history supporting | Confirmed team attribution; capture-only original demo icons and greeting; no real transactions |
+| NutriSafe Website | 2 | Revision 02 desktop landing primary; website features supporting | Confirmed showcase permission, collaborative attribution, neutral copy and illustrative-phone/capture-only disclosures; mobile excluded |
+| SafeBite / NutriSafe Android | 2 | Home primary; profile supporting | Native emulator capture with fictional local Firebase data, team attribution and third place. Existing glyph rights retained without unverified license claims; barcode/OCR not validated |
 
-The WebPs are retained under `public/exhibition/projects/`. `approved-assets.json` and project selection manifests record roles, source/prepared hashes, dimensions and captions. The CKD selection has its own manifest. Current per-project visual documents cover the approved Artisan, Car Wash, Medical Office and Inventory & Sales batches.
+Prepared assets remain under `public/exhibition/projects/`. The main approved-assets manifest and project selection manifests retain captions, credits, roles, source/prepared hashes and dimensions. This retention does not redesign gallery cards, replace approved artistic covers or begin Phase 4.3 page integration.
 
-## Remaining queue
+## Retained exclusions and deferred work
 
-| Project | Status |
-| --- | --- |
-| Five unfinished projects listed above | Deferred until completion; artistic covers and summaries only |
-| Library screenshot evidence | Retain privately; no public exports |
-| NutriSafe / SafeBite | Not started; no app launch, repository change, capture or replacement in this batch |
-| NutriSafe Website | Not started; keep separate from Android project |
-| Supporting configuration/coursework/profile/fork records | No application capture scheduled; links and fork attribution preserved |
+- Amine Portfolio remains excluded from the public gallery; V2 remains functional.
+- E-commerce Microservices, Event Delivery Platform, Library Management System, Recyclable Waste Classification and Grand Taxi remain **In progress**: artistic covers and verified summaries only; screenshots, diagrams, evaluation figures and detailed case studies stay deferred until completion.
+- Grand Taxi's name/status/cover do not authorize private source links or implementation details. Library screenshots remain private.
+- Former unverified imagery and all unselected captures remain excluded from V3. The historical V2 CSPJ image remains excluded from V3; approved replacements are retained.
+- NutriSafe Website mobile and SafeBite removal-confirmation/scanner screenshots are not selected or publicly exported. The Android home/profile approval does not establish a standalone glyph license or verified barcode, OCR, AI, medicine compatibility or medical effectiveness.
+- Supporting configuration, coursework, profile and fork records retain verified links/attribution; no extra application capture is scheduled.
 
 ## Verification and preservation
 
-Finalization checks cover lint, V2/V3 builds, approved asset hashes/dimensions/decoded pixels and built copies, exact Inventory & Sales selection/current primary, absence of private evidence or old unverified captures from public assets, and documentation hygiene. Original repositories, source models/results and existing project changes are preserved; no application or emulator needs to be launched for retention. Private capture reports preserve historical workflow checks without presenting them as fresh full-application/security validation. No commits, pushes, deployments or visibility changes are authorized.
+Lint and both V2/V3 production builds passed after final asset integration; the existing V3 sculpture chunk-size warning remains. Integrity checks cover all 26 unique asset hashes/dimensions, all per-project selections, duplicate/path checks, new lossless decoded pixels, exact approved review bytes, retained credits, both built copies and exclusion of unselected captures/private artifacts. Original repositories remain unchanged; no application or emulator was relaunched for final retention.
+
+Historical native Android checks verified emulator-only sign-in and profile add/remove persistence. The scanner preview remained black, so barcode/OCR/product-result behavior is not presented as validated. Original repository tracked hashes/HEAD/status and stopped temporary service ports were rechecked. V2/V3 source, dependencies, typography, artwork and compositions are unchanged.
+
+See [approved website visuals](phase-4-2-nutrisafe-website-visuals.md) and [approved Android visuals](phase-4-2-safebite-android-visuals.md). Phase 4.3 remains outside this checkpoint. Git publication and deployment require separate authorization; repository visibility is unchanged.
