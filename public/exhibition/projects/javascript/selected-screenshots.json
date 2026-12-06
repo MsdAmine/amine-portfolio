@@ -1,0 +1,98 @@
+[
+  {
+    "project": "javascript",
+    "projectTitle": "Inventory & Sales Management System",
+    "selection": "desktop-01-warehouse-dashboard@2x.png",
+    "role": "primary",
+    "url": "/exhibition/projects/javascript/desktop-01-warehouse-dashboard@2x.webp",
+    "width": 2880,
+    "height": 2000,
+    "caption": "Warehouse dashboard from a team project, captured with fictional local Firebase-emulator records and original demo profile/navigation illustrations. No real users, transactions or revenue are represented. The approved Welcome Amine! greeting was substituted in the capture environment only; it does not change team attribution.",
+    "alt": "Warehouse dashboard with fictional warehouse records and original demo icons. Dashboard greeting: Welcome Amine!.",
+    "approval": "All three selected interfaces approved for portfolio integration; dashboard primary includes the approved greeting-only recapture.",
+    "capturedAt": "2026-12-06T03:25:21.753Z",
+    "sourceRepository": "https://github.com/MsdAmine/Javascript_website",
+    "sourceRevision": "555b85e89f41f600d96acc534cee0d86637d0cc4",
+    "sourceAssetSha256": "5356bb97891c21ea2ed20c6440bc27cf8768d4793d0a63c296dd17f6242a31c7",
+    "preparedSha256": "0cac1faaef8799649975d2e60ca41c2502e7a0c94b425f3817b4da5ca78d0f48",
+    "attribution": {
+      "type": "Team project",
+      "confirmation": "Confirmed by the portfolio owner in the screenshot-integration instruction.",
+      "repositoryAccount": "MsdAmine",
+      "commitAuthor": "MsdAmine",
+      "creditPolicy": "Preserve team attribution; do not describe as sole-authored or infer individual contributor names/roles from repository ownership or dashboard greeting."
+    },
+    "provenance": {
+      "method": "Actual browser capture using real local Firebase Auth/Firestore emulators and native login/read/sale handlers; no mocked interface or data responses.",
+      "fixture": "One fictional javascript-demo.test account, six demo products/suppliers and four initial synthetic sales. Dashboard/inventory precede the native demo sale; sales history follows it.",
+      "substitutions": "Original profile/sidebar/navigation SVGs and demo-only Firebase initialization were served in memory by an isolated capture server. Only the dashboard greeting was additionally changed to Welcome Amine!. Original repository files, feature code and CSS are preserved.",
+      "transform": "Lossless WebP at native dimensions; identical decoded pixels.",
+      "credits": "/exhibition/projects/javascript/credits.json",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "javascript",
+    "projectTitle": "Inventory & Sales Management System",
+    "selection": "desktop-02-products@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/javascript/desktop-02-products@2x.webp",
+    "width": 2880,
+    "height": 2000,
+    "caption": "Product inventory from a team project, captured with fictional local Firebase-emulator records and original demo profile/navigation illustrations. No real users, transactions or revenue are represented.",
+    "alt": "Product inventory with fictional warehouse records and original demo icons.",
+    "approval": "All three selected interfaces approved for portfolio integration; dashboard primary includes the approved greeting-only recapture.",
+    "capturedAt": "2026-12-06T03:12:50.147Z",
+    "sourceRepository": "https://github.com/MsdAmine/Javascript_website",
+    "sourceRevision": "555b85e89f41f600d96acc534cee0d86637d0cc4",
+    "sourceAssetSha256": "884688d6d4b66f2624a587e3cfc28c797e29bb57113f0bd6fbe02b32b3793c16",
+    "preparedSha256": "c876e8f4ea5ae2c73127d23e9460d99b2c5b3c71dbfb162240b760f82264e967",
+    "attribution": {
+      "type": "Team project",
+      "confirmation": "Confirmed by the portfolio owner in the screenshot-integration instruction.",
+      "repositoryAccount": "MsdAmine",
+      "commitAuthor": "MsdAmine",
+      "creditPolicy": "Preserve team attribution; do not describe as sole-authored or infer individual contributor names/roles from repository ownership or dashboard greeting."
+    },
+    "provenance": {
+      "method": "Actual browser capture using real local Firebase Auth/Firestore emulators and native login/read/sale handlers; no mocked interface or data responses.",
+      "fixture": "One fictional javascript-demo.test account, six demo products/suppliers and four initial synthetic sales. Dashboard/inventory precede the native demo sale; sales history follows it.",
+      "substitutions": "Original profile/sidebar/navigation SVGs and demo-only Firebase initialization were served in memory by an isolated capture server. Only the dashboard greeting was additionally changed to Welcome Amine!. Original repository files, feature code and CSS are preserved.",
+      "transform": "Lossless WebP at native dimensions; identical decoded pixels.",
+      "credits": "/exhibition/projects/javascript/credits.json",
+      "sourcePreserved": true
+    }
+  },
+  {
+    "project": "javascript",
+    "projectTitle": "Inventory & Sales Management System",
+    "selection": "desktop-03-sales-history@2x.png",
+    "role": "supporting",
+    "url": "/exhibition/projects/javascript/desktop-03-sales-history@2x.webp",
+    "width": 2880,
+    "height": 2000,
+    "caption": "Sales history from a team project, captured with fictional local Firebase-emulator records and original demo profile/navigation illustrations. No real users, transactions or revenue are represented.",
+    "alt": "Sales history with fictional warehouse records and original demo icons.",
+    "approval": "All three selected interfaces approved for portfolio integration; dashboard primary includes the approved greeting-only recapture.",
+    "capturedAt": "2026-12-06T03:12:50.147Z",
+    "sourceRepository": "https://github.com/MsdAmine/Javascript_website",
+    "sourceRevision": "555b85e89f41f600d96acc534cee0d86637d0cc4",
+    "sourceAssetSha256": "6acc987fedd638f1001f87ca6b0f3429924c52231cd1c1c6ead998ed850ac683",
+    "preparedSha256": "014ab72340bcb48b51113367556dd4e2a3fdf97f0a7468f2dcd6802abaf118bf",
+    "attribution": {
+      "type": "Team project",
+      "confirmation": "Confirmed by the portfolio owner in the screenshot-integration instruction.",
+      "repositoryAccount": "MsdAmine",
+      "commitAuthor": "MsdAmine",
+      "creditPolicy": "Preserve team attribution; do not describe as sole-authored or infer individual contributor names/roles from repository ownership or dashboard greeting."
+    },
+    "provenance": {
+      "method": "Actual browser capture using real local Firebase Auth/Firestore emulators and native login/read/sale handlers; no mocked interface or data responses.",
+      "fixture": "One fictional javascript-demo.test account, six demo products/suppliers and four initial synthetic sales. Dashboard/inventory precede the native demo sale; sales history follows it.",
+      "substitutions": "Original profile/sidebar/navigation SVGs and demo-only Firebase initialization were served in memory by an isolated capture server. Only the dashboard greeting was additionally changed to Welcome Amine!. Original repository files, feature code and CSS are preserved.",
+      "transform": "Lossless WebP at native dimensions; identical decoded pixels.",
+      "credits": "/exhibition/projects/javascript/credits.json",
+      "sourcePreserved": true
+    }
+  }
+]

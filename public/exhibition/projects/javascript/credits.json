@@ -1,0 +1,76 @@
+{
+  "projectTitle": "Inventory & Sales Management System",
+  "projectId": "javascript",
+  "sourceRepository": "https://github.com/MsdAmine/Javascript_website",
+  "sourceRevision": "555b85e89f41f600d96acc534cee0d86637d0cc4",
+  "attribution": {
+    "type": "Team project",
+    "confirmation": "Confirmed by the portfolio owner in the screenshot-integration instruction.",
+    "repositoryAccount": "MsdAmine",
+    "commitAuthor": "MsdAmine",
+    "creditPolicy": "Preserve team attribution; do not describe as sole-authored or infer individual contributor names/roles from repository ownership or dashboard greeting."
+  },
+  "visualApproval": "Portfolio owner approved all three screenshots, original demo-icon substitutions and the capture-only Welcome Amine! dashboard.",
+  "originalIllustrations": {
+    "creation": "Six original procedural geometric SVG drawings created for this capture; no third-party raster/vector/font ingredients.",
+    "reuseAuthorization": "Portfolio reuse expressly approved by the owner. No broader CC0 dedication or repository-wide license change is inferred.",
+    "items": [
+      {
+        "id": "profile",
+        "sha256": "ed9f630b034577dfbaf744c0da4cc5f29507ada870cae1ff29cb4e526a68ac7f",
+        "method": "Original programmatic primitive geometry authored during this capture session; no tracing, third-party paths, fonts or raster input."
+      },
+      {
+        "id": "collapse",
+        "sha256": "4d8c8ea90ffe2b475157df895c0a02b22cad660dea4a9433f30ae8029fd8c36d",
+        "method": "Original programmatic primitive geometry authored during this capture session; no tracing, third-party paths, fonts or raster input."
+      },
+      {
+        "id": "home",
+        "sha256": "2963a2cb33ace3a3f4cc1dc497c183ca5f765d9464d4f5873f51f2e50e79eab3",
+        "method": "Original programmatic primitive geometry authored during this capture session; no tracing, third-party paths, fonts or raster input."
+      },
+      {
+        "id": "products",
+        "sha256": "0147394b0921bd876a522507a7acd111f8336b54fe532f7898d6fd15e3c28942",
+        "method": "Original programmatic primitive geometry authored during this capture session; no tracing, third-party paths, fonts or raster input."
+      },
+      {
+        "id": "sales",
+        "sha256": "00e27f59255ba432ef6396830639443d91992554674b0943f3c9969a7c8b766b",
+        "method": "Original programmatic primitive geometry authored during this capture session; no tracing, third-party paths, fonts or raster input."
+      },
+      {
+        "id": "inbox",
+        "sha256": "ac6a9ada5c98dc1c42a6f37ca829508231b709a30d4b234d70c3f0d642cd5def",
+        "method": "Original programmatic primitive geometry authored during this capture session; no tracing, third-party paths, fonts or raster input."
+      }
+    ]
+  },
+  "applicationLicenseEvidence": "Pinned README declares MIT; its linked LICENSE file is absent. This asset retention does not add a license to the source repository or claim verified third-party artwork rights.",
+  "dependencies": [
+    {
+      "name": "Font Awesome Free 6.6.0",
+      "use": "Remaining native non-navigation webfont icons/CSS",
+      "license": "SIL OFL 1.1 for font files; MIT for CSS/code; CC BY 4.0 for SVG/JS icon distributions",
+      "source": "https://fontawesome.com/license/free"
+    },
+    {
+      "name": "Chart.js Contributors",
+      "observedVersion": "4.6.2",
+      "license": "MIT",
+      "source": "https://github.com/chartjs/Chart.js/blob/master/LICENSE.md"
+    },
+    {
+      "name": "Inter",
+      "license": "SIL OFL 1.1",
+      "source": "https://github.com/rsms/inter/blob/master/LICENSE.txt"
+    },
+    {
+      "name": "Poppins Project Authors",
+      "license": "SIL OFL 1.1",
+      "source": "https://github.com/google/fonts/blob/main/ofl/poppins/OFL.txt"
+    }
+  ],
+  "excluded": "Original unverified profile/navigation artwork, login photograph, configurations, tokens, raw logs and unselected evidence are not exported."
+}

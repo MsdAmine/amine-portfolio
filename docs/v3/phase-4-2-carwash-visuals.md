@@ -1,0 +1,9 @@
+# Phase 4.2 — Car Wash Management approved visuals
+
+The illustrated recapture is approved and retained in `public/exhibition/projects/carwash/`: administration dashboard primary; booking service selection and staff started-job workflow supporting. All three WebPs are indexed in `approved-assets.json`. `selected-screenshots.json` records fictional-data captions, roles, dimensions, capture date, hashes and pinned source revision. Artistic gallery covers and approved V3 compositions are unchanged.
+
+Base source: [MsdAmine/Car-Wash-Management-System](https://github.com/MsdAmine/Car-Wash-Management-System/tree/f1c2921f5516b9423a01cdbaeaff04494d306286), revision `f1c2921f5516b9423a01cdbaeaff04494d306286`. Twelve original procedural illustrations replaced bundled avatars, service/vehicle photos and hero images only in the isolated capture copy. Filenames and dimensions were retained; components, styles, backend and unrelated defects were not edited. `demo-illustrations.json` records original drawing provenance. Captions identify the demo-imagery substitution rather than implying changed production assets.
+
+Real login, demo booking submission and staff Start wash actions used a fresh disposable database and fictional accounts, vehicles and ledger entries. Database checks confirmed the captured states. The ten recapture browser checks passed; WebPs preserve decoded pixels and reduce combined bytes by 60.0%. Original local repository hashes and Git status, including its pre-existing `pom.xml` change, were preserved during capture.
+
+Former unverified photographs, the earlier seven-view batch, unselected screenshots, raw runtime evidence and detailed security findings remain private and are excluded from public assets. Existing UI limitations were documented privately without source fixes. Temporary services and generated credentials were cleaned up. No additional application launch, repository modification, commit or push is part of this finalization.
