@@ -1,0 +1,517 @@
+{
+  "coverCount": 15,
+  "format": "WebP",
+  "palette": "Cream / orange / charcoal",
+  "artworks": [
+    {
+      "projectId": "ecommerce",
+      "title": "E-commerce Microservices",
+      "direction": "Exploded modular assembly",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/ecommerce-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "9208f25d89763c96eb65d5268b7b9c024579ca036cfc62a748e11d11dd0e63e8",
+          "bytes": 28962
+        },
+        {
+          "url": "/exhibition/covers/ecommerce-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "ff708e362e8f9c19097e7b5215ef5be3de8d3c160c3951a6ca606860bf11985d",
+          "bytes": 74354
+        },
+        {
+          "url": "/exhibition/covers/ecommerce-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "1ad1dc52249d30d3398087e2d7720093b737258961d07c1a64008adb4094d6c4",
+          "bytes": 161200
+        }
+      ],
+      "originalMasterSha256": "99306b8f4f5669d3f30d6810f6327ae85dde2fe2c87b1205ad011c75319a5d35",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "cspj",
+      "title": "CSPJ Mini-Mail",
+      "direction": "Interleaved aperture ribbons",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/cspj-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "b33638525f28dff5a1263852dbac6d7529a792c45dd74e679c2e9dbb2f718951",
+          "bytes": 23054
+        },
+        {
+          "url": "/exhibition/covers/cspj-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "9f6f3bef4c2f3c02cb0d743626f367e087de4d6f384e84d758d29ebc3d57c3cb",
+          "bytes": 56544
+        },
+        {
+          "url": "/exhibition/covers/cspj-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "4683da5da5ddd43cf65922f0f7f0934126d3306d486729f45ff4b50269f5e279",
+          "bytes": 127992
+        }
+      ],
+      "originalMasterSha256": "a1ffb452c99bb478e7a82805e5ef358e961a470ca14979f69ce91fd3eba2e29d",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "ckd",
+      "title": "CKD Prediction",
+      "direction": "Sampled mathematical strata",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/ckd-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "0a90104c8fcdab605794917ea59ff46afeb1068fb35c78434a867dd3ca59614c",
+          "bytes": 30448
+        },
+        {
+          "url": "/exhibition/covers/ckd-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "c6f7dbf83491e1aefe115916a619583dd2e1082783722983b75c3f0626764564",
+          "bytes": 82892
+        },
+        {
+          "url": "/exhibition/covers/ckd-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "6a56fc8c6a44848d692011136843b9cc07d9db8d31c1a532d18a387e10debbef",
+          "bytes": 184250
+        }
+      ],
+      "originalMasterSha256": "fc01c128b034e9d164b91cf639e23b6453e4bbf5db35a1c9fa8b9294cb6c2e2b",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "nutrisafe",
+      "title": "NutriSafe / SafeBite",
+      "direction": "Segmented botanical shell",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/nutrisafe-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "921648edffa5b67775bf7c34549298667110598b704e18b53041076f65907251",
+          "bytes": 24598
+        },
+        {
+          "url": "/exhibition/covers/nutrisafe-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "2b462a5d820122434ace272576ec459d766aeae83dd4fa6e6d35c9d2c73ef7cc",
+          "bytes": 65458
+        },
+        {
+          "url": "/exhibition/covers/nutrisafe-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "7220fa4d466bdec59459d3e3220e1050499ffc01814e3264f03db425f4c25752",
+          "bytes": 158046
+        }
+      ],
+      "originalMasterSha256": "f7c6426f2583ed17d075f870441fe5861a91b403abe37209d69e7467fd358d2a",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "learnova",
+      "title": "Learnova",
+      "direction": "Ascending folded leaves",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/learnova-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "15d922d10a893c3c8235249f64a41b97d7b143850bb057c765fef1e9494cedd1",
+          "bytes": 32456
+        },
+        {
+          "url": "/exhibition/covers/learnova-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "b4b6b751d76d4f8dd99c851d0494cbcb24b6b910f71332ef9aa0f0fae21541d0",
+          "bytes": 80964
+        },
+        {
+          "url": "/exhibition/covers/learnova-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "f3274dbc46773c9d1bbf68366c481de3a2097c0cd407f95d3dee10c729184d48",
+          "bytes": 186012
+        }
+      ],
+      "originalMasterSha256": "bb7fac891cfc8c35612c885bc3fe53604a9f3c8671c11fa30b74926e18b41afe",
+      "revision": "02",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "artisan",
+      "title": "Artisan Marketplace",
+      "direction": "Suspended interlocking objects",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/artisan-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "b60443f440e15cd972fa8c9050d76429ef8989baddb74608a0e256e8b2d269f7",
+          "bytes": 25902
+        },
+        {
+          "url": "/exhibition/covers/artisan-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "141c3a2c6a8fe9b657bf9aa78a790669c3e945b50833e5ee930f2078117d72fe",
+          "bytes": 64912
+        },
+        {
+          "url": "/exhibition/covers/artisan-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "6bed44c8a392301974814f1ff6f6fe266f0c132becd953e1ca0a8a3d902ef988",
+          "bytes": 145570
+        }
+      ],
+      "originalMasterSha256": "eacc668368df2549c3b271f4be7f7349395a348018b849e7790a8931df98418d",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "recruitment",
+      "title": "E-Recruitment",
+      "direction": "Selective perforated alignment",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/recruitment-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "22e5f77057f7452b0757ff873ef7ffd4bede72866e18bc780de80fa382ae040e",
+          "bytes": 26790
+        },
+        {
+          "url": "/exhibition/covers/recruitment-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "bafa392daf86cded737164498127545048e12c0d7d250728b1e9021f7b269121",
+          "bytes": 66656
+        },
+        {
+          "url": "/exhibition/covers/recruitment-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "11675317ef8664a350100a70ebf472bd762325e77de6aa5efed80d2272a05fe1",
+          "bytes": 145252
+        }
+      ],
+      "originalMasterSha256": "15f41c8e42ac9107c08b20b440e1963353dd9f08ac068489322ac242f4515abd",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "library",
+      "title": "Library Management System",
+      "direction": "Radial indexed lamellae",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/library-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "7a6de8ce79b1665ec02d03eb1f9a2b5ecfced363a0ffd13ff727720f55ca956c",
+          "bytes": 38886
+        },
+        {
+          "url": "/exhibition/covers/library-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "65a87149576c50e65cdcb10ab7ecb581e4b5d28a566fb1952eaa7326d2fa7968",
+          "bytes": 110460
+        },
+        {
+          "url": "/exhibition/covers/library-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "d854ec10759dfea6505b95790a1cdc0ca50625c46b2c86358f2c76aad5138653",
+          "bytes": 249128
+        }
+      ],
+      "originalMasterSha256": "bf85c742abe6a1641e09680ae279ca8977abbf42ec65af60b5fad6ee896c2611",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "medical",
+      "title": "Medical Office Management",
+      "direction": "Sectioned instrument drawer",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/medical-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "ad52a03ed3667621a8636e633fb9c58761585cdc33e089a3841bf718c00bcd45",
+          "bytes": 34236
+        },
+        {
+          "url": "/exhibition/covers/medical-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "62fa1ae5941560f51dd4998c94056524add72a8a5c306254f0b76f1ebd2ed42d",
+          "bytes": 88522
+        },
+        {
+          "url": "/exhibition/covers/medical-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "0ceeec7a9a95c8a084d9e9e038e7ca9beeccea2bcb30be5d27d811129b9d18aa",
+          "bytes": 186044
+        }
+      ],
+      "originalMasterSha256": "dc8df13cf4c3531669b9f99c4fcb7ff7631dff76cb3253fa5f7f86da60ed8365",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "carwash",
+      "title": "Car Wash Management",
+      "direction": "Concentric flow housing",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/carwash-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "0ef02220a81f4eabd9e2f92070a3a4633e1aca2222e49007624d0435699a6ded",
+          "bytes": 27006
+        },
+        {
+          "url": "/exhibition/covers/carwash-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "13a53598d8ed0fc264e2517a1ed0aa9940fb040ff52e8d3a79270f6bdd9de1df",
+          "bytes": 69494
+        },
+        {
+          "url": "/exhibition/covers/carwash-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "25c0111a654c6031fe274b86287d304a3e475081da54ca68bff108be63ccac6d",
+          "bytes": 158070
+        }
+      ],
+      "originalMasterSha256": "188c4707142758e943ba1b71911593877003a22aeb53a83b90a12787d23148dc",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "events",
+      "title": "Event Delivery Platform",
+      "direction": "Branching relay conduits",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/events-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "2674306867359e8d23eaeb0078514d5284bb43fd47f3ae7c113f810a8ba18742",
+          "bytes": 44292
+        },
+        {
+          "url": "/exhibition/covers/events-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "2dd048d335109c44a2dc3d99b4026f6ac9b9c23a43104691d1bef704099d3605",
+          "bytes": 107820
+        },
+        {
+          "url": "/exhibition/covers/events-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "a4b0d37304dbf68b4486d1d5e5815a33164a8ab41457dc20319386c1899637f0",
+          "bytes": 238914
+        }
+      ],
+      "originalMasterSha256": "8686fd57e2f6e18f590a2a5a78304dd8f6206c6f96bca1b0d6f911f68978a930",
+      "revision": "02",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "recyclable-waste",
+      "title": "Recyclable Waste Classification",
+      "direction": "Material sorting apertures",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/recyclable-waste-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "370b221a6bfb191fbcd0607f3c11c174633463bb5398f3b9a285af9c8816596e",
+          "bytes": 34454
+        },
+        {
+          "url": "/exhibition/covers/recyclable-waste-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "ea9140d6a4239320a2b3f820c2201bd7a5d42e4ae7becbba39a31009c635d669",
+          "bytes": 90628
+        },
+        {
+          "url": "/exhibition/covers/recyclable-waste-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "6722cf067d52c5bad8f8100d5a4ca9111f1d38031fbc60baac27de0cbbb8df03",
+          "bytes": 207458
+        }
+      ],
+      "originalMasterSha256": "eb91cd7f1bc190fc2ab7dbc2b005c95afdb4672006232e9f954063af83ac3e4b",
+      "revision": "02",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "grand-taxi",
+      "title": "Grand Taxi",
+      "direction": "Layered tension interchange",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/grand-taxi-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "8bda5edb38342a33c5e5a521a206662c57e4a5d97a272e81357138ca4ad97105",
+          "bytes": 26668
+        },
+        {
+          "url": "/exhibition/covers/grand-taxi-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "bb563c7e8ca80acb36e94076e14c3510baef800318e2e5b0d7547ecffd464baa",
+          "bytes": 65556
+        },
+        {
+          "url": "/exhibition/covers/grand-taxi-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "446a12f48bdb9873b82ed45be7347ee6fda9453b2a2a476cf199031528e50e80",
+          "bytes": 138914
+        }
+      ],
+      "originalMasterSha256": "c4db147aa0b9fbc82c8a9e4dee9fd2ed061957ef5f36ee1bb3fade149e13aba9",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "javascript",
+      "title": "Inventory & Sales Management System",
+      "direction": "Cantilever inventory terraces",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/javascript-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "994ef000880d9ecd4fcdf655e35c43e0241aa334db73c3e4944f322e202ef306",
+          "bytes": 30408
+        },
+        {
+          "url": "/exhibition/covers/javascript-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "5f232bdc55637483362e7a1734d9f55f226648665476e1bcea1d7262c09e9e69",
+          "bytes": 73828
+        },
+        {
+          "url": "/exhibition/covers/javascript-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "76656b5e1b434ca25a723dd81dbfde1cd881c352ca854110f81d578e3021ec0d",
+          "bytes": 170302
+        }
+      ],
+      "originalMasterSha256": "6a5126d2bbe4235a156e0fb2e1684f8e2804f1f18e89438728ebbb9a75da3aac",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    },
+    {
+      "projectId": "nutrisafe-web",
+      "title": "NutriSafe Website",
+      "direction": "Triangulated tension canopy",
+      "width": 2400,
+      "height": 1800,
+      "sources": [
+        {
+          "url": "/exhibition/covers/nutrisafe-web-768.webp",
+          "width": 768,
+          "height": 576,
+          "sha256": "fbee2814e0b6c877b653ed2a91235d005c73bf0a03b01e75b35bbbc6f3017c80",
+          "bytes": 27144
+        },
+        {
+          "url": "/exhibition/covers/nutrisafe-web-1440.webp",
+          "width": 1440,
+          "height": 1080,
+          "sha256": "d27b68f2e5493024fc89902873bec74cf4c580ec86cc8564d5b87fc602181f6c",
+          "bytes": 69370
+        },
+        {
+          "url": "/exhibition/covers/nutrisafe-web-2400.webp",
+          "width": 2400,
+          "height": 1800,
+          "sha256": "f001728763b45f87deb65ce72112567e2e871ddc0f7c71ca4b0352b7eb53c5f4",
+          "bytes": 163738
+        }
+      ],
+      "originalMasterSha256": "2c6168ccda477681ef0328c253b4948db887be6ad821d9ac2a7a976a1d84162f",
+      "revision": "01",
+      "approval": "All 15 final cover studies visually approved by the owner.",
+      "provenance": "Original project-specific Three.js geometry; static native WebGL render. No external models, stock images or textures. Abstract engineering artwork, not an implemented-architecture or functionality claim."
+    }
+  ]
+}
