@@ -1,0 +1,15 @@
+# Stage 4.3.2 — Editorial Work gallery
+
+Status: Stage 4.3.2 editorial gallery visually approved. Stage 4.3.3 project-detail redesign and Phase 5 cinematic animation remain outside this stage.
+
+The Work route retains all 15 projects in their existing catalogue order, including the five in-progress records. Open artwork plates follow a twelve-column 7/5, 4/8 and 6/6 rhythm, with deliberate offsets and a right-aligned closing study. Tablet layouts use two columns; mobile layouts use one. Oversized Playfair Display Italic headings, Inter labels, stable project numbers and technical registration marks retain the approved exhibition identity. No enclosing card borders or animated reveal/transition system is introduced.
+
+All 15 final covers are owner-approved. The integrated set combines the twelve unchanged original covers with approved revision 02 Learnova, Event Delivery Platform and Recyclable Waste Classification artwork. `public/exhibition/covers/approved-covers.json` records each native-master hash, exact approved 768/1440/2400px WebP hashes, dimensions and provenance. PNG masters and production-source review evidence remain private. These are abstract engineering illustrations, not application screenshots or claims about implemented architecture.
+
+Category links retain `/work?category=…`, browser history and direct access. They show project counts, preserve catalogue numbers, retain keyboard focus on query-only changes and reflow the collection without spacer entries. Unknown categories normalize to All while retaining unrelated query parameters. Project links retain `/work/:slug`, and the existing return-state and scroll-restoration behavior are preserved. A missing image leaves an accessible project link and explicit artwork-unavailable message.
+
+Images retain their complete approved 4:3 composition. Responsive source selection follows the displayed plate width; the first two visible project entries load eagerly and remaining artwork loads lazily. Intrinsic dimensions reserve space. The gallery adds no live WebGL canvases or new dependencies. Artwork, component markup and section hooks are prepared for later motion without implementing it.
+
+The four public supporting-work links remain separate from the application collection. No private repository link is restored. V2 source, the approved homepage, existing project detail pages, shared typography/artwork, and all 26 approved application screenshots remain unchanged. Work styles are scoped independently to avoid leaking into other routes.
+
+Lint, both production builds and 78 browser checks passed. Validation covers exact artwork hashes and dimensions, the 26 screenshot hashes, responsive layouts, category behavior, all 15 project URLs, keyboard use, history/return state, reduced motion and image failure. Actual desktop/mobile browser screenshots, including filtered states, remain in the private visual-review package. Review artifacts are excluded from publication; no project-detail redesign or cinematic animation work is included.
