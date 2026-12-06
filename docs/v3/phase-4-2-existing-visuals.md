@@ -32,9 +32,9 @@ Accepted means suitable for the specific historical/demo interface use described
 
 ## CSPJ privacy hold
 
-The current `public/projects/cspj-mail.webp` screenshot is excluded from V3 pending a fictional-data replacement. It is not copied into the review evidence. V3 already uses approved editorial artwork in its gallery and project masthead; these compositions remain unchanged.
+The historical `public/projects/cspj-mail.webp` screenshot has been removed from the forward-fix working trees. V2 now references the approved fictional-data CSPJ administration screenshot and its correct native dimensions. The approved selection and capture provenance remain in `public/exhibition/projects/cspj/`. No historical screenshot was copied into review evidence. V3's approved editorial artwork, gallery and project masthead remain unchanged.
 
-The V3-only Vite configuration now denies the image URL in development/preview and removes its shared-public copy from the V3 build output. The original V2 asset and configuration remain intact. No replacement image or new project-visual presentation is introduced here.
+The V3-only Vite configuration retains its historical-image URL denial in development/preview and build-output exclusion. The V2 correction changes only the image reference, dimensions and alternative text; its existing layouts and behavior are preserved. This forward fix does not rewrite Git history or remove existing remote/deployed copies. Publication, production remediation and historical cleanup remain separate approval-gated steps.
 
 ## Validation
 
