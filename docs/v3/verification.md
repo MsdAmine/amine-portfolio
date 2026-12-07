@@ -1,6 +1,16 @@
+# Current V3 verification
+
+Phase 4.3 is complete locally: the owner visually approved the gallery and all 15 desktop/mobile project pages. See [Stage 4.3.5 final verification](phase-4-3-final-verification.md) for the reused 398-check baseline, 36 focused checks, fresh asset integrity, two confirmed fixes and Phase 6 performance warnings. Lint and both builds pass. All 15 covers and 26 approved screenshots remain intact.
+
+Stop before Phase 4.4. No cinematic animations, storage cleanup, staging, commits, pushes or deployments were performed for this completion checkpoint.
+
+The following early handoff is historical, not the current branch/worktree state or authorization boundary.
+
+---
+
 # Phases 1–3: visual approval handoff
 
-Status: ready for Amine's visual review. Approval has not been granted. Stop here; phase 4 is not authorized.
+Historical checkpoint status below is superseded by the current completion record above. The original handoff details are retained as history.
 
 ## Isolation and preservation
 

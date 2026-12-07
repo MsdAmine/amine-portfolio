@@ -1,40 +1,41 @@
-# V3 visual approval prototype
+# V3 ? The Interactive Exhibition
 
-The selected typography remains Playfair Display Italic 500, with Semibold Italic 600 for AM and Inter Medium 500 for controls. Phase 4.1 routing is implemented in the current checkout from checkpoint `39e8dda`; see [phase-4-1-routing.md](phase-4-1-routing.md). The earlier visual and typography reviews remain archived.
+Phase 4.3 is complete locally. All 15 covers, the editorial Work gallery and all 15 desktop/mobile project detail pages are visually approved. Stage 4.3.5 focused final verification passes. Stop before Phase 4.4; cinematic motion and Phase 6 performance work remain deferred. No staging, commits, pushes, deployments or storage cleanup are authorized by this completion checkpoint.
 
-Scope: through Phase 4.1 only. Stop before Phase 4.2 project inventory and screenshot preparation. No horizontal-scroll implementation, commits, pushes, or deployments.
+## Approved identity and content
 
-The concept board supplied by Amine is the primary visual acceptance reference. Static compositions and the detailed artwork prototype require Amine's explicit visual approval before phase 4.
+The owner-supplied concept board remains the primary visual acceptance reference. V3 uses one cream/orange/black light theme, Playfair Display Italic 500 for editorial headings, Semibold Italic 600 for AM and Inter Medium for controls. The homepage and approved gallery compositions are preserved.
 
-V3 has one cream/orange/black light theme. Private repositories are excluded from public-facing content. Forks must carry upstream attribution and may not imply original authorship.
+All 15 projects retain original engineering covers, with 45 responsive WebP exports. Ten screenshot-backed studies use all 26 approved application images; the five unfinished entries show only artwork and concise verified summaries. Private repository links, unselected imagery and private evidence remain excluded. Team/fork attribution, credits, fictional-data provenance and validation boundaries are retained. Amine Portfolio remains excluded from the gallery.
 
-V3 and V2 retain independent entry points, commands and build outputs. No additional worktree was created for Phase 4.1.
+## Phase records
 
-## Open the visual review
+- [Routing / Phase 4.1](phase-4-1-routing.md): independent routes, lazy pages, direct URLs, history and errors.
+- [Verified inventory](inventory.md) and [approved capture status / Phase 4.2](phase-4-2-capture-plan.md): project selection, provenance and retained exclusions.
+- [Editorial gallery / Stage 4.3.2](phase-4-3-editorial-gallery.md): approved cover integration, category filters and asymmetric collection.
+- [Three approved prototypes / Stage 4.3.3](phase-4-3-project-prototypes.md).
+- [All 15 approved studies / Stage 4.3.4](phase-4-3-project-studies.md).
+- [Focused verification / Stage 4.3.5](phase-4-3-final-verification.md): two confirmed fixes, reused 398-check baseline, 36 new checks and Phase 6 performance follow-up.
+- [Verification history](verification.md): current completion pointer followed by the preserved early prototype handoff.
 
-The browser evidence and recording are in `artifacts/v3/review.html`. Open that local file after generating the review; it works without a running Vite server. `artifacts/` is ignored and is not production content.
+## Run V3 independently
 
-For V3, run `npm run dev:v3 -- --port 5193 --strictPort` from the current checkout and open `http://127.0.0.1:5193/` or `/review`. Existing preview links still redirect to their canonical routes.
+- `npm run dev:v3 -- --port 5193 --strictPort`: local V3 routes at `http://127.0.0.1:5193/` and `/work`.
+- `npm run lint`: repository lint.
+- `npm run build`: preserved V2 build into `dist/`.
+- `npm run build:v3`: independent V3 build into `dist-v3/`.
+- `npm run preview:v3 -- --port 5193`: preview the V3 production build.
 
-The existing V2 retains `index.html`, `src/main.tsx`, `src/App.tsx`, its stylesheet, content modules and assets. V3 uses `exhibition.html` and `src/v3/main.tsx`; `npm run build:v3` writes only `dist-v3/`. Normal V2 development/build commands remain available.
+V2 retains its original HTML/React entry, content and commands. V3 uses `exhibition.html`, `src/v3/main.tsx` and `src/v3/`. Work remains on `feature/v3-interactive-exhibition` in the existing checkout; no additional worktree is required.
 
-## Approved dependency strategy
+## Dependencies and deferred work
 
-Installed for the artwork prototype: GSAP, its React integration, Three.js, and Three.js types. React Router is now installed for Phase 4.1. ScrollTrigger is included with GSAP but the horizontal-scroll journey has not been implemented. Lenis remains unchanged for V2 and is not instantiated by V3.
+Existing React Router provides routing. Existing Three.js tooling produced the approved static cover exports; the homepage sculpture remains separate. GSAP and its React integration are installed, but no cinematic transition system or horizontal-scroll implementation was added in Phase 4.3. Lenis remains unchanged for V2. No dependencies were added for the gallery or project studies.
 
-## Reproduce the evidence
+The existing large sculpture-chunk warning and remaining delivery/profiling opportunities are documented for Phase 6. They are not claims of measured production Core Web Vitals. Phase 4.4 and later implementation require their own authorization.
 
-`scripts/v3-capture.mjs` uses hidden Chrome through the DevTools Protocol; it does not require an additional browser-automation dependency. It records real browser output. The V2 baseline server must be on port 5191 and V3 on 5193 for the full `stills` run.
+## Review evidence
 
-- `node scripts/v3-capture.mjs stills`: desktop/mobile compositions, matching artwork posters, reduced-motion state.
-- `node scripts/v3-capture.mjs motion`: twelve seconds of real browser screencast frames.
-- `node scripts/v3-encode-motion.mjs`: timestamp-based frame sampling into WebM using the host's existing FFmpeg installation.
-- `node scripts/v3-build-review.mjs`: offline review page, reference copy and manifest.
-- `node scripts/v3-capture.mjs verify`: light theme, lost-context poster, public collection/attribution, CV and video playback checks.
-- `node scripts/v3-capture.mjs narrow`: targeted 320px compositions.
+Approved Stage 4.3.4 contact sheets, 90 browser captures and verification records remain in private local review packages outside the repository. Stage 4.3.5 adds only focused checks and small confirmed fixes; it does not replace the approved visual batch or repeat all 398 checks. Browser evidence is Chromium with desktop/mobile viewport emulation, not physical-device or full assistive-technology testing.
 
-Capture and encoding scripts document host-specific Chrome/FFmpeg paths. They are review utilities, not production dependencies. The reference image remains the unmodified user-supplied board, copied only into the ignored local evidence folder.
-
-## Current boundary
-
-Amine authorized Phase 4.1 only. Routing, independent pages and error handling are complete; stop before Phase 4.2 project inventory and screenshot preparation. The horizontal journey, typed loading and circular transitions remain for later approved work. Commits, pushes and deployments remain prohibited.
+Earlier phase 1?3 artwork, typography proofs and motion recording remain archived locally. Existing `scripts/v3-capture.mjs`, typography and review utilities describe those historical capture workflows; they are not production dependencies or the current completion boundary. Private evidence, browser profiles, temporary capture clones and generated build output remain excluded from publication.
