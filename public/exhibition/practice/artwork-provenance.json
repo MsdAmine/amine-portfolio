@@ -1,0 +1,30 @@
+{
+  "title": "An open assembly / Engineering practice",
+  "status": "Owner visually approved for Phase 4.4 About integration",
+  "provenance": "Original coordinate-authored procedural Three.js geometry: machined portal frames, ribbed core, exposed conductor, couplings, fasteners and construction planes. No imported models, textures, photographs or external icon paths. Static artwork is an artistic interpretation, not a deployed system diagram.",
+  "tool": "Existing Three.js 187; rendering only, not a runtime dependency of these pages.",
+  "sourceMasterSha256": "f1997466ed15cb9d27789ecd90318f320a6b12811e9d2c6bbb28f5fb6828b9f4",
+  "exports": [
+    {
+      "url": "/exhibition/practice/open-assembly-768.webp",
+      "width": 768,
+      "height": 576,
+      "bytes": 33794,
+      "sha256": "196b46bb3d2a36a39aee5b6ab6833d50cefc6f710501874c836f760bbf0b034d"
+    },
+    {
+      "url": "/exhibition/practice/open-assembly-1440.webp",
+      "width": 1440,
+      "height": 1080,
+      "bytes": 79836,
+      "sha256": "7a4d39c4ecbdf3f8a9cb85c082df7fe551b1506977d979377e373ba744d74d86"
+    },
+    {
+      "url": "/exhibition/practice/open-assembly-2400.webp",
+      "width": 2400,
+      "height": 1800,
+      "bytes": 154696,
+      "sha256": "153e1e7afab52f12d187c0ce68240f6a99dc5f3c3d7dc0fc3761b51643f1601b"
+    }
+  ]
+}
