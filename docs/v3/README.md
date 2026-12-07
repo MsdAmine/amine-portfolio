@@ -1,6 +1,6 @@
 # V3 ? The Interactive Exhibition
 
-Phase 4.3 is complete locally. All 15 covers, the editorial Work gallery and all 15 desktop/mobile project detail pages are visually approved. Stage 4.3.5 focused final verification passes. Stop before Phase 4.4; cinematic motion and Phase 6 performance work remain deferred. No staging, commits, pushes, deployments or storage cleanup are authorized by this completion checkpoint.
+Phase 4.3 is complete and visually approved. Phase 4.4 About, Toolkit and original artwork are also visually approved; see the [Phase 4.4 handoff](phase-4-4-about-toolkit.md). The owner authorized a focused Phase 4.4 commit and push. All previously approved pages and assets remain preserved. Cinematic motion and Phase 6 performance work remain deferred. No merge, deployment, storage cleanup or Phase 4.5 implementation is included.
 
 ## Approved identity and content
 
@@ -16,6 +16,7 @@ All 15 projects retain original engineering covers, with 45 responsive WebP expo
 - [Three approved prototypes / Stage 4.3.3](phase-4-3-project-prototypes.md).
 - [All 15 approved studies / Stage 4.3.4](phase-4-3-project-studies.md).
 - [Focused verification / Stage 4.3.5](phase-4-3-final-verification.md): two confirmed fixes, reused 398-check baseline, 36 new checks and Phase 6 performance follow-up.
+- [About & Toolkit / Phase 4.4](phase-4-4-about-toolkit.md): visually approved editorial biography, original static cutaway artwork and evidence-backed technology ecosystem.
 - [Verification history](verification.md): current completion pointer followed by the preserved early prototype handoff.
 
 ## Run V3 independently
@@ -32,7 +33,7 @@ V2 retains its original HTML/React entry, content and commands. V3 uses `exhibit
 
 Existing React Router provides routing. Existing Three.js tooling produced the approved static cover exports; the homepage sculpture remains separate. GSAP and its React integration are installed, but no cinematic transition system or horizontal-scroll implementation was added in Phase 4.3. Lenis remains unchanged for V2. No dependencies were added for the gallery or project studies.
 
-The existing large sculpture-chunk warning and remaining delivery/profiling opportunities are documented for Phase 6. They are not claims of measured production Core Web Vitals. Phase 4.4 and later implementation require their own authorization.
+The existing large sculpture-chunk warning and remaining delivery/profiling opportunities are documented for Phase 6. They are not claims of measured production Core Web Vitals. Phase 4.4 is visually approved; later implementation requires its own authorization.
 
 ## Review evidence
 
