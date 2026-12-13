@@ -26,7 +26,7 @@ export default function ExhibitionLayout() {
       const heading = document.querySelector<HTMLElement>("#composition h1");
       const destination = heading ?? document.getElementById("composition");
       destination?.setAttribute("tabindex", "-1");
-      destination?.focus({ preventScroll: true });
+      if (!document.querySelector(".entrance-gate")) destination?.focus({ preventScroll: true });
       previousPath.current = location.pathname;
     }
   }, [location.pathname, location.key, title]);
