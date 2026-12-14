@@ -1,9 +1,10 @@
 import { createBrowserRouter } from "react-router";
 import ExhibitionLayout from "./ExhibitionLayout";
+import RouteTransitions from "./RouteTransitions";
 import { legacyPreviewLoader, notFoundLoader, projectLoader } from "./loaders";
 import { RootRouteError, RouteError, RouteLoading } from "../components/RouteFeedback";
 
-export const router = createBrowserRouter([
+export const router = createBrowserRouter([{ Component: RouteTransitions, children: [
   { path: "/exhibition.html", loader: legacyPreviewLoader, ErrorBoundary: RootRouteError },
   {
     path: "/",
@@ -26,4 +27,4 @@ export const router = createBrowserRouter([
       ],
     }],
   },
-]);
+]}]);

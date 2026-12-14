@@ -1,0 +1,8 @@
+.route-transition { display: none; position: fixed; inset: 0; z-index: 90; background: var(--paper); pointer-events: none; --route-radius: 0px; }
+.route-transition[data-active="true"] { display: block; }
+.route-transition::after { content: ""; position: absolute; inset: 0; background: url("/exhibition/grain.svg"); opacity: .09; mix-blend-mode: multiply; pointer-events: none; }
+.route-transition-recovery { position: absolute; z-index: 1; right: 35px; bottom: 35px; }
+.route-transition-note { position: absolute; z-index: 1; left: 35px; right: 35px; bottom: 100px; max-width: 36ch; font: 500 12px/1.7 var(--sans); letter-spacing: .08em; }
+.route-transition-recovery button { pointer-events: auto; padding: 12px 20px; border: 1px solid var(--ink); border-radius: 30px; background: var(--paper); color: var(--ink); font: 500 13px/1.4 var(--sans); cursor: pointer; }
+@media (max-width: 700px) { .route-transition-recovery { right: 24px; bottom: 28px; } }
+@media (prefers-reduced-motion: reduce) { .route-transition { clip-path: none !important; mask-image: none !important; } }

@@ -218,7 +218,7 @@ export default function EngineeringSculpture({ motion = false, closeup = false, 
       const state = !motion || reduced.matches || (choreography && !horizontal) ? "static"
         : !contextAvailable ? "context-lost"
         : document.hidden ? "hidden"
-        : document.querySelector(".entrance-gate") ? "covered"
+        : document.querySelector(".entrance-gate, .route-transition[data-active='true']") ? "covered"
         : !intersecting || (choreography && sceneProgress >= 0.98) ? "offscreen"
         : paused.current ? "paused" : "playing";
       const previous = element.dataset.motion;
@@ -258,6 +258,7 @@ export default function EngineeringSculpture({ motion = false, closeup = false, 
     renderer.domElement.addEventListener("webglcontextrestored", restoredContext);
     reduced.addEventListener("change", updateMotion);
     document.addEventListener("visibilitychange", updateMotion);
+    document.addEventListener("exhibition:route-transition", updateMotion);
     return () => {
       observer.disconnect();
       visible.disconnect();
@@ -269,6 +270,7 @@ export default function EngineeringSculpture({ motion = false, closeup = false, 
       renderer.domElement.removeEventListener("webglcontextrestored", restoredContext);
       reduced.removeEventListener("change", updateMotion);
       document.removeEventListener("visibilitychange", updateMotion);
+      document.removeEventListener("exhibition:route-transition", updateMotion);
       const materials = new Set<THREE.Material>();
       scene.traverse((object) => {
         const mesh = object as THREE.Mesh;

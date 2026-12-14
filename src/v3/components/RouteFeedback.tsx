@@ -9,7 +9,7 @@ export function RouteError() {
   useEffect(() => {
     document.title = `${missing ? "Page not found" : "Page unavailable"} — Amine Moussaid`;
     const heading = document.querySelector<HTMLElement>("[data-route-error] h1");
-    heading?.focus({ preventScroll: true });
+    if (!document.querySelector(".entrance-gate, .route-transition[data-active='true']")) heading?.focus({ preventScroll: true });
   }, [missing]);
   return <main className="editorial-page route-feedback" data-route-error={missing ? "404" : "500"}>
     <p className="technical-label">{missing ? "404 / Not found" : "Page unavailable"}</p>

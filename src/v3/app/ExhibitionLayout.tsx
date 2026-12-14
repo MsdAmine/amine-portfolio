@@ -4,8 +4,10 @@ import { Link, Outlet, ScrollRestoration, useLocation, useMatches, useNavigation
 import Navigation from "../components/Navigation";
 
 type PageHandle = { view: string; title: string };
+// Fresh unkeyed landings must not inherit another document's homepage offset.
 const restorationKey = (entry: { pathname: string; search: string; key: string }) =>
-  entry.pathname === "/work" || (entry.pathname === "/" && entry.key === "default") ? entry.pathname + entry.search : entry.key;
+  entry.pathname === "/work" ? entry.pathname + entry.search
+    : entry.pathname === "/" && entry.key === "default" ? `home-entry:${performance.timeOrigin}:${entry.search}` : entry.key;
 
 export default function ExhibitionLayout() {
   const location = useLocation();
@@ -28,7 +30,7 @@ export default function ExhibitionLayout() {
       const heading = document.querySelector<HTMLElement>("#composition [data-home-active='true'] .exhibition-display") ?? document.querySelector<HTMLElement>("#composition h1");
       const destination = heading ?? document.getElementById("composition");
       destination?.setAttribute("tabindex", "-1");
-      if (!document.querySelector(".entrance-gate")) destination?.focus({ preventScroll: true });
+      if (!document.querySelector(".entrance-gate, .route-transition[data-active='true']")) destination?.focus({ preventScroll: true });
       previousPath.current = location.pathname;
     }
   }, [location.pathname, location.key, title]);
