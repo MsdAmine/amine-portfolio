@@ -3,6 +3,7 @@ import gsap from "gsap";
 import { router } from "./router";
 import EntranceComposition from "../components/EntranceComposition";
 import "../styles/entrance-motion.css";
+import { decodeReadyImage } from "../motion/routeReadiness";
 
 const sessionKey = "portfolio-v3-entrance-ready-v1";
 function shouldEnter() {
@@ -33,6 +34,7 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
     let ready = false;
     let typed = preference.matches;
     let completed = 0;
+    const request = new AbortController();
     const timers = new Set<ReturnType<typeof setTimeout>>();
     const animations: gsap.core.Animation[] = [];
     const wait = (ms: number) => new Promise<void>((resolve) => {
@@ -115,7 +117,7 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
         const rect = image.getBoundingClientRect();
         return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth;
       });
-      const decoded = await Promise.allSettled(images.map((image) => image.decode()));
+      const decoded = await Promise.allSettled(images.map((image) => decodeReadyImage(image, request.signal)));
       if (cancelled) return;
       settle(decoded.every((result) => result.status === "fulfilled"));
       const sculpture = document.querySelector<HTMLElement>("#composition .engineering-scene");
@@ -130,6 +132,7 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
     })();
     return () => {
       cancelled = true;
+      request.abort();
       timers.forEach(clearTimeout);
       animations.forEach((animation) => animation.kill());
       gsap.set(element.querySelectorAll(".entrance-name-line"), { clearProps: "all" });

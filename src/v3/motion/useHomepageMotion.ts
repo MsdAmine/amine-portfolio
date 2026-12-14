@@ -27,6 +27,8 @@ export default function useHomepageMotion(host: RefObject<HTMLDivElement | null>
     let command = false;
     let disposed = false;
     let changingMedia = false;
+    let resizing = false;
+    let resizeFrame = 0;
     let scrollTween: gsap.core.Tween | undefined;
     let settleTween: gsap.core.Tween | undefined;
     let goTo: (position: number, smooth?: boolean, focus?: boolean) => void = () => {};
@@ -74,6 +76,18 @@ export default function useHomepageMotion(host: RefObject<HTMLDivElement | null>
       scrollTween = undefined;
       command = false;
     };
+    const resizeViewport = () => {
+      const saved = position;
+      resizing = true;
+      stopCommand();
+      cancelAnimationFrame(resizeFrame);
+      // Capture the scene before native scroll anchoring/clamping can turn an
+      // orientation change into a user scroll in the vertical fallback.
+      resizeFrame = requestAnimationFrame(() => {
+        if (!disposed && router.state.location.pathname === "/") goTo(saved);
+        resizing = false;
+      });
+    };
     const userScroll = (event: Event) => {
       if (event instanceof KeyboardEvent && !["PageDown", "PageUp", "Home", "End", " ", "ArrowDown", "ArrowUp"].includes(event.key)) return;
       stopCommand();
@@ -81,6 +95,7 @@ export default function useHomepageMotion(host: RefObject<HTMLDivElement | null>
     window.addEventListener("wheel", userScroll, { passive: true });
     window.addEventListener("touchstart", userScroll, { passive: true });
     window.addEventListener("keydown", userScroll);
+    window.addEventListener("resize", resizeViewport);
 
     const beforeMediaChange = () => { changingMedia = true; };
     const afterMediaChange = () => { changingMedia = false; };
@@ -136,6 +151,7 @@ export default function useHomepageMotion(host: RefObject<HTMLDivElement | null>
       const verticalScroll = () => {
         cancelAnimationFrame(scrollFrame);
         scrollFrame = requestAnimationFrame(() => {
+          if (!modeActive || disposed || resizing || changingMedia) return;
           const y = window.scrollY;
           const stops = panels.map((_, index) => verticalY(index));
           let index = 0;
@@ -225,6 +241,8 @@ export default function useHomepageMotion(host: RefObject<HTMLDivElement | null>
       const remembered = state.historyAction === "POP" ? positions.get(key) : undefined;
       const destinationKey = key;
       stopCommand();
+      cancelAnimationFrame(resizeFrame);
+      resizing = false;
       command = true;
       // Run after Router's existing restoration so the two controllers do not race.
       requestAnimationFrame(() => {
@@ -239,9 +257,11 @@ export default function useHomepageMotion(host: RefObject<HTMLDivElement | null>
       mediaEvents.removeEventListener("matchMediaInit", beforeMediaChange);
       mediaEvents.removeEventListener("matchMedia", afterMediaChange);
       stopCommand();
+      cancelAnimationFrame(resizeFrame);
       window.removeEventListener("wheel", userScroll);
       window.removeEventListener("touchstart", userScroll);
       window.removeEventListener("keydown", userScroll);
+      window.removeEventListener("resize", resizeViewport);
       delete root.dataset.layout;
     };
   }, [host]);

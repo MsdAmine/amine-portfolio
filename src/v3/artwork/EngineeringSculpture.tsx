@@ -278,7 +278,9 @@ export default function EngineeringSculpture({ motion = false, closeup = false, 
         if (mesh.material) (Array.isArray(mesh.material) ? mesh.material : [mesh.material]).forEach((m) => materials.add(m));
       });
       materials.forEach((material) => material.dispose());
+      key.shadow.dispose();
       renderer.dispose();
+      renderer.forceContextLoss();
       renderer.domElement.remove();
     };
   }, [motion, closeup, choreography]);

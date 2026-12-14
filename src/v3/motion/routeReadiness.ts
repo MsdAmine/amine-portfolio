@@ -18,6 +18,23 @@ function cancellable<T>(promise: Promise<T>, signal: AbortSignal): Promise<T> {
   });
 }
 
+// A pending editorial clip can keep native lazy loading from starting. Readiness
+// must fetch its visible image before asking the editorial controller to reveal.
+export async function decodeReadyImage(image: HTMLImageElement, signal: AbortSignal) {
+  if (signal.aborted) throw abortError();
+  const loading = image.getAttribute("loading");
+  const promote = image.loading === "lazy";
+  if (promote) image.loading = "eager";
+  try {
+    await cancellable(image.decode(), signal);
+  } finally {
+    if (promote) {
+      if (loading === null) image.removeAttribute("loading");
+      else image.setAttribute("loading", loading);
+    }
+  }
+}
+
 export async function settleRouteLayout(signal: AbortSignal) {
   await cancellable(document.fonts.ready, signal);
   // Router restoration and homepage scene positioning run before these frames.
@@ -33,7 +50,7 @@ export async function waitForRouteVisuals(signal: AbortSignal): Promise<boolean>
     const rect = image.getBoundingClientRect();
     return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth;
   });
-  const decoded = await cancellable(Promise.allSettled(images.map((image) => image.decode())), signal);
+  const decoded = await cancellable(Promise.allSettled(images.map((image) => decodeReadyImage(image, signal))), signal);
   const sculpture = composition.querySelector<HTMLElement>(".engineering-scene");
   if (sculpture && sculpture.getBoundingClientRect().right > 0 && sculpture.getBoundingClientRect().left < innerWidth) {
     while (!["ready", "poster", "unavailable"].includes(sculpture.dataset.render ?? "")) await nextRouteFrame(signal);
