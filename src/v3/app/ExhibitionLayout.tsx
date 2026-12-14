@@ -4,6 +4,8 @@ import { Link, Outlet, ScrollRestoration, useLocation, useMatches, useNavigation
 import Navigation from "../components/Navigation";
 
 type PageHandle = { view: string; title: string };
+const restorationKey = (entry: { pathname: string; search: string; key: string }) =>
+  entry.pathname === "/work" || (entry.pathname === "/" && entry.key === "default") ? entry.pathname + entry.search : entry.key;
 
 export default function ExhibitionLayout() {
   const location = useLocation();
@@ -23,7 +25,7 @@ export default function ExhibitionLayout() {
     document.title = `${error ? (error.dataset.routeError === "404" ? "Page not found" : "Page unavailable") : title} — Amine Moussaid`;
     // Query-only gallery changes retain focus on their selected filter.
     if (previousPath.current !== location.pathname) {
-      const heading = document.querySelector<HTMLElement>("#composition h1");
+      const heading = document.querySelector<HTMLElement>("#composition [data-home-active='true'] .exhibition-display") ?? document.querySelector<HTMLElement>("#composition h1");
       const destination = heading ?? document.getElementById("composition");
       destination?.setAttribute("tabindex", "-1");
       if (!document.querySelector(".entrance-gate")) destination?.focus({ preventScroll: true });
@@ -39,6 +41,6 @@ export default function ExhibitionLayout() {
       <div id="composition" tabIndex={-1} aria-busy={navigation.state === "loading"}><Outlet /></div>
     </div>
     {view !== "review" && <Link className="review-return" to="/review" aria-label="Return to visual review index"><ArrowDown size={12} />Composition index</Link>}
-    <ScrollRestoration storageKey="portfolio-v3-scroll" getKey={(entry) => entry.pathname === "/work" ? entry.pathname + entry.search : entry.key} />
+    <ScrollRestoration storageKey="portfolio-v3-scroll" getKey={restorationKey} />
   </>;
 }

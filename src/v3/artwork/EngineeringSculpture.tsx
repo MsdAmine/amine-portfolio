@@ -1,13 +1,15 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import gsap from "gsap";
 
-type Props = { motion?: boolean; closeup?: boolean };
+type Props = { motion?: boolean; closeup?: boolean; choreography?: boolean };
 
 // A constructed annulus: individual milled sectors, fasteners, inset rails,
 // section grids and drafting planes. Dimensions are shared by the still/motion study.
-export default function EngineeringSculpture({ motion = false, closeup = false }: Props) {
+export default function EngineeringSculpture({ motion = false, closeup = false, choreography = false }: Props) {
   const host = useRef<HTMLDivElement>(null);
+  const paused = useRef(false);
+  const [userPaused, setUserPaused] = useState(false);
 
   useEffect(() => {
     const element = host.current;
@@ -175,7 +177,18 @@ export default function EngineeringSculpture({ motion = false, closeup = false }
     floor.receiveShadow = true;
     scene.add(floor);
 
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const homepage = element.closest<HTMLElement>(".homepage-viewport");
+    let sceneProgress = Number(homepage?.dataset.position ?? 0);
+    let horizontal = homepage?.dataset.layout === "horizontal";
+    let contextAvailable = true;
+    const pose = { orbit: 0, plane: 0, orb: 0 };
     function render() {
+      if (!contextAvailable) return;
+      const exit = choreography && horizontal && !reduced.matches ? Math.min(1, sceneProgress) : 0;
+      orbit.rotation.y = pose.orbit + exit * 0.18;
+      construction.rotation.y = pose.plane - exit * 0.025;
+      orbs[2].position.y = pose.orb + exit * 0.035;
       renderer.render(scene, camera);
       element!.dataset.render = "ready";
     }
@@ -196,29 +209,62 @@ export default function EngineeringSculpture({ motion = false, closeup = false }
     const observer = new ResizeObserver(resize);
     observer.observe(element);
     resize();
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
     const timeline = gsap.timeline({ paused: true, repeat: -1, yoyo: true, onUpdate: render });
-    timeline.to(orbit.rotation, { y: 0.42, duration: 6, ease: "sine.inOut" }, 0);
-    timeline.to(construction.rotation, { y: -0.055, duration: 6, ease: "sine.inOut" }, 0);
-    timeline.to(orbs[2].position, { y: 0.16, duration: 3, repeat: 1, yoyo: true, ease: "sine.inOut" }, 0);
+    timeline.to(pose, { orbit: 0.42, duration: 6, ease: "sine.inOut" }, 0);
+    timeline.to(pose, { plane: -0.055, duration: 6, ease: "sine.inOut" }, 0);
+    timeline.to(pose, { orb: 0.16, duration: 3, repeat: 1, yoyo: true, ease: "sine.inOut" }, 0);
+    let intersecting = element.getBoundingClientRect().right > 0 && element.getBoundingClientRect().left < innerWidth;
     const updateMotion = () => {
-      if (motion && !reduced.matches && !document.hidden) timeline.play();
-      else timeline.pause();
+      const state = !motion || reduced.matches || (choreography && !horizontal) ? "static"
+        : !contextAvailable ? "context-lost"
+        : document.hidden ? "hidden"
+        : document.querySelector(".entrance-gate") ? "covered"
+        : !intersecting || (choreography && sceneProgress >= 0.98) ? "offscreen"
+        : paused.current ? "paused" : "playing";
+      const previous = element.dataset.motion;
+      element.dataset.motion = state;
+      if (state === "playing") { if (timeline.paused()) timeline.play(); }
+      else {
+        timeline.pause();
+        if (state === "static" && previous !== state && contextAvailable) {
+          timeline.progress(0).pause();
+          pose.orbit = 0; pose.plane = 0; pose.orb = 0;
+          render();
+        }
+      }
     };
+    const progressChanged = (event: Event) => {
+      const detail = (event as CustomEvent<{ position: number; horizontal: boolean }>).detail;
+      sceneProgress = detail.position;
+      horizontal = detail.horizontal;
+      updateMotion();
+    };
+    const visible = new IntersectionObserver(([entry]) => { intersecting = entry.isIntersecting; updateMotion(); });
+    visible.observe(element);
+    const entrance = new MutationObserver(updateMotion);
+    const exhibition = document.getElementById("exhibition-root");
+    if (exhibition) entrance.observe(exhibition, { childList: true });
+    element.addEventListener("exhibition:home-progress", progressChanged);
+    element.addEventListener("exhibition:motion-policy", updateMotion);
     updateMotion();
     const lostContext = (event: Event) => {
       event.preventDefault();
+      contextAvailable = false;
       element.dataset.render = "unavailable";
-      timeline.pause();
+      updateMotion();
     };
-    const restoredContext = () => { render(); updateMotion(); };
+    const restoredContext = () => { contextAvailable = true; render(); updateMotion(); };
     renderer.domElement.addEventListener("webglcontextlost", lostContext);
     renderer.domElement.addEventListener("webglcontextrestored", restoredContext);
     reduced.addEventListener("change", updateMotion);
     document.addEventListener("visibilitychange", updateMotion);
     return () => {
       observer.disconnect();
+      visible.disconnect();
+      entrance.disconnect();
       timeline.kill();
+      element.removeEventListener("exhibition:home-progress", progressChanged);
+      element.removeEventListener("exhibition:motion-policy", updateMotion);
       renderer.domElement.removeEventListener("webglcontextlost", lostContext);
       renderer.domElement.removeEventListener("webglcontextrestored", restoredContext);
       reduced.removeEventListener("change", updateMotion);
@@ -233,7 +279,7 @@ export default function EngineeringSculpture({ motion = false, closeup = false }
       renderer.dispose();
       renderer.domElement.remove();
     };
-  }, [motion, closeup]);
+  }, [motion, closeup, choreography]);
 
-  return <div ref={host} className="engineering-scene" role="img" aria-label="Segmented orange, ivory and charcoal engineering annulus, surrounded by intersecting drafting grids and orbital spheres"><img className="sculpture-poster" src={`/exhibition/sculpture-${closeup ? "poster" : "home"}.png`} alt="" aria-hidden="true" /><span className="artwork-fallback">Engineering study / 001</span></div>;
+  return <><div ref={host} className="engineering-scene" role="img" aria-label="Segmented orange, ivory and charcoal engineering annulus, surrounded by intersecting drafting grids and orbital spheres"><img className="sculpture-poster" src={`/exhibition/sculpture-${closeup ? "poster" : "home"}.png`} alt="" aria-hidden="true" /><span className="artwork-fallback">Engineering study / 001</span></div>{choreography && motion && <button type="button" className="sculpture-motion-toggle" aria-pressed={userPaused} onClick={() => { paused.current = !paused.current; setUserPaused(paused.current); host.current?.dispatchEvent(new Event("exhibition:motion-policy")); }}>{userPaused ? "Resume artwork" : "Pause artwork"}</button>}</>;
 }

@@ -45,7 +45,7 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
       if (page) page.inert = false;
       document.body.style.overflow = priorOverflow;
       setActive(false);
-      const heading = document.querySelector<HTMLElement>("#composition h1, [data-route-error] h1");
+      const heading = document.querySelector<HTMLElement>("#composition [data-home-active='true'] .exhibition-display") ?? document.querySelector<HTMLElement>("#composition h1, [data-route-error] h1");
       const destination = heading ?? document.getElementById("composition");
       destination?.setAttribute("tabindex", "-1");
       destination?.focus({ preventScroll: true });
