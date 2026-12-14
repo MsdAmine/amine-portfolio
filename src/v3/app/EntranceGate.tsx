@@ -53,6 +53,7 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
     const reveal = (bypass = false) => {
       if (cancelled || revealing || (!bypass && !(ready && typed))) return;
       revealing = true;
+      document.dispatchEvent(new Event("exhibition:entrance-reveal"));
       if (preference.matches) { finish(); return; }
       const radius = Math.ceil(Math.hypot(innerWidth, innerHeight) / 2) + 2;
       const supportsMask = CSS.supports("mask-image", "radial-gradient(circle, transparent, black)");

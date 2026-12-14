@@ -54,7 +54,7 @@ export default function Work() {
       return <article className={`work-project${isClosing ? " work-project--closing" : ""}${params.get("overlay") === project.id ? " is-emphasized" : ""}`} key={project.id} data-project-id={project.id} data-columns={columns} data-position={index % columnRhythm.length} data-motion-section="project">
         <SiteLink className="work-project__link" href={`/work/${project.id}`} state={{ from: location.pathname + location.search }} aria-labelledby={titleId}>
           <div className="work-project__annotation" aria-hidden="true"><span>{String(catalogueNumber).padStart(2, "0")} <i /> {project.category}</span><span className="work-project__registration">+<span>AM / {String(catalogueNumber).padStart(2, "0")}</span></span></div>
-          <ProjectCover projectId={project.id} columns={columns} priority={index < 2} tabletWide={isClosing || projects.length === 1} />
+          <ProjectCover projectId={project.id} columns={columns} priority={index < 2} tabletWide={isClosing || projects.length === 1} unfinished={project.status === "In progress"} />
           <div className="work-project__caption"><h2 id={titleId}>{project.title}<span className="work-project__title-dot" aria-hidden="true">.</span></h2><span className="work-project__arrow" aria-hidden="true"><ArrowUpRight size={25} strokeWidth={1.2} /></span></div>
           <div className="work-project__notes"><span>{project.status ?? project.category}</span><span>{project.status === "In progress" ? "Project overview" : "View project"} <span aria-hidden="true">↗</span></span></div>
         </SiteLink>

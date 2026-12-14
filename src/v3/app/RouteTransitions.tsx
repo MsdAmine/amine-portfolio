@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { router } from "./router";
 import { settleRouteLayout, waitForRouteVisuals } from "../motion/routeReadiness";
 import "../styles/route-transitions.css";
+import useEditorialMotion from "../motion/useEditorialMotion";
 
 type Phase = "idle" | "covering" | "loading" | "revealing";
 
@@ -23,6 +24,8 @@ export default function RouteTransitions() {
   const status = useRef<HTMLParagraphElement>(null);
   const note = useRef<HTMLParagraphElement>(null);
   const recovery = useRef<HTMLButtonElement>(null);
+  const definitions = useRef<SVGSVGElement>(null);
+  useEditorialMotion(definitions, location);
 
   useLayoutEffect(() => {
     const element = overlay.current;
@@ -283,5 +286,5 @@ export default function RouteTransitions() {
   // location only after the destination subtree has completed its layout phase.
   useLayoutEffect(() => { renderedLocation.current = location.key; acceptView.current(location.key); }, [location.key]);
 
-  return <><Outlet /><div ref={overlay} className="route-transition" data-active="false" data-phase="idle" aria-hidden="true"><p ref={note} className="route-transition-note" /><div className="route-transition-recovery"><button ref={recovery} type="button" hidden onClick={() => recover.current()}>Continue to page ↗</button></div></div><p ref={status} className="route-status" role="status" aria-live="polite" aria-atomic="true" /></>;
+  return <><Outlet /><svg ref={definitions} className="editorial-definitions" width="0" height="0" aria-hidden="true" focusable="false"><defs /></svg><div ref={overlay} className="route-transition" data-active="false" data-phase="idle" aria-hidden="true"><p ref={note} className="route-transition-note" /><div className="route-transition-recovery"><button ref={recovery} type="button" hidden onClick={() => recover.current()}>Continue to page ↗</button></div></div><p ref={status} className="route-status" role="status" aria-live="polite" aria-atomic="true" /></>;
 }
