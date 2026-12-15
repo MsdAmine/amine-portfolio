@@ -20,4 +20,3 @@ export function prepareSculpture(poster: boolean): Promise<void> {
   }, (error: unknown) => { pending = undefined; throw error; });
   return pending;
 }
-

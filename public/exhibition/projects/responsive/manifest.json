@@ -1,0 +1,1759 @@
+{
+  "description": "Delivery previews derived from approved originals, without cropping or upscaling. Original capture credits, permissions and provenance remain authoritative at each approvalManifest and its linked records.",
+  "generator": {
+    "script": "scripts/v3-responsive-screenshots.py",
+    "pillow": "13.0.0",
+    "webp": "1.6.0",
+    "resize": "Lanczos",
+    "policy": "Prefer lossless within 15% of quality-98 bytes, otherwise quality 98; quality 95 only where needed for a 10% source saving. Require MAE <= 1.5/255 and PSNR >= 38 dB against the resized original. Drop near-source widths and byte-redundant candidates. Filenames include source and payload hashes."
+  },
+  "images": [
+    {
+      "original": "/exhibition/projects/v082-e-recruitment-dashboard.webp",
+      "originalSha256": "5b175f59ab084cf3a247c2aba24a82926ace2f616a9eda1e3e7d92c3f4bfe705",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 51168,
+      "plannedWidths": [
+        320,
+        384,
+        768,
+        1024
+      ],
+      "key": "5b175f59ab08",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 7526,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7577,
+          "psnrDB": 44.339,
+          "url": "/exhibition/projects/responsive/5b175f59ab08-320-bd678169.webp",
+          "sha256": "bd6781694fb1f0f2afa5148df59c9c9e4deca80a3f99dbb7e719394c4caf9a48"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 10052,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7889,
+          "psnrDB": 43.52,
+          "url": "/exhibition/projects/responsive/5b175f59ab08-384-ad215be1.webp",
+          "sha256": "ad215be1f054f6674867fae782cbeb88ed5abbe964395e375034720ab33e5c7d"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "bytes": 27980,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8529,
+          "psnrDB": 40.389,
+          "url": "/exhibition/projects/responsive/5b175f59ab08-768-81c25cf1.webp",
+          "sha256": "81c25cf19fffcdb314baf3c61eba937c1c790d2c4c7e85e549c66304a456da39"
+        },
+        {
+          "width": 1024,
+          "height": 640,
+          "bytes": 43030,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8891,
+          "psnrDB": 38.698,
+          "url": "/exhibition/projects/responsive/5b175f59ab08-1024-34f6584b.webp",
+          "sha256": "34f6584b4e6679528ebb66332359f89434aad64048643c131e44bfe7250e263a"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/v016-learnova-dashboard-desktop.webp",
+      "originalSha256": "aa1beaa996cea1e539d6940edab218f0cf9a6cdb9a5df2cfcbefe513c948a4ac",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 430032,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024
+      ],
+      "key": "aa1beaa996ce",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 37760,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/aa1beaa996ce-320-00f4cede.webp",
+          "sha256": "00f4cede298c3353afcfd67d37b6efc11b7dda1c1805dfca3e14ea5b28aa3ecc"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 51984,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/aa1beaa996ce-384-d6ccbaad.webp",
+          "sha256": "d6ccbaad036e3d3aa89865d9f388a7ef6d2a8653ca95e39188101324a5513d41"
+        },
+        {
+          "width": 512,
+          "height": 320,
+          "bytes": 83786,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/aa1beaa996ce-512-e54ec36d.webp",
+          "sha256": "e54ec36d0365ce70c5c5c4abb67b7ebc170a55092431699c3aa2814e12615fc0"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "bytes": 168764,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/aa1beaa996ce-768-511782d0.webp",
+          "sha256": "511782d0221bd66a99af20ba9586fff7c31e87a17aad0a302814c0a2d4346cab"
+        },
+        {
+          "width": 1024,
+          "height": 640,
+          "bytes": 273482,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/aa1beaa996ce-1024-21ad7990.webp",
+          "sha256": "21ad79907ee7b788c8c13e8d3b8b03ab83b8b4e7458b69acf71b1307007a2afb"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/v005-learnova-content-builder.webp",
+      "originalSha256": "935f47e033c61995e71171f0e079f4d435eabd23d804141073ec8bcb30c4793d",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 40470,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024
+      ],
+      "key": "935f47e033c6",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 6818,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.66,
+          "psnrDB": 46.403,
+          "url": "/exhibition/projects/responsive/935f47e033c6-320-86769979.webp",
+          "sha256": "86769979c634a4a9bca77525bf6e0254cdce44c05822580e9fdc855d913d6621"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 9216,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6915,
+          "psnrDB": 44.929,
+          "url": "/exhibition/projects/responsive/935f47e033c6-384-ced5d497.webp",
+          "sha256": "ced5d49703192daad8dd108c06e38fd13225e6165f13b4814c6d957777af9fbe"
+        },
+        {
+          "width": 512,
+          "height": 320,
+          "bytes": 15562,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7305,
+          "psnrDB": 42.369,
+          "url": "/exhibition/projects/responsive/935f47e033c6-512-ab8e6f43.webp",
+          "sha256": "ab8e6f43cd95ac797bd6714c073d92993c258ec5f539448f9d6a3a343a813ecc"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "bytes": 28668,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8281,
+          "psnrDB": 39.274,
+          "url": "/exhibition/projects/responsive/935f47e033c6-768-7f4de6ea.webp",
+          "sha256": "7f4de6ea240341cd1dd235e0d2f60ed6bd0e9019750d7f6c3c9aba589763ea06"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/v018-learnova-lesson-player.webp",
+      "originalSha256": "64c99a04b03d0d2d98abfa1dbcffe69331d3e527ca868a8c8c55f475fc129e4b",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 52754,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024
+      ],
+      "key": "64c99a04b03d",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 9104,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6199,
+          "psnrDB": 45.372,
+          "url": "/exhibition/projects/responsive/64c99a04b03d-320-f9a3d2b5.webp",
+          "sha256": "f9a3d2b5af0d30cc64254094cea916a7c644c92eec18dc4c44b9a11dd03ea0af"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 13000,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6621,
+          "psnrDB": 43.828,
+          "url": "/exhibition/projects/responsive/64c99a04b03d-384-476d62d0.webp",
+          "sha256": "476d62d0a874bb856ab4156b9ebe03b72de19b6351e77329d2d29c39ee549e1e"
+        },
+        {
+          "width": 512,
+          "height": 320,
+          "bytes": 19948,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7592,
+          "psnrDB": 40.913,
+          "url": "/exhibition/projects/responsive/64c99a04b03d-512-6663242e.webp",
+          "sha256": "6663242e0bdbb1b38f223911ee583b2b88f0eecc9acb059ca2a9827ff9b65d8a"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/v048-learnova-dashboard-mobile.webp",
+      "originalSha256": "d5ccd16f50ad44aa2e9febc1d91e039f2f2993c3e19381f6f1cdb8d734742acb",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 390,
+      "height": 844,
+      "originalBytes": 160984,
+      "plannedWidths": [
+        208,
+        256,
+        320
+      ],
+      "key": "d5ccd16f50ad",
+      "variants": [
+        {
+          "width": 208,
+          "height": 450,
+          "bytes": 61208,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/d5ccd16f50ad-208-26e43da8.webp",
+          "sha256": "26e43da848ec9b7422e24dfe26ac969546ff547db4f802b3d392ff4e4f3d65a6"
+        },
+        {
+          "width": 256,
+          "height": 554,
+          "bytes": 87016,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/d5ccd16f50ad-256-d14f163c.webp",
+          "sha256": "d14f163c0c446bc78a8a6bee3e8b31b9300848ab7f9d64823f2e60c843be0cef"
+        },
+        {
+          "width": 320,
+          "height": 693,
+          "bytes": 129714,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/d5ccd16f50ad-320-4d76f8a6.webp",
+          "sha256": "4d76f8a6f95974d55e59c7f731fc9d67d7f9b9ae536d62a367bdafadd2d60f5a"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/cspj/desktop-03-administration-1440.webp",
+      "originalSha256": "6dceae5fc0c0725c8e655b3854e932b32cda8db17c7f056652b00444636fc724",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 60790,
+      "plannedWidths": [
+        320,
+        384,
+        768,
+        1024
+      ],
+      "key": "6dceae5fc0c0",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 10646,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7142,
+          "psnrDB": 43.587,
+          "url": "/exhibition/projects/responsive/6dceae5fc0c0-320-0665fee3.webp",
+          "sha256": "0665fee356ce4791c551cb245ec2b84985bf141ba504611231a7ade72a2273a2"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 13592,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6618,
+          "psnrDB": 43.481,
+          "url": "/exhibition/projects/responsive/6dceae5fc0c0-384-a9d147ea.webp",
+          "sha256": "a9d147ea462e1fd7d33e20881fb279ec74ed7a38c5ec053b06be0e4fad44d22d"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "bytes": 41956,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7335,
+          "psnrDB": 40.492,
+          "url": "/exhibition/projects/responsive/6dceae5fc0c0-768-b0aa1bd8.webp",
+          "sha256": "b0aa1bd8c74add8a57887bddbcca3a3857e3bf808c4ce49a7f7713d021385b15"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/cspj/desktop-01-inbox-1440.webp",
+      "originalSha256": "72f7ad81f7803be28638b1496a656fc65984faaa34328d1dfe8657089764dc31",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 107200,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024
+      ],
+      "key": "72f7ad81f780",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 6904,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.736,
+          "psnrDB": 43.936,
+          "url": "/exhibition/projects/responsive/72f7ad81f780-320-8b4734ee.webp",
+          "sha256": "8b4734ee23189301e3cc1f8b0f971adca5c88c1db873aa19fa3ad7ce7af9be49"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 9118,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6982,
+          "psnrDB": 44.687,
+          "url": "/exhibition/projects/responsive/72f7ad81f780-384-13d52174.webp",
+          "sha256": "13d52174ba632beac92588806208fafc0bcb581ccafa51afd6987df866b0fadd"
+        },
+        {
+          "width": 512,
+          "height": 320,
+          "bytes": 14404,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6881,
+          "psnrDB": 44.7,
+          "url": "/exhibition/projects/responsive/72f7ad81f780-512-a4717425.webp",
+          "sha256": "a4717425cb6d7f317d0ee963e14242e1fcc101a2c70a80d7958325aaea34ec24"
+        },
+        {
+          "width": 768,
+          "height": 480,
+          "bytes": 25204,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6923,
+          "psnrDB": 43.357,
+          "url": "/exhibition/projects/responsive/72f7ad81f780-768-a597b762.webp",
+          "sha256": "a597b762f186c040ff0a6fba914a55fc1ba8661ce1776d8ee4c3990524537888"
+        },
+        {
+          "width": 1024,
+          "height": 640,
+          "bytes": 40374,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6972,
+          "psnrDB": 42.201,
+          "url": "/exhibition/projects/responsive/72f7ad81f780-1024-11f621e2.webp",
+          "sha256": "11f621e2a649ba6f743a4669cea31ce498189f10aef88b57919effbe4a1592dd"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/artisan/desktop-01-catalog@2x.webp",
+      "originalSha256": "8f8507bc522f9686642b497f50881700893dc4cf999e831fc9f781cb703656c9",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2850,
+      "height": 3148,
+      "originalBytes": 866814,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "8f8507bc522f",
+      "variants": [
+        {
+          "width": 320,
+          "height": 353,
+          "bytes": 16466,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6113,
+          "psnrDB": 44.045,
+          "url": "/exhibition/projects/responsive/8f8507bc522f-320-975873dc.webp",
+          "sha256": "975873dc608bed64220c7942d7058c1ed78f93b157bb2af8e5a8d7d4e59ac580"
+        },
+        {
+          "width": 384,
+          "height": 424,
+          "bytes": 22138,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5742,
+          "psnrDB": 44.74,
+          "url": "/exhibition/projects/responsive/8f8507bc522f-384-37af686a.webp",
+          "sha256": "37af686a8a9a4b8ce054548577914c4f46125406cf63fc9a7e95a9e7877f3fb7"
+        },
+        {
+          "width": 512,
+          "height": 566,
+          "bytes": 32820,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.571,
+          "psnrDB": 45.077,
+          "url": "/exhibition/projects/responsive/8f8507bc522f-512-4268888c.webp",
+          "sha256": "4268888cd222cea502158fce5a1a17d0f629add051f182fe5589a387361ea9d0"
+        },
+        {
+          "width": 768,
+          "height": 848,
+          "bytes": 63832,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.559,
+          "psnrDB": 44.249,
+          "url": "/exhibition/projects/responsive/8f8507bc522f-768-32bd9b60.webp",
+          "sha256": "32bd9b60fce333aab84d85279ef65c7e55618e748430ed73f49727b063bc02fb"
+        },
+        {
+          "width": 1024,
+          "height": 1131,
+          "bytes": 95726,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5588,
+          "psnrDB": 43.403,
+          "url": "/exhibition/projects/responsive/8f8507bc522f-1024-0827ae70.webp",
+          "sha256": "0827ae70df0c983a9287e008a425bcc6237d84966aad45a9a6ae366c0edf60d5"
+        },
+        {
+          "width": 1440,
+          "height": 1591,
+          "bytes": 166134,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.543,
+          "psnrDB": 43.08,
+          "url": "/exhibition/projects/responsive/8f8507bc522f-1440-74dacb80.webp",
+          "sha256": "74dacb8001880a6d20ed7aee53dcc1e9b7ee817254523aee336cdf3e7f005b20"
+        },
+        {
+          "width": 2048,
+          "height": 2262,
+          "bytes": 282460,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5192,
+          "psnrDB": 43.297,
+          "url": "/exhibition/projects/responsive/8f8507bc522f-2048-a4df390b.webp",
+          "sha256": "a4df390bd4fac60c06a91a5c0b670dd92a76e2ebc457cab3674888b105b756c0"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/artisan/desktop-02-product-details@2x.webp",
+      "originalSha256": "8172b4dcb9371f84e37506759eea511dbe68754b9f1f666733e488b3a4d9e0dd",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2880,
+      "height": 2200,
+      "originalBytes": 425030,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "8172b4dcb937",
+      "variants": [
+        {
+          "width": 320,
+          "height": 244,
+          "bytes": 8490,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.337,
+          "psnrDB": 47.861,
+          "url": "/exhibition/projects/responsive/8172b4dcb937-320-ba46d612.webp",
+          "sha256": "ba46d612e65ec37203fc665a2d499d350ccb4d62c2c6466566bd50ed98243f3d"
+        },
+        {
+          "width": 384,
+          "height": 293,
+          "bytes": 11380,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.3,
+          "psnrDB": 48.56,
+          "url": "/exhibition/projects/responsive/8172b4dcb937-384-e72b3c76.webp",
+          "sha256": "e72b3c7696b48eabcdf12329ef18bdfb81cef894d62fa849b59ce4ccf0047e3a"
+        },
+        {
+          "width": 512,
+          "height": 391,
+          "bytes": 17790,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.264,
+          "psnrDB": 49.47,
+          "url": "/exhibition/projects/responsive/8172b4dcb937-512-82cb47c4.webp",
+          "sha256": "82cb47c41083bf12d621981b43765ff109204612354e613d78eb1a6884995743"
+        },
+        {
+          "width": 768,
+          "height": 587,
+          "bytes": 32836,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.2361,
+          "psnrDB": 49.36,
+          "url": "/exhibition/projects/responsive/8172b4dcb937-768-b92c12ce.webp",
+          "sha256": "b92c12cec0dc2fa384fbe942fcaeda9252909fe356971ec259cdc65d26d2f896"
+        },
+        {
+          "width": 1024,
+          "height": 782,
+          "bytes": 50856,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.2221,
+          "psnrDB": 49.314,
+          "url": "/exhibition/projects/responsive/8172b4dcb937-1024-be093d68.webp",
+          "sha256": "be093d683335e2a21613ae29dc790e552fe7199e6174ccdb4294cf2a2fa09fb5"
+        },
+        {
+          "width": 1440,
+          "height": 1100,
+          "bytes": 83034,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.2038,
+          "psnrDB": 49.793,
+          "url": "/exhibition/projects/responsive/8172b4dcb937-1440-d611de27.webp",
+          "sha256": "d611de27ef7638c16303e52d944457db6774ad98e27ed38930f06ee65d800a5f"
+        },
+        {
+          "width": 2048,
+          "height": 1564,
+          "bytes": 134922,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.1804,
+          "psnrDB": 50.526,
+          "url": "/exhibition/projects/responsive/8172b4dcb937-2048-538b2609.webp",
+          "sha256": "538b26094cf0219fb09a352a4df9112b63a07258345fea998c86fedb41a76049"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/artisan/desktop-03-cart@2x.webp",
+      "originalSha256": "6447e1ed17820afb11080360140ae65f1f366a1ef3db4a233ef4fe211349b30e",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2850,
+      "height": 2226,
+      "originalBytes": 180358,
+      "plannedWidths": [
+        320,
+        384,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "6447e1ed1782",
+      "variants": [
+        {
+          "width": 320,
+          "height": 250,
+          "bytes": 7140,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.4036,
+          "psnrDB": 48.634,
+          "url": "/exhibition/projects/responsive/6447e1ed1782-320-10ba855f.webp",
+          "sha256": "10ba855fd1fcfbc3d5346e4755e82599cdd98846bdfde7281e1bc5675440a45c"
+        },
+        {
+          "width": 384,
+          "height": 300,
+          "bytes": 8918,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.3838,
+          "psnrDB": 49.018,
+          "url": "/exhibition/projects/responsive/6447e1ed1782-384-9ea9a9e3.webp",
+          "sha256": "9ea9a9e38a7429c731a2bad0d511467ba2ff91e21225e3ccd0ab868427780339"
+        },
+        {
+          "width": 768,
+          "height": 600,
+          "bytes": 25274,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.3785,
+          "psnrDB": 46.538,
+          "url": "/exhibition/projects/responsive/6447e1ed1782-768-e6d483bd.webp",
+          "sha256": "e6d483bdc642b79128469fd087b97e52ca91e52ffcdbf5b2ac427a2946ce52e9"
+        },
+        {
+          "width": 1024,
+          "height": 800,
+          "bytes": 38832,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.3718,
+          "psnrDB": 45.563,
+          "url": "/exhibition/projects/responsive/6447e1ed1782-1024-b071bc1c.webp",
+          "sha256": "b071bc1c655b40eb738003c56f116f5d5ccfcb17391aaec7dcf21127691f7c96"
+        },
+        {
+          "width": 1440,
+          "height": 1125,
+          "bytes": 63812,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.3665,
+          "psnrDB": 45.276,
+          "url": "/exhibition/projects/responsive/6447e1ed1782-1440-de4e9c59.webp",
+          "sha256": "de4e9c59a7eb37400b147226291920477d6e3a85d4faf5ca7634b02d8e462ac2"
+        },
+        {
+          "width": 2048,
+          "height": 1600,
+          "bytes": 101758,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.3409,
+          "psnrDB": 45.656,
+          "url": "/exhibition/projects/responsive/6447e1ed1782-2048-379d3729.webp",
+          "sha256": "379d3729185baeeb0553154eea1965f13566333a6226cafc4cefb7c9ecdfb0f8"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/carwash/desktop-03-administration@2x.webp",
+      "originalSha256": "f514990bf4b6a70cabb7cb264202faadc71acfbf44e5ef8838ac76b3110aa19c",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2880,
+      "height": 2000,
+      "originalBytes": 86934,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "f514990bf4b6",
+      "variants": [
+        {
+          "width": 320,
+          "height": 222,
+          "bytes": 9250,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6892,
+          "psnrDB": 39.808,
+          "url": "/exhibition/projects/responsive/f514990bf4b6-320-f2f6675f.webp",
+          "sha256": "f2f6675f4877c70f1b1ce853b987216b7337449ed1dbc552f419d2d46f8abf4a"
+        },
+        {
+          "width": 384,
+          "height": 267,
+          "bytes": 11966,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.646,
+          "psnrDB": 39.989,
+          "url": "/exhibition/projects/responsive/f514990bf4b6-384-0c6421e0.webp",
+          "sha256": "0c6421e0097dc600ee6a06513fc4846ff87addc5bfcf89692b30385bd234aac4"
+        },
+        {
+          "width": 512,
+          "height": 356,
+          "bytes": 17456,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5875,
+          "psnrDB": 40.994,
+          "url": "/exhibition/projects/responsive/f514990bf4b6-512-200ffe43.webp",
+          "sha256": "200ffe432c74e86c66ccab85d5e526b50e60914555892a06039db97c8bf0fdfa"
+        },
+        {
+          "width": 768,
+          "height": 533,
+          "bytes": 32854,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5576,
+          "psnrDB": 41.002,
+          "url": "/exhibition/projects/responsive/f514990bf4b6-768-12ecd00a.webp",
+          "sha256": "12ecd00ad272f701999f7be184b273ac5236c362039cf2e36543bf8f9cfae8a8"
+        },
+        {
+          "width": 1024,
+          "height": 711,
+          "bytes": 51062,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5759,
+          "psnrDB": 40.116,
+          "url": "/exhibition/projects/responsive/f514990bf4b6-1024-c6c9e942.webp",
+          "sha256": "c6c9e9427e698f83c141a4859b752cafb6906ca02c08c13ea63fcef125e6e3d3"
+        },
+        {
+          "width": 1440,
+          "height": 1000,
+          "bytes": 73094,
+          "encoding": "quality95",
+          "meanAbsoluteError": 0.6122,
+          "psnrDB": 39.447,
+          "url": "/exhibition/projects/responsive/f514990bf4b6-1440-40afcec0.webp",
+          "sha256": "40afcec012eba60b25f71871c308bd9112971d4cf31ea9745ff4237e5ccbdb64"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/carwash/desktop-01-booking-services@2x.webp",
+      "originalSha256": "047282b4bc79682a1c574727049a07aee10595d1e2d178309e5cf4155bb40bf0",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2880,
+      "height": 2000,
+      "originalBytes": 66082,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "047282b4bc79",
+      "variants": [
+        {
+          "width": 320,
+          "height": 222,
+          "bytes": 5732,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7609,
+          "psnrDB": 42.845,
+          "url": "/exhibition/projects/responsive/047282b4bc79-320-8db1b5a2.webp",
+          "sha256": "8db1b5a24b2e6d2cd80a3afc8f244bc9231f0297750e06ce2d4d49b881b74192"
+        },
+        {
+          "width": 384,
+          "height": 267,
+          "bytes": 7694,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7474,
+          "psnrDB": 42.812,
+          "url": "/exhibition/projects/responsive/047282b4bc79-384-2e1ba140.webp",
+          "sha256": "2e1ba1407ea1a11bf59000e2b515eb275ec40a8252fe57f7fa6bc3925ab5f913"
+        },
+        {
+          "width": 512,
+          "height": 356,
+          "bytes": 10640,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7197,
+          "psnrDB": 43.487,
+          "url": "/exhibition/projects/responsive/047282b4bc79-512-82a38f09.webp",
+          "sha256": "82a38f093a415df10cb59912e5bca76a7539f7599429256888fee024cd54baa5"
+        },
+        {
+          "width": 768,
+          "height": 533,
+          "bytes": 19188,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7099,
+          "psnrDB": 43.253,
+          "url": "/exhibition/projects/responsive/047282b4bc79-768-5e4a9295.webp",
+          "sha256": "5e4a92950fe3095a0258c949df1d361852e919fa588e049e6c5ca5adf47a24b5"
+        },
+        {
+          "width": 1024,
+          "height": 711,
+          "bytes": 28058,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6979,
+          "psnrDB": 43.261,
+          "url": "/exhibition/projects/responsive/047282b4bc79-1024-12e84d17.webp",
+          "sha256": "12e84d17c585a040b055eea9758651266e7d1a21712c6ecf239c40722d2bbb71"
+        },
+        {
+          "width": 1440,
+          "height": 1000,
+          "bytes": 46724,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6842,
+          "psnrDB": 43.178,
+          "url": "/exhibition/projects/responsive/047282b4bc79-1440-f7069864.webp",
+          "sha256": "f706986449fd01f86c4afa6c1fd61ef34b965443aa9a01744419f16055a054c0"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/carwash/desktop-05-staff-workflow@2x.webp",
+      "originalSha256": "9ee062e1e01f0ff4ba8bd99f23f335fd220f1cee36217aa2166dd42dc5e9e664",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2880,
+      "height": 2200,
+      "originalBytes": 50092,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "9ee062e1e01f",
+      "variants": [
+        {
+          "width": 320,
+          "height": 244,
+          "bytes": 4440,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8043,
+          "psnrDB": 40.791,
+          "url": "/exhibition/projects/responsive/9ee062e1e01f-320-cf9c7b0f.webp",
+          "sha256": "cf9c7b0fbc72e973e48d0dff6a9ec39d633d7538102bedac9ff245730b8cd62b"
+        },
+        {
+          "width": 384,
+          "height": 293,
+          "bytes": 5634,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7957,
+          "psnrDB": 41.276,
+          "url": "/exhibition/projects/responsive/9ee062e1e01f-384-385163ba.webp",
+          "sha256": "385163ba5f0c1ceb06fbdcb735d0699fdf2ec436c52ec72ea9aefb0fc25a8f4f"
+        },
+        {
+          "width": 512,
+          "height": 391,
+          "bytes": 7790,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7462,
+          "psnrDB": 42.185,
+          "url": "/exhibition/projects/responsive/9ee062e1e01f-512-9419daef.webp",
+          "sha256": "9419daefdbf02c98ebe5e8eec0114cebec79c6285f6c879d24bb662191b5c456"
+        },
+        {
+          "width": 768,
+          "height": 587,
+          "bytes": 14212,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7111,
+          "psnrDB": 43.515,
+          "url": "/exhibition/projects/responsive/9ee062e1e01f-768-79969b4b.webp",
+          "sha256": "79969b4bd23165ae3b67c28b753184023f4c2fc63bf6a4bb433b0af2164cd470"
+        },
+        {
+          "width": 1024,
+          "height": 782,
+          "bytes": 21522,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7107,
+          "psnrDB": 43.068,
+          "url": "/exhibition/projects/responsive/9ee062e1e01f-1024-317d6a6f.webp",
+          "sha256": "317d6a6f1f665d360315884b5830a7f4ee9a64dfe8cab91d02abeb45d66583f6"
+        },
+        {
+          "width": 1440,
+          "height": 1100,
+          "bytes": 34310,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7028,
+          "psnrDB": 42.661,
+          "url": "/exhibition/projects/responsive/9ee062e1e01f-1440-80391f99.webp",
+          "sha256": "80391f993bed0e8f0c954f8ecad43536cc82d80fc07a68e562c8d1dbe5987bd0"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/medical/desktop-01-administration@2x.webp",
+      "originalSha256": "cc15ee1d69cef34dcb1cc1eb763fb28bce021ac2d49b5bfd3ba74856ede1e4c7",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 3200,
+      "height": 2200,
+      "originalBytes": 155304,
+      "plannedWidths": [
+        320,
+        384,
+        768,
+        1024,
+        1440,
+        2048,
+        2880
+      ],
+      "key": "cc15ee1d69ce",
+      "variants": [
+        {
+          "width": 320,
+          "height": 220,
+          "bytes": 14034,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7498,
+          "psnrDB": 40.758,
+          "url": "/exhibition/projects/responsive/cc15ee1d69ce-320-2b371b3b.webp",
+          "sha256": "2b371b3b3daaaec5f7b9b4c9c2b334840688feadcd04feea7af2231ba83ae609"
+        },
+        {
+          "width": 384,
+          "height": 264,
+          "bytes": 18408,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7286,
+          "psnrDB": 41.487,
+          "url": "/exhibition/projects/responsive/cc15ee1d69ce-384-13515944.webp",
+          "sha256": "135159441c48740e935965afe26e6bf32c665599a601ede922d345efcfc00e51"
+        },
+        {
+          "width": 768,
+          "height": 528,
+          "bytes": 50580,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6108,
+          "psnrDB": 41.318,
+          "url": "/exhibition/projects/responsive/cc15ee1d69ce-768-848525f3.webp",
+          "sha256": "848525f37df49387f65a8390f3cb5fa11377c4a3d5e6b57036e4d5777ed0ab0f"
+        },
+        {
+          "width": 1024,
+          "height": 704,
+          "bytes": 75728,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6109,
+          "psnrDB": 40.485,
+          "url": "/exhibition/projects/responsive/cc15ee1d69ce-1024-09a24740.webp",
+          "sha256": "09a24740bd991a949c1a1d600a9b00e0b186bafa1357e48519197cb90b01bf0e"
+        },
+        {
+          "width": 1440,
+          "height": 990,
+          "bytes": 126010,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5675,
+          "psnrDB": 40.093,
+          "url": "/exhibition/projects/responsive/cc15ee1d69ce-1440-62452b01.webp",
+          "sha256": "62452b01905cbda00bff377be29d6c1e835acc77dbf2cdf03b604aa3b64943fa"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/medical/desktop-02-appointment-calendar@2x.webp",
+      "originalSha256": "037fd9e222404d4cb0165002937f3f8c8d9dc1a9c142a5ca76b897542ba6e34e",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 3200,
+      "height": 2200,
+      "originalBytes": 235406,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "037fd9e22240",
+      "variants": [
+        {
+          "width": 320,
+          "height": 220,
+          "bytes": 14328,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8848,
+          "psnrDB": 39.139,
+          "url": "/exhibition/projects/responsive/037fd9e22240-320-416f7c3e.webp",
+          "sha256": "416f7c3ee596a420ed730aa5d976bbe267faa58dcdd7700bd46bae2a261936f1"
+        },
+        {
+          "width": 384,
+          "height": 264,
+          "bytes": 18606,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8354,
+          "psnrDB": 39.116,
+          "url": "/exhibition/projects/responsive/037fd9e22240-384-74ec37a8.webp",
+          "sha256": "74ec37a8627b5634abc1029e3b65292e2c5655fee819e58924ddb2920c988bed"
+        },
+        {
+          "width": 512,
+          "height": 352,
+          "bytes": 28206,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7548,
+          "psnrDB": 39.98,
+          "url": "/exhibition/projects/responsive/037fd9e22240-512-71148a2b.webp",
+          "sha256": "71148a2b40bcb698606705f486fc323a7fc86a56f3bab937d33c3b767364b43c"
+        },
+        {
+          "width": 768,
+          "height": 528,
+          "bytes": 52120,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7129,
+          "psnrDB": 39.381,
+          "url": "/exhibition/projects/responsive/037fd9e22240-768-c0cb700f.webp",
+          "sha256": "c0cb700fc0eb51520c585209861f9b64bf5f2df5e2506b8746d549725a09eae4"
+        },
+        {
+          "width": 1024,
+          "height": 704,
+          "bytes": 75416,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.698,
+          "psnrDB": 38.887,
+          "url": "/exhibition/projects/responsive/037fd9e22240-1024-8ca73470.webp",
+          "sha256": "8ca7347003338a65f78c5deaa1764055386e5bcfee1c070afc550f1bd1775a1d"
+        },
+        {
+          "width": 1440,
+          "height": 990,
+          "bytes": 124078,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6358,
+          "psnrDB": 39.026,
+          "url": "/exhibition/projects/responsive/037fd9e22240-1440-78b2991f.webp",
+          "sha256": "78b2991f79610db0219c0b18264514257e79c51ba9bfe560c3869e1a31c8cf0b"
+        },
+        {
+          "width": 2048,
+          "height": 1408,
+          "bytes": 193296,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5334,
+          "psnrDB": 40.886,
+          "url": "/exhibition/projects/responsive/037fd9e22240-2048-b59b80de.webp",
+          "sha256": "b59b80deb9bbff93417fd592980b4ea0ffe74bcfa268513d2a27d493816a014b"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/medical/desktop-03-inventory@2x.webp",
+      "originalSha256": "90430f33011e21419bfad5164b185f45b8ebe927cc6a07f3b36e68844167be50",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 3200,
+      "height": 2200,
+      "originalBytes": 131992,
+      "plannedWidths": [
+        320,
+        384,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "90430f33011e",
+      "variants": [
+        {
+          "width": 320,
+          "height": 220,
+          "bytes": 12532,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6377,
+          "psnrDB": 41.651,
+          "url": "/exhibition/projects/responsive/90430f33011e-320-e92809f5.webp",
+          "sha256": "e92809f58707d5d7487c237d63c228717765332f484e15ae4c723a230cf50eef"
+        },
+        {
+          "width": 384,
+          "height": 264,
+          "bytes": 16260,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5835,
+          "psnrDB": 42.444,
+          "url": "/exhibition/projects/responsive/90430f33011e-384-34517b7b.webp",
+          "sha256": "34517b7b40b3457aeb9ed66e05a22492a4c21f4e56e7fa141205cd84bdbc79f5"
+        },
+        {
+          "width": 768,
+          "height": 528,
+          "bytes": 44872,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5192,
+          "psnrDB": 42.161,
+          "url": "/exhibition/projects/responsive/90430f33011e-768-daac9600.webp",
+          "sha256": "daac960001f1fb28f204d7513ae5714b6f36c10ea94120fc91f4c26463251602"
+        },
+        {
+          "width": 1024,
+          "height": 704,
+          "bytes": 66874,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5333,
+          "psnrDB": 41.181,
+          "url": "/exhibition/projects/responsive/90430f33011e-1024-cf3ed032.webp",
+          "sha256": "cf3ed0327fec7a5bdf8e955bb9348ce6e469cf9f0925476cbccf09c36de54191"
+        },
+        {
+          "width": 1440,
+          "height": 990,
+          "bytes": 110854,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5028,
+          "psnrDB": 40.914,
+          "url": "/exhibition/projects/responsive/90430f33011e-1440-8e7878c6.webp",
+          "sha256": "8e7878c6339772db55c1cabc87c1eae173505cfeeadb542edbe7ac052d00669b"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/javascript/desktop-01-warehouse-dashboard@2x.webp",
+      "originalSha256": "0cac1faaef8799649975d2e60ca41c2502e7a0c94b425f3817b4da5ca78d0f48",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2880,
+      "height": 2000,
+      "originalBytes": 49046,
+      "plannedWidths": [
+        320,
+        384,
+        768,
+        1024,
+        1440,
+        2048
+      ],
+      "key": "0cac1faaef87",
+      "variants": [
+        {
+          "width": 320,
+          "height": 222,
+          "bytes": 5848,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6405,
+          "psnrDB": 43.777,
+          "url": "/exhibition/projects/responsive/0cac1faaef87-320-7f1fb647.webp",
+          "sha256": "7f1fb6470ce7180a25329d535869ba8e90e2534964bf2317642b90b0485a544d"
+        },
+        {
+          "width": 384,
+          "height": 267,
+          "bytes": 7666,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6226,
+          "psnrDB": 43.473,
+          "url": "/exhibition/projects/responsive/0cac1faaef87-384-29bfd16e.webp",
+          "sha256": "29bfd16e9834034c0853ee4d83252e4c92135749afad9f7b5d45ef335132f22e"
+        },
+        {
+          "width": 768,
+          "height": 533,
+          "bytes": 18520,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5059,
+          "psnrDB": 43.683,
+          "url": "/exhibition/projects/responsive/0cac1faaef87-768-517fd634.webp",
+          "sha256": "517fd634cf805c343ce4a393b8f2c78372e19f9e592f1e3593b3becec376acfb"
+        },
+        {
+          "width": 1024,
+          "height": 711,
+          "bytes": 26754,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.4589,
+          "psnrDB": 43.853,
+          "url": "/exhibition/projects/responsive/0cac1faaef87-1024-9ba2e563.webp",
+          "sha256": "9ba2e563b3f00f9011a7ebeb292f964bea8445cbaed70581524a48faa3befe3a"
+        },
+        {
+          "width": 1440,
+          "height": 1000,
+          "bytes": 41090,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.4182,
+          "psnrDB": 43.86,
+          "url": "/exhibition/projects/responsive/0cac1faaef87-1440-175320ee.webp",
+          "sha256": "175320eea43e0705181c71f45504e83dc7fcfeb55381075175f0cba9582f3589"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/javascript/desktop-02-products@2x.webp",
+      "originalSha256": "c876e8f4ea5ae2c73127d23e9460d99b2c5b3c71dbfb162240b760f82264e967",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2880,
+      "height": 2000,
+      "originalBytes": 42284,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440
+      ],
+      "key": "c876e8f4ea5a",
+      "variants": [
+        {
+          "width": 320,
+          "height": 222,
+          "bytes": 9386,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6792,
+          "psnrDB": 41.956,
+          "url": "/exhibition/projects/responsive/c876e8f4ea5a-320-293b640e.webp",
+          "sha256": "293b640e94ad4bd24bd84897af7b545693480c441de3b6219ad73297409698d6"
+        },
+        {
+          "width": 384,
+          "height": 267,
+          "bytes": 12128,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6257,
+          "psnrDB": 43.126,
+          "url": "/exhibition/projects/responsive/c876e8f4ea5a-384-4fb18535.webp",
+          "sha256": "4fb18535dc3117805fced5e08d92ecff774f92d8cd8eef5f06fd6968c751b0d6"
+        },
+        {
+          "width": 512,
+          "height": 356,
+          "bytes": 17874,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6098,
+          "psnrDB": 43.129,
+          "url": "/exhibition/projects/responsive/c876e8f4ea5a-512-263a4e70.webp",
+          "sha256": "263a4e7008edabb22560f021872b30f489f1dca70520d7721d88f81083fb8296"
+        },
+        {
+          "width": 768,
+          "height": 533,
+          "bytes": 32918,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6272,
+          "psnrDB": 40.907,
+          "url": "/exhibition/projects/responsive/c876e8f4ea5a-768-ad253bfd.webp",
+          "sha256": "ad253bfd2dc49ba963a4bd6e314d22440db68f4613c8acb3a40d9f936da72ebc"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/javascript/desktop-03-sales-history@2x.webp",
+      "originalSha256": "014ab72340bcb48b51113367556dd4e2a3fdf97f0a7468f2dcd6802abaf118bf",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 2880,
+      "height": 2000,
+      "originalBytes": 35172,
+      "plannedWidths": [
+        256,
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440
+      ],
+      "key": "014ab72340bc",
+      "variants": [
+        {
+          "width": 256,
+          "height": 178,
+          "bytes": 4736,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5824,
+          "psnrDB": 45.594,
+          "url": "/exhibition/projects/responsive/014ab72340bc-256-ce364525.webp",
+          "sha256": "ce364525df090f8a3d907ae81ab330e2067c7d770ab03fb99138b11c4a08c24f"
+        },
+        {
+          "width": 320,
+          "height": 222,
+          "bytes": 6398,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5138,
+          "psnrDB": 45.681,
+          "url": "/exhibition/projects/responsive/014ab72340bc-320-e3d446f9.webp",
+          "sha256": "e3d446f9645e62d4d2041e5487fbe134d368011c812d6d5a42a20b9ebcce5e9e"
+        },
+        {
+          "width": 384,
+          "height": 267,
+          "bytes": 8304,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5042,
+          "psnrDB": 45.997,
+          "url": "/exhibition/projects/responsive/014ab72340bc-384-45891167.webp",
+          "sha256": "45891167cab67419ef216d65ad75968254ddc8b26ebd9c1664d687c0dafb242f"
+        },
+        {
+          "width": 512,
+          "height": 356,
+          "bytes": 12314,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.4918,
+          "psnrDB": 45.389,
+          "url": "/exhibition/projects/responsive/014ab72340bc-512-de6c7769.webp",
+          "sha256": "de6c77697f5ca5173117bd4fa6fb22c9415d70d148f24cd27a1d3d8d38fbb5e2"
+        },
+        {
+          "width": 768,
+          "height": 533,
+          "bytes": 22350,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.4977,
+          "psnrDB": 42.835,
+          "url": "/exhibition/projects/responsive/014ab72340bc-768-dbd5c96e.webp",
+          "sha256": "dbd5c96ef2d02b04f2346ce2c208ebb9706a5e17e418dc4f31325df4782627df"
+        },
+        {
+          "width": 1024,
+          "height": 711,
+          "bytes": 31572,
+          "encoding": "quality95",
+          "meanAbsoluteError": 0.5244,
+          "psnrDB": 41.385,
+          "url": "/exhibition/projects/responsive/014ab72340bc-1024-af583c2f.webp",
+          "sha256": "af583c2f90b4b26ce1f0f0f53100c8f7ec7bc9192ccd60a210a896e1367691fc"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/nutrisafe-web/desktop-01-landing.webp",
+      "originalSha256": "73d108d27e6ddd740d62b77c1b5b41075d53cc1af15db8786f846c090bea93e2",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 3200,
+      "height": 2200,
+      "originalBytes": 953974,
+      "plannedWidths": [
+        320,
+        384,
+        768,
+        1024,
+        1440,
+        2048,
+        2880
+      ],
+      "key": "73d108d27e6d",
+      "variants": [
+        {
+          "width": 320,
+          "height": 220,
+          "bytes": 14634,
+          "encoding": "quality98",
+          "meanAbsoluteError": 1.052,
+          "psnrDB": 39.472,
+          "url": "/exhibition/projects/responsive/73d108d27e6d-320-bdb75a45.webp",
+          "sha256": "bdb75a4513e0e634e133c2fc22a8b880d678c12eb24dfbf6b39f150270719e87"
+        },
+        {
+          "width": 384,
+          "height": 264,
+          "bytes": 19172,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.9991,
+          "psnrDB": 40.022,
+          "url": "/exhibition/projects/responsive/73d108d27e6d-384-5ebe7cbd.webp",
+          "sha256": "5ebe7cbd83f186ee8ada9a8c5c0f0c2d97bc96fe14b510a4fe8b23174ed149d0"
+        },
+        {
+          "width": 768,
+          "height": 528,
+          "bytes": 53764,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8602,
+          "psnrDB": 40.784,
+          "url": "/exhibition/projects/responsive/73d108d27e6d-768-e93b9894.webp",
+          "sha256": "e93b9894591083248c472f8218d67491eebdbb00d4a09dee6e8ba48bac9f8ddc"
+        },
+        {
+          "width": 1024,
+          "height": 704,
+          "bytes": 83818,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8308,
+          "psnrDB": 40.625,
+          "url": "/exhibition/projects/responsive/73d108d27e6d-1024-8c39028f.webp",
+          "sha256": "8c39028f0a3f465b6b150165d2035c22292cadd07f5537e273fcd08ebfd1ca4f"
+        },
+        {
+          "width": 1440,
+          "height": 990,
+          "bytes": 134806,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7695,
+          "psnrDB": 41.33,
+          "url": "/exhibition/projects/responsive/73d108d27e6d-1440-5034f15b.webp",
+          "sha256": "5034f15b8421636e5957a22b96c2171cc658f80d74661b29ba0e2f266012e3da"
+        },
+        {
+          "width": 2048,
+          "height": 1408,
+          "bytes": 220350,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6973,
+          "psnrDB": 42.644,
+          "url": "/exhibition/projects/responsive/73d108d27e6d-2048-d94a4cf1.webp",
+          "sha256": "d94a4cf17ef38177f90c81b415fcc885e2322db457f175379a5ea0262e4d85a8"
+        },
+        {
+          "width": 2880,
+          "height": 1980,
+          "bytes": 343786,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6232,
+          "psnrDB": 44.143,
+          "url": "/exhibition/projects/responsive/73d108d27e6d-2880-4b25033e.webp",
+          "sha256": "4b25033edfbc3ceea0d98ce91337cb6cf2b8fe0c041141ab25c401daadbb5519"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/nutrisafe-web/desktop-02-features.webp",
+      "originalSha256": "13ad6b6c070fc37aa44ad4b02c76de87c2fc7dd7a1a663ee7c5a0d4171b798ac",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 3200,
+      "height": 1600,
+      "originalBytes": 174922,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024,
+        1440,
+        2048,
+        2880
+      ],
+      "key": "13ad6b6c070f",
+      "variants": [
+        {
+          "width": 320,
+          "height": 160,
+          "bytes": 8974,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7877,
+          "psnrDB": 42.218,
+          "url": "/exhibition/projects/responsive/13ad6b6c070f-320-bda65ced.webp",
+          "sha256": "bda65cedc7c01342305ec66061bfe7e00d884af3158c0df1543feea1ccd94b10"
+        },
+        {
+          "width": 384,
+          "height": 192,
+          "bytes": 11548,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7612,
+          "psnrDB": 42.477,
+          "url": "/exhibition/projects/responsive/13ad6b6c070f-384-4cd7ff89.webp",
+          "sha256": "4cd7ff89a51a15869fa8e7ac00fd6fb30a6a1bedfb77057d6957c9d4408010aa"
+        },
+        {
+          "width": 512,
+          "height": 256,
+          "bytes": 18032,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7525,
+          "psnrDB": 42.573,
+          "url": "/exhibition/projects/responsive/13ad6b6c070f-512-9b282b72.webp",
+          "sha256": "9b282b72c3e2b4f08ff170a0a34c10e60268b612346398be4bfe7f4f3f48d815"
+        },
+        {
+          "width": 768,
+          "height": 384,
+          "bytes": 34152,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7357,
+          "psnrDB": 42.668,
+          "url": "/exhibition/projects/responsive/13ad6b6c070f-768-07c21a82.webp",
+          "sha256": "07c21a822df2baeb94908cf549e014e51af4945036511c1709d5c637b16b6709"
+        },
+        {
+          "width": 1024,
+          "height": 512,
+          "bytes": 53752,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7196,
+          "psnrDB": 42.346,
+          "url": "/exhibition/projects/responsive/13ad6b6c070f-1024-6b23db46.webp",
+          "sha256": "6b23db463fa466d7ae33c2ab5eb8c27afa7b8f987e2c45634fdb35a8083b99fa"
+        },
+        {
+          "width": 1440,
+          "height": 720,
+          "bytes": 85972,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6913,
+          "psnrDB": 42.509,
+          "url": "/exhibition/projects/responsive/13ad6b6c070f-1440-1176cc10.webp",
+          "sha256": "1176cc10f386480a07fdb430ee5c267e3ca91ab05670cf20ef3348124605425d"
+        },
+        {
+          "width": 2048,
+          "height": 1024,
+          "bytes": 141358,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6433,
+          "psnrDB": 43.3,
+          "url": "/exhibition/projects/responsive/13ad6b6c070f-2048-82d4af4b.webp",
+          "sha256": "82d4af4b87c5a8ad240c7a8739c3f92ffe4d083c034d769046ec27e2c39bb38e"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/nutrisafe/android-01-home.webp",
+      "originalSha256": "deded03bb05c7ba5c345c3f2623143553ede178f18f3460928aeb03f751f5d0b",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1080,
+      "height": 2400,
+      "originalBytes": 80556,
+      "plannedWidths": [
+        256,
+        320,
+        384,
+        512,
+        768
+      ],
+      "key": "deded03bb05c",
+      "variants": [
+        {
+          "width": 256,
+          "height": 569,
+          "bytes": 20212,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7916,
+          "psnrDB": 38.608,
+          "url": "/exhibition/projects/responsive/deded03bb05c-256-1b14a72b.webp",
+          "sha256": "1b14a72b06015782bebc8f81fe2dfbc2e011f8f677863cbc1aefa99713366604"
+        },
+        {
+          "width": 320,
+          "height": 711,
+          "bytes": 26222,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6784,
+          "psnrDB": 39.51,
+          "url": "/exhibition/projects/responsive/deded03bb05c-320-03b48bf8.webp",
+          "sha256": "03b48bf8b76e8e49aa650fee7dadc97d9839e06c739a6e9c23766100933831cc"
+        },
+        {
+          "width": 384,
+          "height": 853,
+          "bytes": 33204,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6363,
+          "psnrDB": 39.867,
+          "url": "/exhibition/projects/responsive/deded03bb05c-384-ede85480.webp",
+          "sha256": "ede8548008e6b3bb91b17e7394f8e772c4a74ce71abbc01f8eb18ee261155717"
+        },
+        {
+          "width": 512,
+          "height": 1138,
+          "bytes": 47670,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5165,
+          "psnrDB": 41.35,
+          "url": "/exhibition/projects/responsive/deded03bb05c-512-b85ec3f3.webp",
+          "sha256": "b85ec3f34e0ada8b0af06e8c15120f91eb9bbba523fb6eb0e8ae175e99a7fd5e"
+        },
+        {
+          "width": 768,
+          "height": 1707,
+          "bytes": 66948,
+          "encoding": "quality95",
+          "meanAbsoluteError": 0.478,
+          "psnrDB": 43.136,
+          "url": "/exhibition/projects/responsive/deded03bb05c-768-acc9c29d.webp",
+          "sha256": "acc9c29d439edd5e3dd8b5881b536be2e2f9f79e0546e1414593acd2a896b2f4"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/nutrisafe/android-02-profile.webp",
+      "originalSha256": "2121c75d659ebed5622817fadbf481248f8b424dc46b1d925e544385e735c969",
+      "approvalManifest": "/exhibition/projects/approved-assets.json",
+      "width": 1080,
+      "height": 2400,
+      "originalBytes": 53474,
+      "plannedWidths": [
+        256,
+        320,
+        384,
+        512,
+        768
+      ],
+      "key": "2121c75d659e",
+      "variants": [
+        {
+          "width": 256,
+          "height": 569,
+          "bytes": 15774,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.7292,
+          "psnrDB": 40.246,
+          "url": "/exhibition/projects/responsive/2121c75d659e-256-1d6c8325.webp",
+          "sha256": "1d6c83258c170d15966bf35294b97fb6d27e553a0aec168770d7487007ba13c7"
+        },
+        {
+          "width": 320,
+          "height": 711,
+          "bytes": 20308,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.6305,
+          "psnrDB": 40.721,
+          "url": "/exhibition/projects/responsive/2121c75d659e-320-19004acf.webp",
+          "sha256": "19004acff4c8bbf50821ff7084907af63d226011f57f9c1631060c50f8d6fc9d"
+        },
+        {
+          "width": 384,
+          "height": 853,
+          "bytes": 25868,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.5622,
+          "psnrDB": 41.597,
+          "url": "/exhibition/projects/responsive/2121c75d659e-384-1c88da32.webp",
+          "sha256": "1c88da32940c54687a500c531e35bab47620ddd64ed95c8fc1c52d537cc082bd"
+        },
+        {
+          "width": 512,
+          "height": 1138,
+          "bytes": 35586,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.4867,
+          "psnrDB": 42.538,
+          "url": "/exhibition/projects/responsive/2121c75d659e-512-64df358b.webp",
+          "sha256": "64df358be9c5ee554ce0be00e1fa25404bf3089a72238befeb415fc29f50d010"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/ckd/desktop-01-empty-1440.webp",
+      "originalSha256": "617956ab479a4056f946777cde5012d24ac97ad13df0a960c40908143cfc40cc",
+      "approvalManifest": "/exhibition/projects/ckd/selected-screenshots.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 36690,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024
+      ],
+      "key": "617956ab479a",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 9664,
+          "encoding": "quality98",
+          "meanAbsoluteError": 1.0179,
+          "psnrDB": 40.253,
+          "url": "/exhibition/projects/responsive/617956ab479a-320-595622f3.webp",
+          "sha256": "595622f38bedda2442a978ff842680b15b810af8d6f4c91285d2f720e7d4742a"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 12556,
+          "encoding": "quality98",
+          "meanAbsoluteError": 1.0193,
+          "psnrDB": 39.792,
+          "url": "/exhibition/projects/responsive/617956ab479a-384-f93bbc45.webp",
+          "sha256": "f93bbc4567fc44356ac0d8fef2bb498f450a576a18a595398149d551de563cdf"
+        },
+        {
+          "width": 512,
+          "height": 320,
+          "bytes": 19016,
+          "encoding": "quality98",
+          "meanAbsoluteError": 0.8702,
+          "psnrDB": 40.899,
+          "url": "/exhibition/projects/responsive/617956ab479a-512-fbdf21d7.webp",
+          "sha256": "fbdf21d7939c0d9222dad27d88a82047650da13542095ac0b2a57574e715a969"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/ckd/desktop-04-result-1440.webp",
+      "originalSha256": "d0b5f2a8a166e9a38c094642f422e5a267ae9d7c97b630edff6b504ec61bfb4b",
+      "approvalManifest": "/exhibition/projects/ckd/selected-screenshots.json",
+      "width": 1440,
+      "height": 900,
+      "originalBytes": 31518,
+      "plannedWidths": [
+        320,
+        384,
+        512,
+        768,
+        1024
+      ],
+      "key": "d0b5f2a8a166",
+      "variants": [
+        {
+          "width": 320,
+          "height": 200,
+          "bytes": 14644,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/d0b5f2a8a166-320-25a8e9e4.webp",
+          "sha256": "25a8e9e4f488b94a7437042232597af95fea5c06b47c84c3a512d0d94b77741e"
+        },
+        {
+          "width": 384,
+          "height": 240,
+          "bytes": 18636,
+          "encoding": "lossless",
+          "meanAbsoluteError": 0.0,
+          "psnrDB": null,
+          "url": "/exhibition/projects/responsive/d0b5f2a8a166-384-481a215d.webp",
+          "sha256": "481a215dec9c4a228219e9063aad89ffdbcd8e4d506afa9a769586090e4d4331"
+        }
+      ]
+    },
+    {
+      "original": "/exhibition/projects/ckd/mobile-02-result-390.webp",
+      "originalSha256": "0b3c8d3b3014a68149bfb17653ee1caddb1ec3145ed5b6e60ccbd9ef9a7e25a8",
+      "approvalManifest": "/exhibition/projects/ckd/selected-screenshots.json",
+      "width": 390,
+      "height": 844,
+      "originalBytes": 15020,
+      "plannedWidths": [
+        208,
+        256,
+        320
+      ],
+      "key": "0b3c8d3b3014",
+      "variants": [
+        {
+          "width": 208,
+          "height": 450,
+          "bytes": 12444,
+          "encoding": "quality95",
+          "meanAbsoluteError": 0.9782,
+          "psnrDB": 39.816,
+          "url": "/exhibition/projects/responsive/0b3c8d3b3014-208-b0f4076f.webp",
+          "sha256": "b0f4076ff584267468a1200e98c0429069b6a55d8e7836b45200ee104cc91a12"
+        }
+      ]
+    }
+  ]
+}

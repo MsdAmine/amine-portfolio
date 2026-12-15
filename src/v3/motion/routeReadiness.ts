@@ -26,7 +26,22 @@ export async function decodeReadyImage(image: HTMLImageElement, signal: AbortSig
   const promote = image.loading === "lazy";
   if (promote) image.loading = "eager";
   try {
-    await cancellable(image.decode(), signal);
+    const selectionKey = () => `${image.currentSrc}|${image.srcset}|${image.sizes}|${devicePixelRatio}|${image.getBoundingClientRect().width.toFixed(2)}`;
+    let selection = selectionKey();
+    for (;;) {
+      try {
+        await cancellable(image.decode(), signal);
+        return;
+      } catch (error) {
+        if (signal.aborted) throw error;
+        // Native responsive selection can abort decode when the viewport/DPR
+        // changes. Retry the new candidate; unchanged genuine failures propagate.
+        await nextRouteFrame(signal);
+        const current = selectionKey();
+        if (current === selection) throw error;
+        selection = current;
+      }
+    }
   } finally {
     if (promote) {
       if (loading === null) image.removeAttribute("loading");

@@ -1,6 +1,7 @@
 // The approved Stage 4.3.3 studies. Content follows the verified
 // inventory, CSPJ source evidence and approved native Android capture records.
-// Screenshots reference the exact approved exports; no derivatives replace them.
+// Metadata and full-resolution links retain the exact approved exports.
+// Responsive delivery previews are derived separately, without replacing originals.
 export type StudyImage = {
   src: string;
   width: number;
