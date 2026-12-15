@@ -2,8 +2,14 @@ import { redirect } from "react-router";
 import type { LoaderFunctionArgs } from "react-router";
 import type { GalleryProject } from "../data/gallery";
 import { compositionHref } from "./paths";
+import { prepareSculpture } from "../artwork/sculptureModule";
 
 export type ProjectRouteData = { selected: GalleryProject };
+
+export async function sculptureLoader({ request }: LoaderFunctionArgs): Promise<null> {
+  await prepareSculpture(new URL(request.url).searchParams.get("renderer") === "poster");
+  return null;
+}
 
 export async function projectLoader({ params }: LoaderFunctionArgs): Promise<ProjectRouteData> {
   const { gallery } = await import("../data/gallery");
