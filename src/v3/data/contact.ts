@@ -6,7 +6,6 @@ export const contact = {
   subject: "PFE opportunity — February 2027",
   linkedIn: "https://www.linkedin.com/in/amine-msd/",
   github: "https://github.com/MsdAmine",
-  cv: "/cv/Amine-Moussaid-CV.pdf",
   start: "2027-02",
   month: "February",
   year: "2027",

@@ -1,0 +1,24 @@
+[
+  {
+    "language": "en",
+    "url": "/exhibition/cv/Amine_Moussaid_EN.pdf",
+    "filename": "Amine_Moussaid_EN.pdf",
+    "sha256": "b75552ae34efa8a53051338a4edad5217b7b153fc09f448611abc7f43fb57277",
+    "bytes": 1914591,
+    "pages": 1,
+    "approval": "Final PDF supplied and approved by the portfolio owner. Copied byte-for-byte without edits.",
+    "phoneCheck": "No telephone number in extracted page text or telephone link annotations.",
+    "embeddedLinkCount": 5
+  },
+  {
+    "language": "fr",
+    "url": "/exhibition/cv/Amine_Moussaid_FR.pdf",
+    "filename": "Amine_Moussaid_FR.pdf",
+    "sha256": "34bdd7fe7988a26c55346d8cc46153de19683d903de3fce9ca5197f6a256f60c",
+    "bytes": 1919058,
+    "pages": 1,
+    "approval": "Final PDF supplied and approved by the portfolio owner. Copied byte-for-byte without edits.",
+    "phoneCheck": "No telephone number in extracted page text or telephone link annotations.",
+    "embeddedLinkCount": 5
+  }
+]

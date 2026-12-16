@@ -1,8 +1,9 @@
-import { ArrowUpRight, Download } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { certifications, education, experiences, profile } from "../../data/profile";
 import { philosophy } from "../data/practice";
 import { Action, Dot, PageFooter } from "../components/ExhibitionPrimitives";
 import SiteLink from "../components/SiteLink";
+import CvDownloads from "../components/CvDownloads";
 import "../styles/practice-pages.css";
 
 const experienceHeadings: Record<string, { name: string; heading: string }> = {
@@ -38,7 +39,7 @@ export default function About() {
       <div className="biography-education__year"><p className="technical-label">Expected graduation</p><span>{education.expectedGraduation}</span><p>Engineering in progress.<br />The next chapter ahead.</p></div>
       <div className="biography-credentials"><p className="technical-label">Credentials / Continuing the practice</p>{certifications.map(certification => <article key={certification.id}><h3>{certification.title}</h3><p>{certification.issuer}</p></article>)}</div>
     </section>
-    <div className="practice-closing"><p className="technical-label">A little more context</p><SiteLink className="practice-text-link" href="/cv/Amine-Moussaid-CV.pdf" download>Download my CV <Download size={16} /></SiteLink><Action href="/toolkit" outline>Explore the toolkit</Action></div>
+    <div className="practice-closing"><p className="technical-label">A little more context</p><CvDownloads placement="about" /><Action href="/toolkit" outline>Explore the toolkit</Action></div>
     <PageFooter />
   </main>;
 }

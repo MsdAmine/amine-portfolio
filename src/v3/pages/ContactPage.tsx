@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { ArrowLeft, ArrowUpRight, Copy, Download } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, Copy } from "lucide-react";
 import { profile } from "../../data/profile";
 import { contact, contactEmailHref } from "../data/contact";
 import { Dot } from "../components/ExhibitionPrimitives";
 import SiteLink from "../components/SiteLink";
+import CvDownloads from "../components/CvDownloads";
 import "../styles/contact-finale.css";
 
 export default function Contact() {
@@ -57,7 +58,7 @@ export default function Contact() {
       <div className="finale-professional__links">
         <SiteLink href={contact.linkedIn} target="_blank" rel="noreferrer"><span><small>01 / Professional profile</small>LinkedIn</span><ArrowUpRight size={24} strokeWidth={1} aria-hidden="true" /><span className="finale-sr-only"> (opens in a new tab)</span></SiteLink>
         <SiteLink href={contact.github} target="_blank" rel="noreferrer"><span><small>02 / Code & projects</small>GitHub</span><ArrowUpRight size={24} strokeWidth={1} aria-hidden="true" /><span className="finale-sr-only"> (opens in a new tab)</span></SiteLink>
-        <SiteLink href={contact.cv} download><span><small>03 / Experience & education</small>Download CV</span><Download size={21} strokeWidth={1} aria-hidden="true" /></SiteLink>
+        <CvDownloads placement="contact" />
       </div>
     </section>
     <footer className="finale-signature" data-motion-group="contact-signature"><SiteLink className="monogram" href="/" aria-label="Amine Moussaid — exhibition home">AM.</SiteLink><p className="technical-label">Engineering × Design × Motion</p><SiteLink href="/"><ArrowLeft size={16} strokeWidth={1.2} aria-hidden="true" />Return to the exhibition</SiteLink></footer>
