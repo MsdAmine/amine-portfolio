@@ -1,6 +1,6 @@
 # V3 ? The Interactive Exhibition
 
-Phases 4.3 and 4.4 are complete and visually approved. Phase 4.5 Contact is implemented locally and awaits visual approval; see the [Contact handoff](phase-4-5-contact.md). All previously approved pages and assets remain preserved. Cinematic motion and Phase 6 performance work remain deferred. No commits, pushes, merges, deployments or storage cleanup are included in the Phase 4.5 checkpoint.
+The approved static pages and Phase 5 motion are preserved. Stage 6.4 SEO, focused accessibility and isolated production security are implemented locally from `89fd28f` and await review; see the [Stage 6.4 handoff](phase-6-4-seo-accessibility-security.md). V3 indexing remains disabled and its production origin is unset. No staging, commits, pushes, merges, deployments or storage cleanup are included in this checkpoint.
 
 ## Approved identity and content
 
@@ -17,7 +17,8 @@ All 15 projects retain original engineering covers, with 45 responsive WebP expo
 - [All 15 approved studies / Stage 4.3.4](phase-4-3-project-studies.md).
 - [Focused verification / Stage 4.3.5](phase-4-3-final-verification.md): two confirmed fixes, reused 398-check baseline, 36 new checks and Phase 6 performance follow-up.
 - [About & Toolkit / Phase 4.4](phase-4-4-about-toolkit.md): visually approved editorial biography, original static cutaway artwork and evidence-backed technology ecosystem.
-- [Contact / Phase 4.5](phase-4-5-contact.md): The next chapter, original connector artwork, verified availability and contact actions; awaiting visual approval.
+- [Contact / Phase 4.5](phase-4-5-contact.md): The next chapter, original connector artwork, verified availability and contact actions.
+- [Stage 6.4](phase-6-4-seo-accessibility-security.md): route heads, indexing controls, focused accessibility, targeted dependency corrections and isolated V3 security/routing.
 - [Verification history](verification.md): current completion pointer followed by the preserved early prototype handoff.
 
 ## Run V3 independently
@@ -27,6 +28,8 @@ All 15 projects retain original engineering covers, with 45 responsive WebP expo
 - `npm run build`: preserved V2 build into `dist/`.
 - `npm run build:v3`: independent V3 build into `dist-v3/`.
 - `npm run preview:v3 -- --port 5193`: preview the V3 production build.
+- `npm run test:v3:production`: focused route-head, indexing, HTTP and security contract checks after building V3 (Node 24).
+- `npm run build:v3:vercel`: prepare an isolated Build Output API artifact in ignored `artifacts/v3-vercel/`; does not deploy or change V2 configuration.
 
 V2 retains its original HTML/React entry, content and commands. V3 uses `exhibition.html`, `src/v3/main.tsx` and `src/v3/`. Work remains on `feature/v3-interactive-exhibition` in the existing checkout; no additional worktree is required.
 
@@ -34,7 +37,7 @@ V2 retains its original HTML/React entry, content and commands. V3 uses `exhibit
 
 Existing React Router provides routing. Existing Three.js tooling produced the approved static cover exports; the homepage sculpture remains separate. GSAP and its React integration are installed, but no cinematic transition system or horizontal-scroll implementation was added in Phase 4.3. Lenis remains unchanged for V2. No dependencies were added for the gallery or project studies.
 
-The existing large sculpture-chunk warning and remaining delivery/profiling opportunities are documented for Phase 6. They are not claims of measured production Core Web Vitals. Phase 4.4 is visually approved; later implementation requires its own authorization.
+The existing large sculpture-chunk warning remains visible. Stage 6.1–6.3 evidence is retained for unchanged optimization, responsive-image and bilingual-CV behavior. Cross-browser and comprehensive performance verification remain Stage 6.5 and require separate authorization.
 
 ## Review evidence
 

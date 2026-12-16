@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { ArrowDown } from "lucide-react";
 import { Link, Outlet, ScrollRestoration, useLocation, useMatches, useNavigation } from "react-router";
 import Navigation from "../components/Navigation";
+import { applyRouteMetadata } from "../seo/documentMetadata";
 
 type PageHandle = { view: string; title: string };
 // Fresh unkeyed landings must not inherit another document's homepage offset.
@@ -24,7 +25,7 @@ export default function ExhibitionLayout() {
 
   useEffect(() => {
     const error = document.querySelector<HTMLElement>("[data-route-error]");
-    document.title = `${error ? (error.dataset.routeError === "404" ? "Page not found" : "Page unavailable") : title} — Amine Moussaid`;
+    applyRouteMetadata(location.pathname, error ? (error.dataset.routeError === "404" ? "404" : "500") : undefined);
     // Query-only gallery changes retain focus on their selected filter.
     if (previousPath.current !== location.pathname) {
       const heading = document.querySelector<HTMLElement>("#composition [data-home-active='true'] .exhibition-display") ?? document.querySelector<HTMLElement>("#composition h1");

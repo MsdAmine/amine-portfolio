@@ -2,12 +2,13 @@ import { useEffect } from "react";
 import { isRouteErrorResponse, Link, useRouteError } from "react-router";
 import { Dot, PageFooter } from "./ExhibitionPrimitives";
 import Navigation from "./Navigation";
+import { applyRouteMetadata } from "../seo/documentMetadata";
 
 export function RouteError() {
   const error = useRouteError();
   const missing = isRouteErrorResponse(error) && error.status === 404;
   useEffect(() => {
-    document.title = `${missing ? "Page not found" : "Page unavailable"} — Amine Moussaid`;
+    applyRouteMetadata(window.location.pathname, missing ? "404" : "500");
     const heading = document.querySelector<HTMLElement>("[data-route-error] h1");
     if (!document.querySelector(".entrance-gate, .route-transition[data-active='true']")) heading?.focus({ preventScroll: true });
   }, [missing]);
@@ -25,7 +26,7 @@ export function RouteError() {
 }
 
 export function RootRouteError() {
-  return <div className="exhibition-frame view-error"><Navigation /><div id="composition" tabIndex={-1}><RouteError /></div></div>;
+  return <><a className="skip-link" href="#composition">Skip to content</a><div className="exhibition-frame view-error"><Navigation /><div id="composition" tabIndex={-1}><RouteError /></div></div></>;
 }
 
 export function RouteLoading() {

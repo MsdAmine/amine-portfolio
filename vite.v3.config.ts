@@ -5,16 +5,18 @@ import { rmSync } from 'node:fs'
 import type { IncomingMessage, ServerResponse } from 'node:http'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
+import { buildV3Site } from './scripts/v3-site.mjs'
+import { v3Preview } from './scripts/v3-preview.mjs'
 
 function v3Navigation(): Plugin {
-  // Privacy hold: retain the historical V2 asset, but never serve or ship it in V3.
-  const withheldAsset = '/projects/cspj-mail.webp'
+  // Preserve the privacy exclusion even if an old file is accidentally restored.
+  const withheldAssets = ['/projects/cspj-mail.webp', '/projects/cspj-mail.png']
   let outputDirectory = ''
   const serveExhibition = (request: IncomingMessage, _response: ServerResponse, next: () => void) => {
     const url = new URL(request.url ?? '/', 'http://localhost')
     let assetPath = url.pathname
     try { assetPath = decodeURIComponent(assetPath) } catch { /* Leave malformed escapes to Vite. */ }
-    if (posix.normalize(assetPath.replace(/\\/g, '/')).toLowerCase() === withheldAsset) {
+    if (withheldAssets.includes(posix.normalize(assetPath.replace(/\\/g, '/')).toLowerCase())) {
       _response.statusCode = 404
       _response.setHeader('Cache-Control', 'no-store')
       _response.end()
@@ -31,11 +33,14 @@ function v3Navigation(): Plugin {
     configResolved(config) {
       if (config.command === 'build') outputDirectory = resolve(config.root, config.build.outDir)
     },
-    closeBundle() {
-      if (outputDirectory) rmSync(resolve(outputDirectory, 'projects/cspj-mail.webp'), { force: true })
+    async closeBundle() {
+      if (outputDirectory) {
+        for (const asset of withheldAssets) rmSync(resolve(outputDirectory, asset.slice(1)), { force: true })
+        await buildV3Site(outputDirectory)
+      }
     },
     configureServer(server) { server.middlewares.use(serveExhibition) },
-    configurePreviewServer(server) { server.middlewares.use(serveExhibition) },
+    configurePreviewServer(server) { server.middlewares.use(v3Preview(server.config.build.outDir)) },
   }
 }
 

@@ -47,5 +47,5 @@ function HomePanel({ chapter = 0 }: { chapter?: number }) {
 export default function HomePage() {
   const host = useRef<HTMLDivElement>(null);
   useHomepageMotion(host);
-  return <div ref={host} className="homepage-viewport" aria-label="Four exhibition scenes"><div className="homepage-track">{homeChapters.map((name, index) => <HomePanel key={name} chapter={index} />)}</div><span className="route-status" aria-live="polite" aria-atomic="true" /></div>;
+  return <div ref={host} role="main" className="homepage-viewport" aria-label="Four exhibition scenes"><div className="homepage-track">{homeChapters.map((name, index) => <HomePanel key={name} chapter={index} />)}</div><span className="route-status" aria-live="polite" aria-atomic="true" /></div>;
 }
