@@ -1,8 +1,8 @@
 # Current V3 verification
 
-Phase 4.3 is complete locally: the owner visually approved the gallery and all 15 desktop/mobile project pages. See [Stage 4.3.5 final verification](phase-4-3-final-verification.md) for the reused 398-check baseline, 36 focused checks, fresh asset integrity, two confirmed fixes and Phase 6 performance warnings. Lint and both builds pass. All 15 covers and 26 approved screenshots remain intact.
+Stage 6.5 is complete locally and awaiting owner review. See [Stage 6.5 verification](phase-6-5-verification.md) for browser coverage, confirmed corrections, laboratory measurements, preservation checks and remaining release gates. Private screenshots, recordings and raw measurements remain outside Git.
 
-Stop before Phase 4.4. No cinematic animations, storage cleanup, staging, commits, pushes or deployments were performed for this completion checkpoint.
+No subsequent stage, storage cleanup, staging, commits, pushes or deployments were performed. Earlier Phase 4.3 approval and verification remain documented in [Stage 4.3.5](phase-4-3-final-verification.md); the historical handoff below is retained.
 
 The following early handoff is historical, not the current branch/worktree state or authorization boundary.
 

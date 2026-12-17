@@ -21,7 +21,7 @@ function ChapterFooter({ chapter = 0 }: { chapter?: number }) {
     if (index === 0) query.delete("panel"); else query.set("panel", chapters[index]);
     return `/${query.size ? `?${query}` : ""}`;
   };
-  return <footer className="chapter-footer"><span className="chapter-count">0{chapter + 1}<span>—</span>04</span><div className="chapter-lines" aria-label="Exhibition panels">{chapters.map((name, i) => <SiteLink key={name} href={chapterHref(i)} preventScrollReset state={{ homeChapterControl: true }} aria-label={`Panel ${i + 1}`} aria-current={chapter === i ? "step" : undefined} />)}</div><SiteLink className="explore-direction" href={chapterHref((chapter + 1) % 4)} preventScrollReset state={{ homeChapterControl: true }}><span>Scroll to explore</span><ArrowRight size={25} strokeWidth={1} /></SiteLink></footer>;
+  return <footer className="chapter-footer"><span className="chapter-count">0{chapter + 1}<span>—</span>04</span><div className="chapter-lines" role="group" aria-label="Exhibition panels">{chapters.map((name, i) => <SiteLink key={name} href={chapterHref(i)} preventScrollReset state={{ homeChapterControl: true }} aria-label={`Panel ${i + 1}`} aria-current={chapter === i ? "step" : undefined} />)}</div><SiteLink className="explore-direction" href={chapterHref((chapter + 1) % 4)} preventScrollReset state={{ homeChapterControl: true }}><span>Scroll to explore</span><ArrowRight size={25} strokeWidth={1} /></SiteLink></footer>;
 }
 
 function HomePanel({ chapter = 0 }: { chapter?: number }) {

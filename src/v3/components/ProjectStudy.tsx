@@ -29,7 +29,7 @@ function CspjContent() {
       <div><h2 id="cspj-introduction">A shared thread.<br />A considered structure<Dot /></h2><p>{cspjStudy.overview}</p></div>
       <p className="study-margin-note">INTERNSHIP PROJECT<br /><span>Messaging & administration</span></p>
     </section>
-    <div className="study-technology" aria-label="Project technologies">{cspjStudy.technologies.map(item => <span key={item}>{item}</span>)}</div>
+    <div className="study-technology" role="group" aria-label="Project technologies">{cspjStudy.technologies.map(item => <span key={item}>{item}</span>)}</div>
     <section className="study-desktop-exhibit" aria-label="Administration interface">
       <Capture image={cspjStudy.administration} number="01" />
     </section>
@@ -48,7 +48,7 @@ function SafeBiteContent() {
       <div><h2 id="safebite-introduction">A personal space.<br />A collective effort<Dot /></h2><p>{safeBiteStudy.overview}</p></div>
       <p className="study-margin-note">EMSI TECH HACKATHON<br /><span>Team achievement / Third place</span></p>
     </section>
-    <div className="study-technology" aria-label="Technologies used in the captured workflows">{safeBiteStudy.technologies.map(item => <span key={item}>{item}</span>)}</div>
+    <div className="study-technology" role="group" aria-label="Technologies used in the captured workflows">{safeBiteStudy.technologies.map(item => <span key={item}>{item}</span>)}</div>
     <section className="study-mobile-exhibit" aria-labelledby="safebite-interfaces">
       <div className="study-section-copy"><p className="technical-label">02 / The native interface</p><h2 id="safebite-interfaces">At home.<br />In profile<Dot /></h2><p>Sign-in, home/profile navigation and preference persistence were exercised against local Firebase emulators. A preference was added through the native UI and its stored value independently checked.</p><span className="study-exhibit-mark" aria-hidden="true">02<span>VIEWS / ANDROID</span></span></div>
       <div className="study-mobile-exhibit__home"><Capture image={safeBiteStudy.home} number="01" portrait slot="android" /></div>
@@ -76,7 +76,7 @@ function EditorialContent({ study, projectId }: { study: EditorialStudy; project
       <div><h2 className="study-line-heading" id={`${projectId}-introduction`}>{study.heading.replace(/\.$/, "")}<Dot /></h2><p>{study.overview}</p></div>
       <p className="study-margin-note">{study.note}</p>
     </section>
-    <div className="study-technology" aria-label="Project technologies">{study.technologies.map(item => <span key={item}>{item}</span>)}</div>
+    <div className="study-technology" role="group" aria-label="Project technologies">{study.technologies.map(item => <span key={item}>{item}</span>)}</div>
     <div className="study-sequence">
       {study.sections.map((section, index) => <section className={`study-plate study-plate--${section.layout}`} key={section.label} aria-labelledby={`${projectId}-section-${index}`}>
         <div className="study-section-copy"><p className="technical-label">{section.label}</p><h2 id={`${projectId}-section-${index}`}>{section.heading.replace(/\.$/, "")}<Dot /></h2><p>{section.text}</p></div>

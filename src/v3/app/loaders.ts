@@ -3,11 +3,12 @@ import type { LoaderFunctionArgs } from "react-router";
 import type { GalleryProject } from "../data/gallery";
 import { compositionHref } from "./paths";
 import { prepareSculpture } from "../artwork/sculptureModule";
+import { usesSculpturePoster } from "../artwork/sculpturePolicy";
 
 export type ProjectRouteData = { selected: GalleryProject };
 
 export async function sculptureLoader({ request }: LoaderFunctionArgs): Promise<null> {
-  await prepareSculpture(new URL(request.url).searchParams.get("renderer") === "poster");
+  await prepareSculpture(usesSculpturePoster(new URL(request.url)));
   return null;
 }
 

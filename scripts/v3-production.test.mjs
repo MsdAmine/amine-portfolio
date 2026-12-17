@@ -5,6 +5,30 @@ import test from 'node:test'
 import { publicPages, privatePages } from '../src/v3/seo/metadata.ts'
 import { buildV3Site, renderMetadata, seoSettings, v3Policy } from './v3-site.mjs'
 import { v3Preview } from './v3-preview.mjs'
+import { homeSculpturePoster, mobileSculptureQuery, usesSculpturePoster } from '../src/v3/artwork/sculpturePolicy.ts'
+
+test('automatic sculpture poster is limited to the phone homepage composition', () => {
+  assert.equal(mobileSculptureQuery, '(max-width: 700px)')
+  for (const path of ['/', '/?panel=selected']) {
+    assert.equal(usesSculpturePoster(new URL(path, 'https://exhibition.example'), true), true)
+    assert.equal(usesSculpturePoster(new URL(path, 'https://exhibition.example'), false), false)
+  }
+  for (const path of ['/studies/artwork', '/work/cspj']) assert.equal(usesSculpturePoster(new URL(path, 'https://exhibition.example'), true), false)
+  for (const mobile of [true, false]) assert.equal(usesSculpturePoster(new URL('/studies/artwork?renderer=poster', 'https://exhibition.example'), mobile), true)
+})
+
+test('only Home preloads the exact selected mobile poster URL once', async () => {
+  for (const page of [...publicPages, ...privatePages]) {
+    const file = page.path === '/' ? 'index.html' : page.path === '/exhibition.html' ? 'exhibition.html' : `${page.path.slice(1)}/index.html`
+    const html = await readFile(`dist-v3/${file}`, 'utf8')
+    const links = html.match(/<link[^>]+rel="preload"[^>]+as="image"[^>]*>/g) || []
+    assert.equal(links.length, page.path === '/' ? 1 : 0, page.path)
+    if (links.length) {
+      assert(links[0].includes(`href="${homeSculpturePoster}"`))
+      assert(links[0].includes(`media="${mobileSculptureQuery}"`) && links[0].includes('fetchpriority="high"'))
+    }
+  }
+})
 
 test('indexing is fail-closed and never borrows the V2 origin', () => {
   assert.deepEqual(seoSettings({}), { origin: '', assetOrigin: '', indexing: false })

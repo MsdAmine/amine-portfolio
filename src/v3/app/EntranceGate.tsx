@@ -3,7 +3,8 @@ import gsap from "gsap";
 import { router } from "./router";
 import EntranceComposition from "../components/EntranceComposition";
 import "../styles/entrance-motion.css";
-import { decodeReadyImage } from "../motion/routeReadiness";
+import { decodeReadyImage, waitForSculpture } from "../motion/routeReadiness";
+import { mobileSculptureQuery } from "../artwork/sculpturePolicy";
 
 const sessionKey = "portfolio-v3-entrance-ready-v1";
 function shouldEnter() {
@@ -34,6 +35,9 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
     let ready = false;
     let typed = preference.matches;
     let completed = 0;
+    let sculptureStarted = false;
+    let sculptureCompleted = false;
+    let sculptureGeneration = 0;
     const request = new AbortController();
     const timers = new Set<ReturnType<typeof setTimeout>>();
     const animations: gsap.core.Animation[] = [];
@@ -95,6 +99,25 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
     const loadFont = async (font: string) => {
       try { await document.fonts.load(font); settle(); } catch { settle(); /* Browser fallback remains readable. */ }
     };
+    const checkSculpture = async () => {
+      const generation = ++sculptureGeneration;
+      ready = false;
+      if (sculptureCompleted) {
+        sculptureCompleted = false;
+        completed--;
+        setPercentage(Math.round(completed / 5 * 100));
+      }
+      const success = await waitForSculpture(request.signal).catch(() => false);
+      if (cancelled || generation !== sculptureGeneration) return;
+      sculptureCompleted = success;
+      settle(success);
+      if (completed === 5) { ready = true; reveal(); }
+    };
+    const sculptureViewport = matchMedia(mobileSculptureQuery);
+    const onSculptureViewport = () => {
+      if (sculptureStarted && !revealing) void checkSculpture();
+    };
+    sculptureViewport.addEventListener("change", onSculptureViewport);
     const fontsReady = Promise.all([loadFont('italic 500 100px "Exhibition Playfair"'), loadFont('500 16px "Exhibition Inter"')]);
     void (async () => {
       await fontsReady;
@@ -114,21 +137,15 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
       await wait(32);
       if (cancelled) return;
       const images = [...document.querySelectorAll<HTMLImageElement>("#composition img")].filter((image) => {
+        if (image.matches(".sculpture-poster")) return false;
         const rect = image.getBoundingClientRect();
         return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth;
       });
       const decoded = await Promise.allSettled(images.map((image) => decodeReadyImage(image, request.signal)));
       if (cancelled) return;
       settle(decoded.every((result) => result.status === "fulfilled"));
-      const sculpture = document.querySelector<HTMLElement>("#composition .engineering-scene");
-      while (!cancelled && sculpture && !["ready", "poster", "unavailable"].includes(sculpture.dataset.render ?? "")) await wait(30);
-      if (cancelled) return;
-      const poster = sculpture?.querySelector<HTMLImageElement>(".sculpture-poster");
-      settle(!sculpture || sculpture.dataset.render === "ready" || Boolean(poster?.complete && poster.naturalWidth));
-      await fontsReady;
-      if (cancelled || completed < 5) return;
-      ready = true;
-      reveal();
+      sculptureStarted = true;
+      await checkSculpture();
     })();
     return () => {
       cancelled = true;
@@ -139,6 +156,7 @@ export default function EntranceGate({ children }: { children: ReactNode }) {
       document.body.style.overflow = priorOverflow;
       if (page) page.inert = false;
       preference.removeEventListener("change", onPreference);
+      sculptureViewport.removeEventListener("change", onSculptureViewport);
       window.removeEventListener("keydown", onKey);
     };
   }, [active]);

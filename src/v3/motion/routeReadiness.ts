@@ -1,3 +1,5 @@
+import { subscribeSculptureViewport, usesSculpturePoster } from "../artwork/sculpturePolicy";
+
 const abortError = () => new DOMException("Navigation superseded", "AbortError");
 
 export function nextRouteFrame(signal: AbortSignal): Promise<void> {
@@ -57,21 +59,54 @@ export async function settleRouteLayout(signal: AbortSignal) {
   await nextRouteFrame(signal);
 }
 
+// Re-query after every asynchronous step: a breakpoint can replace the scene
+// while its old poster is decoding or its desktop module is still loading.
+export async function waitForSculpture(signal: AbortSignal): Promise<boolean> {
+  for (;;) {
+    if (signal.aborted) throw abortError();
+    const wrapper = document.querySelector<HTMLElement>("#composition .sculpture-rendering");
+    const scene = wrapper?.querySelector<HTMLElement>(".engineering-scene");
+    if (!wrapper || !scene) return true;
+    const expected = usesSculpturePoster(new URL(location.href)) ? "poster" : "webgl";
+    if (wrapper.dataset.sculpturePath !== expected || !["ready", "poster", "unavailable"].includes(scene.dataset.render ?? "")) {
+      await nextRouteFrame(signal);
+      continue;
+    }
+    const rendering = scene.dataset.render;
+    let success = rendering === "ready";
+    if (!success) {
+      const image = scene.querySelector<HTMLImageElement>(".sculpture-poster");
+      if (image) {
+        const selection = new AbortController();
+        let invalidated = false;
+        const abort = () => selection.abort();
+        signal.addEventListener("abort", abort, { once: true });
+        const unsubscribe = subscribeSculptureViewport(() => { invalidated = true; abort(); });
+        try { await decodeReadyImage(image, selection.signal); success = true; }
+        catch (error) { if (signal.aborted) throw error; }
+        finally { signal.removeEventListener("abort", abort); unsubscribe(); }
+        if (invalidated) continue;
+      }
+    }
+    await nextRouteFrame(signal);
+    const current = document.querySelector<HTMLElement>("#composition .sculpture-rendering");
+    const selected = usesSculpturePoster(new URL(location.href)) ? "poster" : "webgl";
+    if (current !== wrapper || current.querySelector(".engineering-scene") !== scene || expected !== selected || current.dataset.sculpturePath !== selected || scene.dataset.render !== rendering) continue;
+    return success;
+  }
+}
+
 export async function waitForRouteVisuals(signal: AbortSignal): Promise<boolean> {
   await settleRouteLayout(signal);
   const composition = document.getElementById("composition");
   if (!composition) return Boolean(document.querySelector("[data-route-error]"));
   const images = [...composition.querySelectorAll<HTMLImageElement>("img")].filter((image) => {
+    if (image.matches(".sculpture-poster")) return false;
     const rect = image.getBoundingClientRect();
     return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < innerHeight && rect.right > 0 && rect.left < innerWidth;
   });
   const decoded = await cancellable(Promise.allSettled(images.map((image) => decodeReadyImage(image, signal))), signal);
-  const sculpture = composition.querySelector<HTMLElement>(".engineering-scene");
-  if (sculpture && sculpture.getBoundingClientRect().right > 0 && sculpture.getBoundingClientRect().left < innerWidth) {
-    while (!["ready", "poster", "unavailable"].includes(sculpture.dataset.render ?? "")) await nextRouteFrame(signal);
-    const poster = sculpture.querySelector<HTMLImageElement>(".sculpture-poster");
-    if (sculpture.dataset.render !== "ready" && !(poster?.complete && poster.naturalWidth)) return false;
-  }
+  if (!await waitForSculpture(signal)) return false;
   await nextRouteFrame(signal);
   return decoded.every((result) => result.status === "fulfilled");
 }

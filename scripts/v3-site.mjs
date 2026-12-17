@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto'
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { publicPages, privatePages, metadataForPath } from '../src/v3/seo/metadata.ts'
+import { homeSculpturePoster, mobileSculptureQuery } from '../src/v3/artwork/sculpturePolicy.ts'
 
 export function seoSettings(env = process.env) {
   const supplied = env.V3_APPROVED_ORIGIN || ''
@@ -74,7 +75,7 @@ export function resolvePage(pathname) {
 export async function buildV3Site(directory, env = process.env) {
   const settings = seoSettings(env)
   const template = await readFile(join(directory, 'exhibition.html'), 'utf8')
-  const document = page => template.replace(/<!-- v3:metadata -->[\s\S]*?<!-- \/v3:metadata -->/, renderMetadata(page, settings))
+  const document = page => template.replace(/<!-- v3:metadata -->[\s\S]*?<!-- \/v3:metadata -->/, renderMetadata(page, settings) + (page.path === '/' ? `\n    <link rel="preload" as="image" href="${homeSculpturePoster}" type="image/webp" media="${mobileSculptureQuery}" fetchpriority="high" />` : ''))
   if (!template.includes('<!-- v3:metadata -->')) throw new Error('Missing V3 metadata template boundary')
   const pages = [...publicPages, ...privatePages]
   for (const page of pages) {

@@ -37,7 +37,7 @@ V2 retains its original HTML/React entry, content and commands. V3 uses `exhibit
 
 Existing React Router provides routing. Existing Three.js tooling produced the approved static cover exports; the homepage sculpture remains separate. GSAP and its React integration are installed, but no cinematic transition system or horizontal-scroll implementation was added in Phase 4.3. Lenis remains unchanged for V2. No dependencies were added for the gallery or project studies.
 
-The existing large sculpture-chunk warning remains visible. Stage 6.1–6.3 evidence is retained for unchanged optimization, responsive-image and bilingual-CV behavior. Cross-browser and comprehensive performance verification remain Stage 6.5 and require separate authorization.
+The existing large sculpture-chunk and ineffective gallery-import warnings remain visible. Stage 6.1–6.4 evidence is retained for unchanged behavior. [Stage 6.5 verification](phase-6-5-verification.md) records local cross-browser and laboratory performance checks, confirmed corrections and unverified physical-device, assistive-technology and production-network gates; owner review is pending.
 
 ## Review evidence
 

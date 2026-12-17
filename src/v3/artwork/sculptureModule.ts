@@ -9,14 +9,29 @@ function UnpreparedSculpture(): never {
 export let PreparedSculpture: ComponentType<SculptureProps> = UnpreparedSculpture;
 let prepared = false;
 let pending: Promise<void> | undefined;
+let status: "idle" | "loading" | "ready" | "failed" = "idle";
+const listeners = new Set<() => void>();
+export const sculptureModuleStatus = () => status;
+export function subscribeSculptureModule(notify: () => void) {
+  listeners.add(notify);
+  return () => { listeners.delete(notify); };
+}
+function publish(next: typeof status) {
+  status = next;
+  listeners.forEach((notify) => notify());
+}
 
-// Static route loaders run alongside lazy page imports. Normal entry still waits
-// for the real renderer module; explicit poster entry never requests Three.js.
+// Route loaders and lazy page imports stay parallel. Poster entry does not fetch
+// the renderer, even after entrance completion; widening loads it on demand.
 export function prepareSculpture(poster: boolean): Promise<void> {
   if (poster || prepared) return Promise.resolve();
-  pending ??= import("./EngineeringSculptureScene").then((module) => {
-    PreparedSculpture = module.default;
-    prepared = true;
-  }, (error: unknown) => { pending = undefined; throw error; });
+  if (!pending) {
+    publish("loading");
+    pending = import("./EngineeringSculptureScene").then((module) => {
+      PreparedSculpture = module.default;
+      prepared = true;
+      publish("ready");
+    }, (error: unknown) => { pending = undefined; publish("failed"); throw error; });
+  }
   return pending;
 }

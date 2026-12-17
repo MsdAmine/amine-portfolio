@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import * as THREE from "three";
 import gsap from "gsap";
 import type { SculptureProps } from "./sculptureModule";
+import { homeSculpturePoster } from "./sculpturePolicy";
 
 // A constructed annulus: individual milled sectors, fasteners, inset rails,
 // section grids and drafting planes. Dimensions are shared by the still/motion study.
@@ -291,5 +292,5 @@ export default function EngineeringSculptureScene({ motion = false, closeup = fa
     };
   }, [motion, closeup, choreography]);
 
-  return <><div ref={host} className="engineering-scene" role="img" aria-label="Segmented orange, ivory and charcoal engineering annulus, surrounded by intersecting drafting grids and orbital spheres"><img className="sculpture-poster" src={`/exhibition/sculpture-${closeup ? "poster" : "home"}.png`} alt="" aria-hidden="true" /><span className="artwork-fallback">Engineering study / 001</span></div>{choreography && motion && <button type="button" className="sculpture-motion-toggle" aria-pressed={userPaused} onClick={() => { paused.current = !paused.current; setUserPaused(paused.current); host.current?.dispatchEvent(new Event("exhibition:motion-policy")); }}>{userPaused ? "Resume artwork" : "Pause artwork"}</button>}</>;
+  return <><div ref={host} className="engineering-scene" role="img" aria-label="Segmented orange, ivory and charcoal engineering annulus, surrounded by intersecting drafting grids and orbital spheres"><img className="sculpture-poster" src={closeup ? "/exhibition/sculpture-poster.png" : homeSculpturePoster} alt="" aria-hidden="true" /><span className="artwork-fallback">Engineering study / 001</span></div>{choreography && motion && <button type="button" className="sculpture-motion-toggle" aria-pressed={userPaused} onClick={() => { paused.current = !paused.current; setUserPaused(paused.current); host.current?.dispatchEvent(new Event("exhibition:motion-policy")); }}>{userPaused ? "Resume artwork" : "Pause artwork"}</button>}</>;
 }

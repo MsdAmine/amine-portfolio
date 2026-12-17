@@ -176,7 +176,9 @@ export default function RouteTransitions() {
       element.style.maskImage = "none";
       element.style.opacity = "1";
       pose.opacity = 1;
-      const pending = latestBlocker.current;
+      // React can defer the blocker effect until after an immediate Escape or
+      // resize. Use the router's current blocker so the latest destination wins.
+      const pending = [...router.state.blockers.values()].find((value) => value.state === "blocked") ?? latestBlocker.current;
       if (pending.state === "blocked") {
         awaitingCommit = true;
         pending.proceed();
