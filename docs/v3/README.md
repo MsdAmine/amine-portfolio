@@ -1,6 +1,6 @@
 # V3 ? The Interactive Exhibition
 
-The approved static pages and Phase 5 motion are preserved. Stage 6.4 SEO, focused accessibility and isolated production security are implemented locally from `89fd28f` and await review; see the [Stage 6.4 handoff](phase-6-4-seo-accessibility-security.md). V3 indexing remains disabled and its production origin is unset. No staging, commits, pushes, merges, deployments or storage cleanup are included in this checkpoint.
+Stage 6.6 technical verification is complete at checkpoint `6878fdb` (2026-12-17). The approved compositions, Phase 5 motion and assets are preserved. **Production cutover remains NO-GO:** technical completion does not clear the separate historical privacy and deployment-administration gates. See [current verification](verification.md) for results and limitations. V3 indexing remains disabled, its production origin is unset and V2 production is unchanged. No deployment or cutover was performed.
 
 ## Approved identity and content
 
@@ -35,9 +35,11 @@ V2 retains its original HTML/React entry, content and commands. V3 uses `exhibit
 
 ## Dependencies and deferred work
 
-Existing React Router provides routing. Existing Three.js tooling produced the approved static cover exports; the homepage sculpture remains separate. GSAP and its React integration are installed, but no cinematic transition system or horizontal-scroll implementation was added in Phase 4.3. Lenis remains unchanged for V2. No dependencies were added for the gallery or project studies.
+Existing React Router provides routing. Existing Three.js tooling produced the approved static cover exports; the homepage sculpture remains separate. Phase 5 implements the readiness entrance, circular route transitions, horizontal desktop homepage, sculpture choreography and editorial interactions, with reduced-motion support and a vertical mobile fallback. Eligible mobile homepage visits use the approved static sculpture poster without downloading Three.js or creating WebGL contexts. Lenis remains unchanged for V2. No dependencies were added for the gallery or project studies.
 
-The existing large sculpture-chunk and ineffective gallery-import warnings remain visible. Stage 6.1–6.4 evidence is retained for unchanged behavior. [Stage 6.5 verification](phase-6-5-verification.md) records local cross-browser and laboratory performance checks, confirmed corrections and unverified physical-device, assistive-technology and production-network gates; owner review is pending.
+The existing large sculpture-chunk and ineffective gallery-import warnings remain visible. Earlier phase evidence is reused where source and asset hashes are unchanged. Stage 6.6 final-build mobile Home Lighthouse runs scored **97/97/97**, with LCP **2.402/2.397/2.392 s**, TBT **2/8.5/4 ms** and CLS **0**. All three runs met the approved targets with the genuine entrance enabled. These are simulated mobile laboratory results, not field Core Web Vitals or physical-device measurements. See [Stage 6.5 verification](phase-6-5-verification.md) for the preceding browser and performance work.
+
+Physical-device, native Safari, screen-reader, actual browser-zoom and production-network coverage remain unverified. Windows WebKit automation does not verify native Safari. Production deployment settings, aliases and a sanitized rollback deployment require authorized operator verification before cutover; current administrative access is blocked. Indexing must remain disabled until separately approved.
 
 ## Review evidence
 

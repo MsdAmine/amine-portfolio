@@ -1,8 +1,39 @@
 # Current V3 verification
 
-Stage 6.5 is complete locally and awaiting owner review. See [Stage 6.5 verification](phase-6-5-verification.md) for browser coverage, confirmed corrections, laboratory measurements, preservation checks and remaining release gates. Private screenshots, recordings and raw measurements remain outside Git.
+Stage 6.6 technical verification is complete at checkpoint `6878fdb` (2026-12-17). **Production cutover remains NO-GO.** Local technical acceptance does not clear the separate historical privacy gate or the deployment-administration and rollback-verification blockers. Sensitive remediation details and review evidence remain outside Git.
 
-No subsequent stage, storage cleanup, staging, commits, pushes or deployments were performed. Earlier Phase 4.3 approval and verification remain documented in [Stage 4.3.5](phase-4-3-final-verification.md); the historical handoff below is retained.
+## Final technical results
+
+- All 20 public routes rendered with HTTP 200, readable headings, disabled indexing, no canonical and no desktop horizontal overflow. All 15 project entries retain their approved status: ten screenshot-backed studies use all 26 originals; five unfinished projects use artwork and concise verified summaries only. Content was checked against unchanged approved evidence, not newly executed source applications.
+- All 15 covers, 45 cover variants, 26 original screenshots, 126 responsive derivatives and both bilingual CV hashes remain intact. Approved attribution, credits, fictional-data captions and validation limits are preserved.
+- Of 23 unique rendered external links, 22 returned HTTP 200 after redirects. LinkedIn returned provider status 999 and remains unverified pending a manual signed-out check; this is not a confirmed broken link.
+- Contact mailto/subject, clipboard success and denied-copy fallback, keyboard English/French downloads on About and Contact, and mobile language controls/reflow passed. CV responses and approved hashes passed; unchanged PDF text, metadata and hyperlink checks reuse Stage 6.3 evidence. Mail delivery was not attempted.
+- Lint, V2 and V3 builds, the isolated V3 Vercel artifact, security tests (2/2), production tests (6/6), full and production dependency audits passed. Both audits reported zero known vulnerabilities. All 292 public files matched across applicable outputs. V3 indexing remains disabled with no configured canonical origin and an empty sitemap.
+- Current V2 production remained functional and served the approved compatibility CV and project replacement image. No deployment, account configuration or production cutover occurred.
+
+## Final-build mobile Home performance
+
+Three matched cold/fresh-session Lighthouse laboratory runs used simulated mobile conditions with the genuine first-visit entrance enabled; no loading work was bypassed.
+
+| Measurement | Run 1 | Run 2 | Run 3 |
+| --- | --- | --- | --- |
+| Performance | 97 | 97 | 97 |
+| LCP | 2.402 s | 2.397 s | 2.392 s |
+| TBT | 2 ms | 8.5 ms | 4 ms |
+| CLS | 0 | 0 | 0 |
+| Transferred bytes | 351,587 | 351,587 | 351,587 |
+
+All runs met Performance >= 90, LCP <= 2.5 s and TBT <= 200 ms. Lighthouse Accessibility and Best Practices scored 100; SEO scored 63 with deliberate noindex retained. Scores do not establish full accessibility compliance or field performance. A separate fresh eligible mobile visit confirmed zero WebGL calls, zero Three.js/sculpture requests, one poster request and initial scene 01 with heading focus. The sculpture chunk and ineffective gallery-import warnings remain visible; wider layouts may still load the interactive renderer.
+
+## Evidence reuse, limitations and release gates
+
+Earlier browser, motion, history/restoration, reduced-motion and lifecycle evidence was reused where source and asset hashes remained unchanged. The final compiled V3 entry matched the preceding verified artifact. See [Stage 6.5 verification](phase-6-5-verification.md) for browser coverage and confirmed corrections. Desktop/mobile emulation and Windows WebKit coverage are laboratory results; Windows WebKit is not native Safari.
+
+Physical phones, native iOS/macOS Safari, screen readers, actual browser zoom, production CDN/field Core Web Vitals and thermal/battery effects remain unverified. Automated accessibility checks do not replace assistive-technology testing. LinkedIn requires manual verification. No broader source-project completion or functionality claim is implied.
+
+Production cutover requires separate approval, resolution of the independent privacy gate, and authorized confirmation of Vercel build settings, active deployments/aliases and a verified sanitized rollback target. Administrative access returned HTTP 403, so those settings and bindings remain unverified. Retain the existing Vercel project and production URL; validate an isolated V3 preview/artifact before any separately approved cutover. Keep indexing disabled until explicitly approved. Public route responses, security headers, metadata origins, downloads, asset delivery and rollback readiness require post-deployment verification.
+
+Verification introduced no source changes, staging, commits, pushes, deployments or storage cleanup. Earlier Phase 4.3 approval and verification remain documented in [Stage 4.3.5](phase-4-3-final-verification.md); the historical handoff below is retained.
 
 The following early handoff is historical, not the current branch/worktree state or authorization boundary.
 
